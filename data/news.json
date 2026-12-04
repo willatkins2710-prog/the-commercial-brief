@@ -1,60 +1,436 @@
 {
-  "updated_at": "2026-12-04T10:15:15.556278+00:00",
-  "price_updated_at": "2026-12-04T10:15:15.556278+00:00",
+  "updated_at": "2026-12-04T20:49:12.694804+00:00",
+  "price_updated_at": "2026-12-04T20:49:12.694804+00:00",
   "articles": [
     {
-      "id": "904176551b1658e1",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "id": "bfe5f9f221376597",
+      "title": "State pension and child maintenance sites back online after cyber-attack",
+      "description": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "region": "UK",
       "section": "economy",
-      "published": "2026-12-04T10:09:32+00:00",
-      "summary": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+      "published": "2026-12-04T19:29:18+00:00",
+      "summary": "Online platforms for the state pension and child maintenance are back online after a cyber-attack on the Department for Work and Pensions (DWP) forced it to take some systems offline.",
       "key_points": [
-        "The world's biggest cryptocurrency has fallen by more than 14% since Thursday morning after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
-        "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
-        "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI."
+        "It comes a week after millions were affected by the hack, and two days after the DWP said it had restored online access to the universal credit portal.",
+        "The cyber-attack continues to be investigated by the National Cyber Security Centre and Government Cyber Co-ordination Centre, which are restoring services gradually when it is deemed safe to do so.",
+        "It is the latest in a series of suspected cyber-attacks on government institutions."
       ],
       "summary_origin": "public article text"
     },
     {
-      "id": "06e08dcb61b5a2e0",
-      "title": "UK growth forecast upgraded for next year by OECD",
-      "description": "The research organisation says there will be continued challenges with higher energy costs and interest rates next year.",
+      "id": "d413018765e3ff34",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T18:33:59+00:00",
+      "summary": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+      "key_points": [
+        "The tech-heavy Nasdaq Composite Index was down 2.4% and the S&P 500 was down 1.4% by afternoon trading.",
+        "Nvidia, which was nearly 9% down at one point in morning trading, was down nearly 8% in the afternoon.",
+        "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue…"
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "f0a9e11e51383816",
+      "title": "Nashville billboards allege Kroger overcharges. Here's what to know",
+      "description": "Nashville billboards allege Kroger overcharges. Here's what to know The Tennessean",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRU81YWthWVg5WGlfM3lneFd1VDFJWUlrZTFkM0FOM0Q2eWRfOGhfUE5UVDZCOUduMkFjVVdLQUh4eVpfU0lSWk5GMlpPUl9odTViV2luc056VUV3MU1kT2RYQVJlNHNTM1hGeTRFRHFYYWxGcHhCekVJMVB5aFZiNU1aM2MxeTNkYnB2RGtvVWFMWWx0b0pfd3ZrN2JLT0hzUG5rSS04UFZnMmU5ZmlR?oc=5",
+      "source": "The Tennessean",
+      "region": "Global",
+      "section": "supermarkets",
+      "published": "2026-12-04T18:31:00+00:00"
+    },
+    {
+      "id": "524aa304a58157f0",
+      "title": "UK secures latest AI safety pledges from major frontier model developers",
+      "description": "UK secures latest AI safety pledges from major frontier model developers IAPP",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5",
+      "source": "IAPP",
+      "region": "Global",
+      "section": "ai",
+      "published": "2026-12-04T18:24:11+00:00"
+    },
+    {
+      "id": "b97820e278b64338",
+      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+      "description": "From global regulation to ‘kill switch’: five ways the world could rein in AI The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXRuTjZ3WXdKMGs5YlZVQkFZQnA3RExQRjFvT0FOSEFrT3V6dFE0MVJkT1VpQkpoWkFWOUNXMEt5RWZyMlpieDdBWFFVbF9haFp1SDJ0TUdRZV9QdmY4WDdHRk1HeFdDeW9yNi1CQy16UTZZcXlfVmtGclVVY0pDU05pcEN1c2hGaGY3R3ZqU081WHpodWxJ?oc=5",
+      "source": "The Guardian",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-04T18:02:00+00:00"
+    },
+    {
+      "id": "1731164466e62038",
+      "title": "MRI: High Streets Feel the Squeeze as Shoppers Become More Selective",
+      "description": "MRI: High Streets Feel the Squeeze as Shoppers Become More Selective Insight DIY",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWpwZC02dzl2YlJIMFFXUW1WNEgzX09ZZTlEejR6enRzN2h1SldmeTNFVHpiWlZvbWRWcnFNRlVwblA3ZElubE5NLVlQSVFCSnY1alFVNE1KZHJCa3FPSTg4TmtKUmpfZHpkbGNncmJ2dTNDdW04bVpxa1FkZEdVVWY3UDUtdTJPdHJNZ3ZtbFFlemJnN1BCRDV3WHFzeUViZ3dtWUZmX3JyYmNYVFZhdg?oc=5",
+      "source": "Insight DIY",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-04T16:46:26+00:00"
+    },
+    {
+      "id": "5ad323bcfc4c1465",
+      "title": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push",
+      "description": "King Charles Gathers Nvidia, Anthropic in AI Guardrails Push Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5",
+      "source": "Bloomberg.com",
+      "region": "Global",
+      "section": "ai",
+      "published": "2026-12-04T15:44:48+00:00"
+    },
+    {
+      "id": "c1d231248a100ffe",
+      "title": "SPS deal ‘bound to’ present UK food and drink businesses with costs: Efra chair",
+      "description": "Alistair Carmichael MP has called on the government to publish its SPS impact assesments",
+      "url": "https://www.thegrocer.co.uk/news/sps-deal-bound-to-present-uk-food-and-drink-businesses-with-costs-efra-chair/726620.article",
+      "source": "The Grocer",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2026-12-04T15:35:00+00:00"
+    },
+    {
+      "id": "bbb627af8cf1d191",
+      "title": "The Impact of Rising Shipping Costs on Global Supply Chains",
+      "description": "The Impact of Rising Shipping Costs on Global Supply Chains Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzFvcDlTUGdHaHRvNi1Ib2FycDhCLXktMUlISTRxdTFjM0FIN3g5emMzVDkwY01TVWMxRERXNFNXNVo0dVlWajNjRGNlVi01VEpKaVVEZEJRX2tJODZ3dFp4UWktV1pVa1RZdGRDTkNKOFhPbDNINnpheWlaLUdYbkVzdkFOY3ZRdW80SklvUFdTcEF6WXc?oc=5",
+      "source": "Global Trade Magazine",
+      "region": "Global",
+      "section": "supply",
+      "published": "2026-12-04T15:05:01+00:00"
+    },
+    {
+      "id": "a600a9442c2d85d8",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "description": "Economists had expected the economy to add 90,000 in the month.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T14:59:42+00:00",
+      "summary": "The US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.",
+      "key_points": [
+        "Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.",
+        "Experts said the data painted a complicated picture of the US economy ahead of next week's Federal Reserve meeting.",
+        "The Fed is widely expected to raise interest rates, after holding steady last month despite high inflation."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "460f776141e2111b",
+      "title": "First Shift: Tariff proposals and freight costs reshape 2027 planning",
+      "description": "First Shift: Tariff proposals and freight costs reshape 2027 planning Supply Chain Management Review",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazB2cWd6cFdVZ2hFQ1BCd1d2ZEsxdEdidy1jQXBHckozMUNIUUtpLTZSSjU4TWRZZzRGenVVLWMxOU9GVGtIR2VBT3ZMNnVJR3JfSHo0bzIzTVpEUzN3ZndkQndMcndwSjBCQm1ibGNoUzJkRVdUcUxCZHQybXd2Q1RoZWNWUHJGRndCb3hPMGVjd2psOHgxenRiWTdlUQ?oc=5",
+      "source": "Supply Chain Management Review",
+      "region": "Global",
+      "section": "supply",
+      "published": "2026-12-04T14:48:00+00:00"
+    },
+    {
+      "id": "98fa44eefe9d2b18",
+      "title": "RTD brand Ése looks to challenge BuzzBallz with resealable ‘street tequila’ pouches",
+      "description": "The pouches are designed for on-the-go consumption and tequila sourced from Magdalena Distillery in Mexico",
+      "url": "https://www.thegrocer.co.uk/news/rtd-brand-ese-looks-to-challenge-buzzballz-with-resealable-street-tequila-pouches/726638.article",
+      "source": "The Grocer",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2026-12-04T14:46:00+00:00"
+    },
+    {
+      "id": "616c6a11eacba2e8",
+      "title": "Earnings call transcript: National Bank of Canada tops Q4 2026 EPS forecast",
+      "description": "Earnings call transcript: National Bank of Canada tops Q4 2026 EPS forecast Investing.com UK",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWkx0S3NhRXdjZnBYTHhUNW1iYTFhV1ljNmNSaXd5TVlGa0Z2RG9mU0xZQjRZaFZFWEs4R20zd1Fhcmx1NWRmY1pWeFQwNXNlQklUSmc3TGdxeEYta1d0bk83UkpGNGFOcWJhc3VOZ1I4UlhYRTY5cWlJbnFiMF8tVzVGOHgzSWI2SlJPNVpkT0ZSa3lLS3JYOXBybDZDekR1b0FtNVhQcG5hbW14WGNVSWlBQUxfcnZfN3NTcGg1NmlUMlhnRGJzUTZFNWdZSFNf?oc=5",
+      "source": "Investing.com UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-04T14:46:00+00:00"
+    },
+    {
+      "id": "40d7102b4097eb4d",
+      "title": "Energy crisis deepens for Disabled people this winter",
+      "description": "Energy crisis deepens for Disabled people this winter Disability Rights UK",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDRUOC1JSGVFT1lZejctMHVSU1lLa2twOTZCRWtZTUJoU19laEpnc0hfWGZfZDI2WnNoUzFvdmc2T3NuRHM4U0FFN2NJVHFtZHdDek9Hdmh6dDF5UVlnenpndmUybF91SkZmdTg3Y2ZKSndqcVpLVDRGdVAtNmpHUTU5XzBmeEx6ampNZg?oc=5",
+      "source": "Disability Rights UK",
+      "region": "UK",
+      "section": "energy",
+      "published": "2026-12-04T14:21:33+00:00"
+    },
+    {
+      "id": "6a0f969704e861f7",
+      "title": "Brent crude set for nearly 5% weekly loss as supply concerns ease",
+      "description": "Brent crude set for nearly 5% weekly loss as supply concerns ease Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3h3bnFDbGgtaTVfdDBHQVJKeERtMk9TYUZFQlNiUHRYNXBOcTFhdy0xUnBBMEdfQXhZSVBuWFRNWmN5a0ozYkl6QzhqcnF6ZWR5WTVLanozRDRGU182SUJyaVhlcGFqd2ZxNUNBcVhXdmtRZ3FaeE5aOXIxX3BlRGdrMURSVzJLRGhUbnFNY0dBTlh5TXhiWmJzNWI2dUJUQzQtaEFaZ2lpUQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "region": "Global",
+      "section": "energy",
+      "published": "2026-12-04T13:47:41+00:00"
+    },
+    {
+      "id": "cc2d58865d90a398",
+      "title": "Cold Chain Thermal Insulated Packaging Market to Reach USD 15.6",
+      "description": "Cold Chain Thermal Insulated Packaging Market to Reach USD 15.6 openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWQzbjJOeG95ZElmWE53azZOZEozTG5kWXdmdzJqZHlibnBZTm5iMXNaSm9lOUUtY3ljX2E3MjNub2Y0TzBoU1pKV3RBU3Bpc2h3MlFrdW5GOXdFUTU2cTktNDNPMEhiVFBoTHp6WjhETzE5TGxET0J3amducGdiekhGSlF2YTdvWVVGR3pBUnVRT3FxTTNoTXhyM0dBSVcz?oc=5",
+      "source": "openPR.com",
+      "region": "UK",
+      "section": "supply",
+      "published": "2026-12-04T13:39:00+00:00"
+    },
+    {
+      "id": "99545301449f01c7",
+      "title": "UK's retail sales rise 1.6% in November despite Black Friday",
+      "description": "UK's retail sales rise 1.6% in November despite Black Friday Fibre2Fashion",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQXVZVzJ0TFZVS1g4R0hEVU1sZGtMQ2NGWjQ1Y3JlczkzVm5TNXB6OUdkbzlIb0pvQXdtMjVtOXBybmhQaTdETTlKWjNTZ3JzZWtQOGpOTVpUdlJoOFFvRkVvZXRKYVA1X3NfeU9jbjA3OXQtRGlCZTRIaFV2dGZMNVhLQmtqNFh3akZmc0NVU25wSG5NVUs3NURjMGNtenMxVkhwaUtpQUhBQm1sd3hEcllaODdZNWhaaTFRNGlLZFZZY2l3bFc3MlRVU0ltTG41MlBOMzJiTk9QcVJJMTN5eDY4UQ?oc=5",
+      "source": "Fibre2Fashion",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-04T13:31:54+00:00"
+    },
+    {
+      "id": "28f83a1395907519",
+      "title": "Wall Street to launch all-night share trading",
+      "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T13:26:00+00:00",
+      "summary": "Five US stock exchanges are expected to adopt the 23/5 trading day Round the clock trading will kick off this Sunday for five US stock exchanges, including the AI-heavy Nasdaq.",
+      "key_points": [
+        "It will give investors the chance to buy shares in some of the world's biggest companies 23 hours a day, five days a week.",
+        "NYSE president Lynn Martin told the BBC the increased hours would meet international demand, increase liquidity - money flowing in and out of the market - and minimise volatility overall.",
+        "The changes will begin at 21:00 ET this Sunday (0200 GMT), running up until Friday 20:00 ET with a one-hour break every evening for maintenance."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "8d65954ff77f9aaf",
+      "title": "King Charles, Tech Giants Agree to 10 AI Principles at Buckingham Palace",
+      "description": "King Charles, Tech Giants Agree to 10 AI Principles at Buckingham Palace BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nNlNPMHdUNmhOQnZ5TGRJV2pWTGNucEVrTC1XTGd2eG8zRUtRUFdMWXcyRWp6Qk1fRk9QVU81Q2ROWUFIc0FQRzEzeGQ0NjJIMFp3TklaTVN6cnZtcGdPaDNUQThOczBiUVhXeGJNaUlsajRUUEE?oc=5",
+      "source": "BigGo Finance",
+      "region": "Global",
+      "section": "ai",
+      "published": "2026-12-04T13:05:00+00:00"
+    },
+    {
+      "id": "805e003ca8283219",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T12:41:08+00:00",
+      "direct_source": true,
+      "summary": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
+      "key_points": [
+        "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national…",
+        "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
+        "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "69b6e4f95855d837",
+      "title": "Designer Sir Paul Smith pledges estate to foundation",
+      "description": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T12:37:44+00:00",
+      "summary": "Sir Paul Smith has been a long-time supporter of emerging creative talent within fashion, art and design British fashion designer Sir Paul Smith has pledged to gift his entire estate to his charitable foundation, which supports emerging designers.",
+      "key_points": [
+        "The designer, known for his signature stripes and twists on British tailoring, established his foundation in 2020 to support upcoming talent across fashion, art and design in business.",
+        "As part of his ongoing support, Smith - who launched his career from a three by three-metre shop in Nottingham - announced on Thursday he would leave his estate, which includes properties and…",
+        "Martha Mosse, the director of Paul Smith's Foundation, described the move as \"an extraordinary act of philanthropy\"."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "8b0a3e8287d6ac3e",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "region": "UK",
       "section": "economy",
-      "published": "2026-12-04T10:02:13+00:00",
-      "summary": "The UK economy will perform better than had been expected next year, according to the latest forecast from the Organisation of Economic Co-operation and Development (OECD).",
+      "published": "2026-12-04T12:17:21+00:00",
+      "summary": "The UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).",
       "key_points": [
         "The research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.2%, up from its 1.0% forecast in September.",
         "That would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.",
-        "The main risks ahead for the global economy were energy prices staying higher for longer and the sustainability of the AI boom, it said."
+        "Risks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom."
       ],
       "summary_origin": "public article text"
     },
     {
-      "id": "020050d632d6336c",
-      "title": "Inflation to surge to 4.5% next year but UK growth forecasts improve – OECD",
-      "description": "Inflation to surge to 4.5% next year but UK growth forecasts improve – OECD Belfast Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0E3SW45alJxblh3enZuRFoyVTRSeXA1dk5Nd0FqdWl0aW1QRzBwREVqbkJzTk5fWjYyQktFZmZSLXFQYnpHZVBiYUdMQVpuUG9ONW45OEZrWFZMd1RlbjhZcFdkMFkxaTZ5c0FhZ3pKWXFsbTJpakM1NXp1VDN2Mmt4NnRGZEdSQ3ZLZ2xFaV9oRHczamRPYk1LMks1QTVzMTlzWi1nOEhVZ3dHV2d1eG5wNl9Ka0VlQVdBVEdhRU9IMWsyRkY2R1k0aVpUVXppbHBBN2tjWXVhUQ?oc=5",
-      "source": "Belfast Telegraph",
+      "id": "b66d793de637c1e8",
+      "title": "Brazil growth outlook: 1.6% forecast for 2027",
+      "description": "Brazil growth outlook: 1.6% forecast for 2027 CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oR2p6NnMtUkQxSXFNWXJoYm9sWEZJSEpqQU41UW9uMVFoZFhoYjNIb3Y0NG41ZzV2ZFU1MnNNWGdPamlrNmQ1ck9UQThyUC14THNiMGZvTHNkU29jSldPdVg1ZUM0dmJNZGRDb1pHSkh6YmRkUnJTekFkTzA?oc=5",
+      "source": "CEO Magazyn",
       "region": "UK",
       "section": "economy",
-      "published": "2026-12-04T10:00:00+00:00"
+      "published": "2026-12-04T12:13:43+00:00"
     },
     {
-      "id": "ea12f16242ed31c8",
-      "title": "UK food supplier used by Tesco and Asda to close factory putting jobs at risk",
-      "description": "UK food supplier used by Tesco and Asda to close factory putting jobs at risk bromsgroveadvertiser.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2JBV0NtSHZWSVFZV0FzSVNzUkRpZlZ5YjZhaVpVQ19oTFlaVUd4d1JkNlYwWlJzb1Fab1dzWmFIaXNhODR4WnpYZXZvazFMOGEwTFUwSUZqaGR2NC1pcVAwVzlKMHRKYzkxWkN0ZHZvYjNxcXM1M2pybFBqVDZtbHk5OVVsUldnWnM5d2ZOdEhTVzdDUUxISTVLS1VDQ1psOVE?oc=5",
-      "source": "bromsgroveadvertiser.co.uk",
+      "id": "9002f0dd68cea5f0",
+      "title": "Turkey growth and inflation outlook for 2027–2028",
+      "description": "Turkey growth and inflation outlook for 2027–2028 CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySlo4Sk1ROXRyZ0ROVFRrVEl6ZVVyNzRhRTJIYXNUaHM5NFkxdml3a0N1OVBkZEZXRE45UWJSbkhSWFpNSDB1d3l0ZHVncHJMTlZvUUo2MklJNjZrWFVPeVkwTVA0amp5d2MwMmc1MWpPOWFpYWc?oc=5",
+      "source": "CEO Magazyn",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T12:13:37+00:00"
+    },
+    {
+      "id": "7fd95c8eb2ede463",
+      "title": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
+      "description": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmEtRkRROU5Pd0JGNDhQTHBSVko0RERveE45anA1UXBWRHJJSXZkcEE1eE9seVI0Z3IxUFpfd2IwRHJMd3BGSVlXV0dqMVRMeXk0OTYwNFk0bGFjZmpwMTdJQjN1OTZsZVZ1OF9KNEUzbUk2MTRZUXk1UGRjaUxmODln?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "region": "Global",
+      "section": "economy",
+      "published": "2026-12-04T11:53:54+00:00"
+    },
+    {
+      "id": "bbc12f72199f67d8",
+      "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices",
+      "description": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "region": "Global",
+      "section": "energy",
+      "published": "2026-12-04T11:52:35+00:00"
+    },
+    {
+      "id": "eb0a80ee5d90f8cd",
+      "title": "Britain may be better equipped for the AI revolution than we thought",
+      "description": "Britain may be better equipped for the AI revolution than we thought The Times",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTVRaMG12b2R1QVhuZHRQUHhvc1FVYTcxUmp5WlpRQmxic3RHZUVTTGdubUFDSUI5UmlDR204SXM2U0ZjOVk5UnFrYmxvY3VIbm1TOE8yR1ZkWW1sbFlHcUFkdGd0dzdrUGdEdnF5MGU0NDFBM0RIRWZrOUFmVVJHbzI3UUhzbkw4ekFkTnhRS2FWTmEwR1JjV016bFpWMFVkQ0xoTDJEc0RZdl91bk5HdzF6ckpMaWpMdmI1SjhfTlVWV0lOcDQ2eFJn?oc=5",
+      "source": "The Times",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-04T11:51:48+00:00"
+    },
+    {
+      "id": "59f93156431ef217",
+      "title": "UK inflation could peak at 4.5% in 2027 as Bank of England raises rates, OECD says",
+      "description": "UK inflation could peak at 4.5% in 2027 as Bank of England raises rates, OECD says CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CYl9Ja05TTmdJM3BsZ2FtYjJyekVDNkhIZVgtMmtiLXpYVFI0cTdLTUpLX3RuRldrbU04eGg5Y1ZyOXlIbVBnQkZXd2FNZmZTcUdTY0x1eG9yelk3MDM3OG91SlIxTEJDQXFSa2VMSllNeXBPUHczbGlGcGE?oc=5",
+      "source": "CEO Magazyn",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T11:49:46+00:00"
+    },
+    {
+      "id": "dce4788c4cd73b98",
+      "title": "Italy’s growth to slow to 0.6% as inflation reaches 4.2% in 2027, OECD forecasts",
+      "description": "Italy’s growth to slow to 0.6% as inflation reaches 4.2% in 2027, OECD forecasts CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSG05Z1dRZXBJaEEtYjliaHpSNjJOQTdVM3JEVFlZNWlfMXRvaVFoTVFCc01kcG5GVUptREJQcEpjOFZ4OGNiNXUzZnVUakdRN0N3S3RjWS1kTXJCdEl5RExwYjRueV9YdWRUUmdwM1B3Wnc?oc=5",
+      "source": "CEO Magazyn",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T11:49:44+00:00"
+    },
+    {
+      "id": "79d2065151f44339",
+      "title": "Bank of Japan rate could reach 2% by end-2027 as growth slows, OECD forecasts",
+      "description": "Bank of Japan rate could reach 2% by end-2027 as growth slows, OECD forecasts CEO Magazyn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEbWFyTUpWb1dqaWFicTlSODc1cUJpNC1MNkJDZGFsVTIxMzdmbUszNW52bWE5UHhHZUtNLUtYZHdxMnRGQXRDaUJFVUNMMUhtRXlmaU4yeksyZW5lalpmNV8zclZKeTJhcGJCUVlaRjBWR2pNMEFJWEhB?oc=5",
+      "source": "CEO Magazyn",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T11:49:41+00:00"
+    },
+    {
+      "id": "e3beb39a1d14547d",
+      "title": "OECD: UK growth and inflation trajectory will depend on Middle East conflict resolution",
+      "description": "OECD: UK growth and inflation trajectory will depend on Middle East conflict resolution Investment Week",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTk1JX2dtdGdFZVdGajlIMjhreUhVRlhXYlpSNVE4MkdqV3QwSzc4N3RKY1FlOTlseFloSEI3aUxsYlJMVHNZSmdmSWlnT1Buek1yMnJNZG9GXzNhNnM4Z2p3T2FpQkxuWTB2Qm1aYUh6UlRIWlJ3UUZDRVRvMWw3bUUyckVrMy10TGluYVpKMGZmNGRtYndJeS1YZUs1RXo5aXhBeHUxY1NBS1JSeGR1QzBFSmd0Wlo5Q2JKbQ?oc=5",
+      "source": "Investment Week",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-04T11:43:33+00:00"
+    },
+    {
+      "id": "fbc632aaf604e53a",
+      "title": "Fonterra sees Q1 profit growth driven by protein demand",
+      "description": "Fonterra sees Q1 profit growth driven by protein demand Agriland UK",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaERXVjZxNk14eGtsM3pMOXhRemVRNE9UMVo5dFJ6NVBCXzV6WFd6M0JIYWxVdU9FYmM4d1ZwOTQ4UkVOdm9OQ3FXMXZpRlFTTHFrWjZOZy11VVJaREJISEROM2V0dWlWbkNvc3ZxaUlzSm1SZkgzblNCUzhFaVUxclhMZEp0S2hqb2FVaGJzQ3dZeTcwQnJzdXBnSzA?oc=5",
+      "source": "Agriland UK",
+      "region": "UK",
+      "section": "food",
+      "published": "2026-12-04T11:30:00+00:00"
+    },
+    {
+      "id": "b00e4b35669f1d99",
+      "title": "The NSA says it's time to move to more advanced encryption as AI and quantum are coming for us",
+      "description": "The NSA says it's time to move to more advanced encryption as AI and quantum are coming for us PC Gamer",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOXJXMjkxWU15V0d5Zk0xQWVBZ0hnR1FDV2hpZ0Qza1NjOEp2aHpLeVpOcTFYRldlZVlqNEF4Vk16Zm9xcmV3c2tWcnpqeHhKSDZGaXhldFRGS3VxMmotUk1hcndReTU2bWJtQUZUODdxekRrMzJmdV9McEp1V3hWSjBFODc3bC1ZdG9ndXdROXdZdGtrZkdaOGNVWUVUaDAzOXhxTnJWTGtLTEtzNmhSSUF0Q2xFZzJFYjJmalUyTVBQNGdkdUFFRE1KYnlYMWJTVVhWN3pzY0x3VmRjcFpSNGFDSThMTHJudzJ3?oc=5",
+      "source": "PC Gamer",
+      "region": "Global",
+      "section": "ai",
+      "published": "2026-12-04T11:26:44+00:00"
+    },
+    {
+      "id": "a3195d55e4d5f853",
+      "title": "Crypto Is Melting Down in the Face of an Existential Threat",
+      "description": "Crypto Is Melting Down in the Face of an Existential Threat Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS0NKSWxqX19oamd0bWY1RTkyX2s5RG5nZlBOS0ZqcHdFU2pqOEdMM2Z2cWxfZV94bjNoWlZZRS1reXIwTXlDZ2ZRajh2cFVNU01fVzFESE1vMWZIeERWOE1wSUFJRVN6UTVPMkFfM2V0bTlmdUJLTzZDM1ZOOWVKZVlrX2FjOTRDck1uOE84eksxVk1Ha2lWaEdfRm9JQ1o2RElpeUZMSTZ5ckQ3MFZ1Qm5vaFI4QjlJQVM5a1JuRzNnWUxzcmRuX2FLSjl5QWxlOEE?oc=5",
+      "source": "Bloomberg.com",
+      "region": "Global",
+      "section": "finance",
+      "published": "2026-12-04T11:16:09+00:00"
+    },
+    {
+      "id": "d1e3478c9402e6e4",
+      "title": "Singapore Logistics Market: How Smart Supply Chains Are Driving Business Growth and Global Trade",
+      "description": "Singapore Logistics Market: How Smart Supply Chains Are Driving Business Growth and Global Trade Business News This Week",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORnBiR3QzRmJOdnFrOUU0MjlXMWFldzkyNm0zR0dvQjVYdFpPWlRhRWlxTjZtaFRZV1g3YWV1czJMWGRkMTBtYlBySVZId2M0NXByWkp1ZEoxclRhcGxfdFZYX1YzMGFxUWNueC0tSmFINjlEeXRHOWh4cnA0dDY1dERSMnVQRWdiNGxvaXpVeUF2bzdpMjlCcHBrbkRwV1ZiR2ZOLURmOUY2bDJjQkMtVFg0SElyaGItRnhvVFZ6dlRhX2FkSDZUTjZQRkstc2ltUHAyeQ?oc=5",
+      "source": "Business News This Week",
+      "region": "UK",
+      "section": "supply",
+      "published": "2026-12-04T10:24:56+00:00"
+    },
+    {
+      "id": "168dea32bda7101e",
+      "title": "Aldi store approved for Wigton's former auction mart",
+      "description": "Aldi store approved for Wigton's former auction mart BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04dnBEVmE4NVlVOHFvRmFZT2R5d2pwQmI4U3FHbFRTSktNWWF3VmVXZ00weHhKbWRfRDVnTWFsQUhBTEJ1Tm1NOWZkdHNLUnlYa2NDU3hQOHhGVTg?oc=5",
+      "source": "BBC",
       "region": "UK",
       "section": "supermarkets",
-      "published": "2026-12-04T09:59:20+00:00"
+      "published": "2026-12-04T10:20:14+00:00"
+    },
+    {
+      "id": "44c35b58e25d3c7d",
+      "title": "UK fashion sales disappoint in Black Friday month, says BDO",
+      "description": "UK fashion sales disappoint in Black Friday month, says BDO FashionNetwork - The World's Fashion Business News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdXYyODQyZXlSMWUxaWhXbFJtMi1lWllXTlB2WHFTaG83V0h2cDVwYmk0Z2lCREhVZWxPVjVzM3RyM2xObzItYUdLLWJVakJfYTFEOS11WEVtcEtvUEI4NzQ1SEw0aGtiMkdQZFZhRlA5bW1TcVlFQkNCSFdoR0VSejNVQV9lQ1A5WjJlUkhfMk9UV0hfdEFYd3VwMmxlSFVpdUM2NzQwTzVIQQ?oc=5",
+      "source": "FashionNetwork - The World's Fashion Business News",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-04T10:07:25+00:00"
+    },
+    {
+      "id": "0155f9451797f6bc",
+      "title": "Made by British Bio: Unlocking economic growth through a circular bioeconomy",
+      "description": "Made by British Bio: Unlocking economic growth through a circular bioeconomy Innovation News Network",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDdDTURwT05LWGl5WlR5WWdTSjBGVllkaHJxLTRuYUxVem9RZi00aVhxbW1GZUZLSFRHVnZiT19YcW1rc0o1NWdTODJ1NDZ3dGw3VlpiakdmNHViRG4zbFRRSTB3dlhMOWViay1EMk9TdjdYSVYyaURQT2dLWDZjZ2cyYWpZRzNGa056Wmk4TWM3SzVsVXFpcjZpR2RVVGxJQmEzeGZ5aW1FMVRLeld3Y0NHVFdJdw?oc=5",
+      "source": "Innovation News Network",
+      "region": "UK",
+      "section": "food",
+      "published": "2026-12-04T09:56:51+00:00"
     },
     {
       "id": "1c9691a391932a77",
@@ -67,16 +443,6 @@
       "published": "2026-12-04T09:51:42+00:00"
     },
     {
-      "id": "3eabfabcd9df3034",
-      "title": "Singapore Logistics Market: How Smart Supply Chains Are Driving Business Growth and Global Trade",
-      "description": "Singapore Logistics Market: How Smart Supply Chains Are Driving Business Growth and Global Trade businessnewsthisweek.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORnBiR3QzRmJOdnFrOUU0MjlXMWFldzkyNm0zR0dvQjVYdFpPWlRhRWlxTjZtaFRZV1g3YWV1czJMWGRkMTBtYlBySVZId2M0NXByWkp1ZEoxclRhcGxfdFZYX1YzMGFxUWNueC0tSmFINjlEeXRHOWh4cnA0dDY1dERSMnVQRWdiNGxvaXpVeUF2bzdpMjlCcHBrbkRwV1ZiR2ZOLURmOUY2bDJjQkMtVFg0SElyaGItRnhvVFZ6dlRhX2FkSDZUTjZQRkstc2ltUHAyeQ?oc=5",
-      "source": "businessnewsthisweek.com",
-      "region": "UK",
-      "section": "supply",
-      "published": "2026-12-04T09:50:11+00:00"
-    },
-    {
       "id": "dfa1ef4dd1a5f752",
       "title": "Citigroup Targets 11% Upside for European Equities by End of 2027 and Upgrades Technology Sector",
       "description": "Citigroup Targets 11% Upside for European Equities by End of 2027 and Upgrades Technology Sector Yahoo Finance UK",
@@ -87,14 +453,24 @@
       "published": "2026-12-04T09:30:01+00:00"
     },
     {
-      "id": "5ea4710a3ea68fc8",
-      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-      "description": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DQjBWM05EUXhNNkUxTHFGelB2dVc1TjhxU1Y2UFVENnBnYjRxYUlpa1BwRWhzcEkyMGFLdlpYMUtCYVZSZi0taXhPNnFadHlzRDJRTzYyOXlsdFJmM1Yxc1FaSVBDZlNlQ1JuSkNLaV9DcUc0MFpqMtIBfkFVX3lxTE9rQWUxRWtpRWRmaGx6bHg3bVV1d2ZPaHVXcExHSVR5OHoxY3FxOVhXanhZUzBvaHl3OXVKQTIxOElXSjBiZzhEQlE3SlZvVjVyZW5mbEFRRU9GU082dEdyaHBSRGVqbDRrYzFyT042T1BiLUozbUdyLXZWMU4xZw?oc=5",
-      "source": "CNBC",
+      "id": "4347d2bd1cb40381",
+      "title": "BDO: Black Friday Fails to Deliver for Retailers as Consumers Tighten Festive Spend",
+      "description": "BDO: Black Friday Fails to Deliver for Retailers as Consumers Tighten Festive Spend Insight DIY",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFNDQUhHVE5ZQ2dZVU9nSjh6d0pobjh6WUYwU292REdiT2FNX29IeTEwNXRMS0xoT1k3Rll6bjNyUTkxZGxycnZPeEJNdFRSZDRCcWVWU1NUTkJ2RFR0ejBzU0ZUSDV4UmhWUi1rMDhmQzBCSmhjaGR6YkN1SEc4S1RfMUdwRHRfU3RiV1RxcVcyVlhUNEdRS2hLTDA1cXIwY0VNTUdIQUxDeEdJc3Y3Z3IteUVXSlRQZnJCUXUtRXB2MFBy?oc=5",
+      "source": "Insight DIY",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-04T09:16:35+00:00"
+    },
+    {
+      "id": "91da5200badbeded",
+      "title": "Vistra warns UK firms on compliance, reporting & AI",
+      "description": "Vistra warns UK firms on compliance, reporting & AI IT Brief UK",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSHFnVmtWVzZsNFBlOEhRbDY2U3RNbldBd09YQ2V4cmk4TUNOTHI4ZERhU2gzVUZncDBkR2M0RWR4UVpiQTR0V3JMT0NMSkdnR2V1WEMzelJrSWFRcWZRR3dSVWxkeFZXdHMzZVVTZ2dpRlJocFY1ODFTOGxGTi05MVpR?oc=5",
+      "source": "IT Brief UK",
       "region": "UK",
       "section": "ai",
-      "published": "2026-12-04T09:07:43+00:00"
+      "published": "2026-12-04T09:12:00+00:00"
     },
     {
       "id": "13e76651ae347ad4",
@@ -104,37 +480,17 @@
       "source": "Global Trade Magazine",
       "region": "Global",
       "section": "supply",
-      "published": "2026-12-04T09:03:17+00:00"
+      "published": "2026-12-04T09:04:46+00:00"
     },
     {
-      "id": "4347d2bd1cb40381",
-      "title": "BDO: Black Friday Fails to Deliver for Retailers as Consumers Tighten Festive Spend",
-      "description": "BDO: Black Friday Fails to Deliver for Retailers as Consumers Tighten Festive Spend Insight DIY",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeFNDQUhHVE5ZQ2dZVU9nSjh6d0pobjh6WUYwU292REdiT2FNX29IeTEwNXRMS0xoT1k3Rll6bjNyUTkxZGxycnZPeEJNdFRSZDRCcWVWU1NUTkJ2RFR0ejBzU0ZUSDV4UmhWUi1rMDhmQzBCSmhjaGR6YkN1SEc4S1RfMUdwRHRfU3RiV1RxcVcyVlhUNEdRS2hLTDA1cXIwY0VNTUdIQUxDeEdJc3Y3Z3IteUVXSlRQZnJCUXUtRXB2MFBy?oc=5",
-      "source": "Insight DIY",
+      "id": "ac7e16f00e891f2c",
+      "title": "Black Friday fails to rescue Britain’s high streets as shoppers tighten Christmas spending",
+      "description": "Black Friday fails to rescue Britain’s high streets as shoppers tighten Christmas spending London Business News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLU9Ja1B5Ul9GTThnY1dDbDhCSlpHZ1JDbXAzanYyeVNxNENiOS1HcDRRbXdWN1pZNW5vYUxEalpRd2RYSnRvWWdxVVBob3BnaUtUYjFTdkVPSXAyRnFrRkx4Z19zVklZa1V5X0tBVFVZa3czLV9zUWhLNVNGQmctc1hlNUtUQTdOcVItZjE4SzlQanUyMjRKbk5tUXBMYl93X3FaaWR6OXRIRl9aWUJoTHdXUl9mN0xWRHl2R3VUZw?oc=5",
+      "source": "London Business News",
       "region": "UK",
       "section": "retail",
-      "published": "2026-12-04T09:01:01+00:00"
-    },
-    {
-      "id": "a98ce1a7cc53abaf",
-      "title": "BCC Economic Forecast - Growth To Fade After Stronger 2026",
-      "description": "BCC Economic Forecast - Growth To Fade After Stronger 2026 Glasgow Chamber of Commerce",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTFMUXFxWnNHN2NXbWZudnEtVzNxTF9ka3hicG02QzdvMjg5WXUwUk5XYnRHT3N4czNhenJ4R1JEajlvc0llRVA4TnJkTG92RTFrVm9xWWhDMHR3bHJQMng0ZE1GWkJOT2RLS1NHa0NsT3oxQXpMN3lTdy0weklncXgwd1hLQkRFTFFmcGtqTy10NUs3cWwyS2FsQS1uTE95MHZ5R1RWNllmZncwaWxNZXoxN25fbEg0ZEFiOC0wOVczZjQ?oc=5",
-      "source": "Glasgow Chamber of Commerce",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T08:44:08+00:00"
-    },
-    {
-      "id": "3894a2cbd46abdda",
-      "title": "Oil prices edge lower as rising US supply offsets Hormuz disruption",
-      "description": "Oil prices edge lower as rising US supply offsets Hormuz disruption The National",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2VvYmlwbE5maXRad3RGdEhZSHlCUl9hZ2pMMjhlNmdqQTVmY1JPX3Y0anFnRUVmQTN2UkVOYW9jN2d5REd4QVM5NjE4MjBWX0pKNUV2QmU4ZVl5WGNDZWhhcENlZm1pSVFfTW96dDNjOVYtQ3ZUbjJ5UjNLdDFqcHRiZUJ3bjFZSUNDVllaaHVaOXhVcS11M1NiTG5DRjlUTl90bVppMEdRWUZqdm40ZnZIM0lZTDdlYzVUdGpJWjRqMERHR1E?oc=5",
-      "source": "The National",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-04T08:03:45+00:00"
+      "published": "2026-12-04T08:14:03+00:00"
     },
     {
       "id": "3bacec574f6c9745",
@@ -145,36 +501,10 @@
       "region": "UK",
       "section": "supermarkets",
       "published": "2026-12-04T07:44:00+00:00",
+      "direct_source": true,
       "summary": "An accelerating decline in sales pushed Brown-Forman’s net sales down 2% to $1bn (£0.8bn), or down 3% on an organic basis in the half to 31 October 2026",
       "key_points": [],
       "summary_origin": "publisher preview"
-    },
-    {
-      "id": "0155f9451797f6bc",
-      "title": "Made by British Bio: Unlocking economic growth through a circular bioeconomy",
-      "description": "Made by British Bio: Unlocking economic growth through a circular bioeconomy Innovation News Network",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDdDTURwT05LWGl5WlR5WWdTSjBGVllkaHJxLTRuYUxVem9RZi00aVhxbW1GZUZLSFRHVnZiT19YcW1rc0o1NWdTODJ1NDZ3dGw3VlpiakdmNHViRG4zbFRRSTB3dlhMOWViay1EMk9TdjdYSVYyaURQT2dLWDZjZ2cyYWpZRzNGa056Wmk4TWM3SzVsVXFpcjZpR2RVVGxJQmEzeGZ5aW1FMVRLeld3Y0NHVFdJdw?oc=5",
-      "source": "Innovation News Network",
-      "region": "UK",
-      "section": "food",
-      "published": "2026-12-04T07:32:32+00:00"
-    },
-    {
-      "id": "805e003ca8283219",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T07:16:32+00:00",
-      "summary": "Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.",
-      "key_points": [
-        "In his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption and endangering national…",
-        "Huang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.",
-        "Held just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss."
-      ],
-      "summary_origin": "public article text"
     },
     {
       "id": "3e47325b5b44ca2d",
@@ -187,31 +517,14 @@
       "published": "2026-12-04T06:55:47+00:00"
     },
     {
-      "id": "81764ff44ddd348b",
-      "title": "META_TITLE_SECTORS",
-      "description": "META_TITLE_SECTORS Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
-      "source": "Yahoo Finance",
+      "id": "4d68e4f9830f8a37",
+      "title": "Round-the-Clock Stock Trading: Opportunities & Risks in 23/5 Markets",
+      "description": "Round-the-Clock Stock Trading: Opportunities & Risks in 23/5 Markets Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORVQ4SUY3LVU0S0QyWHlkV2dNNDJhR29JcVRpVENVa1dSMUluSnFCSmZORDAyRTNEOGZRaFItdF96TmZuRGNlNDNmbVBKeTlQdkp1bm1YZlAzUHJsR3lwWmtoYmgxSWg4dUpvLUVRU2w4VmxIdXNhSFh1Rmw2ZUpWbUhISDBKRVV2VjZ2UlRwSHhOWkE?oc=5",
+      "source": "Global Banking & Finance Review",
       "region": "Global",
       "section": "finance",
-      "published": "2026-12-04T06:50:25+00:00"
-    },
-    {
-      "id": "ce4a52d33d718c0d",
-      "title": "Who are the winners and losers from the Scottish Budget?",
-      "description": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T06:26:00+00:00",
-      "summary": "Scotland's Finance Secretary Jenny Gilruth has announced her tax and spending plans for the year ahead, with funds being directed to health services, social security and cost of living support.",
-      "key_points": [
-        "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-        "Deputy First Minister and Finance Secretary Jenny Gilruth delivered her budget at Holyrood The Scottish government says its Budget contains \"the best cost of living support package anywhere in the UK\".",
-        "This includes a series of policies which have been in force for decades, like free prescriptions and free university tuition, as well as efforts to go further than the UK government on more…"
-      ],
-      "summary_origin": "public article text"
+      "published": "2026-12-04T06:36:53+00:00"
     },
     {
       "id": "6c67a82ec1c48899",
@@ -224,6 +537,16 @@
       "published": "2026-12-04T06:01:00+00:00"
     },
     {
+      "id": "aba69037c1792660",
+      "title": "Lidl confirms Cheshire store closures on major shopping date",
+      "description": "Lidl confirms Cheshire store closures on major shopping date Chester Standard",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDFpaEFrSEFnYzc3bHZzX0k1MnJfRVhha3pJd3JfR0c4NVlfNVo2dlBkRXRMcDhSUF84RG85VHFHYlNuSFh2YWR6QkQ5eGRELXI0MlJKejlCMHpzQkxXOUxUYlpTQ0xrY1NDUU5DTEFXMFd4RkNLQmJoX2FPRzFxblVqWlZEcHZVYU9QcUd0VGVSMXpnTElBOXNBSQ?oc=5",
+      "source": "Chester Standard",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2026-12-04T05:00:00+00:00"
+    },
+    {
       "id": "3c0e4c4329bdef68",
       "title": "Nigeria’s 2027 Food Crisis: Oyedele Urges FG To Rebuild Grain Reserves, Boost Local Production",
       "description": "Nigeria’s 2027 Food Crisis: Oyedele Urges FG To Rebuild Grain Reserves, Boost Local Production Independent Newspaper Nigeria",
@@ -234,54 +557,14 @@
       "published": "2026-12-04T04:03:13+00:00"
     },
     {
-      "id": "35bcdb91da6e8082",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
+      "id": "e3f8c66e3c15a179",
+      "title": "Lidl and Aldi price match with £9.30 Christmas dinners for eight",
+      "description": "Customers can save an additional £1.55 for the entire meal, or 20p per person at both discounters",
+      "url": "https://www.thegrocer.co.uk/news/lidl-and-aldi-price-match-with-9-30-christmas-dinners-for-eight/726609.article",
+      "source": "The Grocer",
       "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T01:51:56+00:00",
-      "summary": "Billionaire tech bosses attending US President Donald Trumps inauguration The number of billionaires around the world has hit a record high, helped by the surging value of artificial intelligence (AI) companies and big stock market share sales, a new report shows.",
-      "key_points": [
-        "There are now 3,302 billionaires, up more than 13% compared to a year ago, according to Swiss banking giant UBS.",
-        "Its Billionaires Ambitions Report 2026 also says that their combined wealth now totals almost $20tn (£14.4tn)."
-      ],
-      "summary_origin": "public article text"
-    },
-    {
-      "id": "974dd46c1a2a6d14",
-      "title": "Why people see totally different social media comments",
-      "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T00:14:54+00:00",
-      "summary": "Giulia de Oliveira Camargo has been working with social media for a decade Giulia de Oliveira Camargo was watching a video on Instagram of a transwoman talking about how difficult it is to be transexual, when she noticed that the comments she saw underneath were very different to the ones…",
-      "key_points": [
-        "\"He was scrolling [on Instagram] and sent the reel over,\" explains the social media consultant who lives in Barcelona.",
-        "\"When I looked, I saw that people were being supportive and nice whereas the comment section for him were men hating on the fact trans people exist.",
-        "I thought that is crazy.\" Camargo says she has been working in social media for 10 years but up until several months ago wasn't aware of the potential strikingly different set of comments…"
-      ],
-      "summary_origin": "public article text"
-    },
-    {
-      "id": "d73a0b675b3af96a",
-      "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
-      "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-04T00:09:49+00:00",
-      "summary": "As Christmas approaches, many of us will be taking part in Secret Santa exchanges with friends, family or colleagues.",
-      "key_points": [
-        "But while for some, the chance to give an anonymous gift is a bit of fun or an opportunity to be more thoughtful than usual, for others it can be a social minefield.",
-        "Common quandaries include what to buy for colleagues you barely know or even like, how closely you should stick to the spending limit, and how to react if the present you received is…",
-        "So what's the secret to choosing a good Secret Santa gift, and how do you avoid getting it wrong?"
-      ],
-      "summary_origin": "public article text"
+      "section": "supermarkets",
+      "published": "2026-12-04T00:01:00+00:00"
     },
     {
       "id": "aabf84e4e8077339",
@@ -294,31 +577,14 @@
       "published": "2026-12-04T00:01:00+00:00"
     },
     {
-      "id": "dd63f0e45b55b0eb",
-      "title": "High street footfall falls as Black Friday disappoints",
-      "description": "High street footfall falls as Black Friday disappoints City AM",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSm1lQnV2SWFNNVNNd2s5TWtzMUpsR1NXVnhCRTFZaXNfWThsSWFGVzFsdTZDbWY1QjlPUGtJbHpnTHNvYmhoMU1NaE1IU3IyeEF4cVZqc2pKekllSGZ3enBlOGNHVWNGU0Y0NzJFWUxjaHlqVTJQVUU3MG5NOVZTRHh5NUU?oc=5",
-      "source": "City AM",
-      "region": "UK",
+      "id": "ca7d841a6b014bc3",
+      "title": "The Booming Business of Beauty on TikTok Shop",
+      "description": "The Booming Business of Beauty on TikTok Shop WWD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
+      "source": "WWD",
+      "region": "Global",
       "section": "retail",
-      "published": "2026-12-04T00:01:00+00:00"
-    },
-    {
-      "id": "1abb340aee6279f0",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-03T22:51:27+00:00",
-      "summary": "Watch: Key moments from Jensen Huang’s first public US Senate hearing Nvidia boss Jensen Huang sat for about three hours on Thursday of at times searing questioning in a televised hearing before members of the US Senate Banking Committee.",
-      "key_points": [
-        "Facing multiple questions about details of the billionaire executive's extramarital affairs, including with a suspected spy for China, Huang was pressed on how exactly some of Nvidia's most advanced computer chips ended up…",
-        "For the first time, Huang seemed to admit that Nvidia chips had been illegally diverted to that country, something that has serious national security implications for the US.",
-        "He also detailed the way in which the Trump administration went to extraordinary lengths to intervene on his behalf to ensure he regained his position as Nvidia's chief executive."
-      ],
-      "summary_origin": "public article text"
+      "published": "2026-12-03T22:17:38+00:00"
     },
     {
       "id": "f6ca58354e7accf1",
@@ -329,6 +595,16 @@
       "region": "Global",
       "section": "energy",
       "published": "2026-12-03T21:34:30+00:00"
+    },
+    {
+      "id": "816a60ccc7871625",
+      "title": "Oil Prices Flat After Iran Says Dozens of Vessels are Crossing Hormuz",
+      "description": "Oil Prices Flat After Iran Says Dozens of Vessels are Crossing Hormuz EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHRlT1VGMFB1d0txZ1NNN09lRktZLTh3OExQOUQwRDhiVGRQN1NlWGVjMXlKU2pZTDlCYktPTEFZbndtdVF3aFd6YTZ6SXlxVkZFTUw5T0I1dXEyVzVUVXFKbVJCYXBUbFRablNqdGRvYlZkZ0xOVWVxMi1XLWhKVVZfZE1WNVJBRmlYMlFPa2N3c190M2VFclB5eTM3ZjlCSGc?oc=5",
+      "source": "EnergyNow.com",
+      "region": "Global",
+      "section": "energy",
+      "published": "2026-12-03T21:31:19+00:00"
     },
     {
       "id": "06a8f85ab69c5261",
@@ -359,6 +635,7 @@
       "region": "Global",
       "section": "commercial-finance",
       "published": "2026-12-03T21:04:37+00:00",
+      "direct_source": true,
       "summary": "“You have proven over and over again that you cannot be trusted to tell the truth,” Sen.",
       "key_points": [
         "Jack Reed, D-R.I., told Nvidia CEO Jensen Huang during a Senate hearing."
@@ -366,14 +643,14 @@
       "summary_origin": "publisher preview"
     },
     {
-      "id": "dadc01f3e93413d1",
-      "title": "Anthropic Stock Surges 44% in Six Sessions as AI Encryption Concerns Grow",
-      "description": "Anthropic Stock Surges 44% in Six Sessions as AI Encryption Concerns Grow Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSWJEWTRZRmdiMWFHcTZLQ3NXWnBDQ1JtNWZPZlNFUFpyTVBsMnBsdy0zbnJhM0YtTzQ3VXNjNVRZNE9HUm45bU5pS2p3bm8xTm5FQ21CYTFrNEtpZVNhYlZKWGFmcWpqT1VpTlg2RWU4SnFpa3h1aHRHRUZEb0NnYllya1BlcGRVUzc5Y0RSdFRYUDlaTHh4UmtDRUFXWmc4eEE?oc=5",
-      "source": "Coinpaper",
+      "id": "961ceed3242dd2bb",
+      "title": "Earnings Calendar and Analysis for This Week (November 30-December 4)",
+      "description": "Earnings Calendar and Analysis for This Week (November 30-December 4) Kiplinger",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2JlZjF1QU9yZTBqNVJ4aXJUUjVFMDA4SWxPdEVienI3d2dFcFF4Z3BVNE40LWxmOHV1REljUVFaSFY3X2FrQm1xV2NMYWY3SHRoOFdhMXc2ZWFyZGtYTGV3Ul9lY1htRExZOFpMLXJGRWVRSWU1dTBUcjVSc0lEckdXTEhkck45Ujh3?oc=5",
+      "source": "Kiplinger",
       "region": "Global",
-      "section": "ai",
-      "published": "2026-12-03T20:24:53+00:00"
+      "section": "finance",
+      "published": "2026-12-03T20:19:57+00:00"
     },
     {
       "id": "456f4457ec59d982",
@@ -386,23 +663,6 @@
       "published": "2026-12-03T19:05:11+00:00"
     },
     {
-      "id": "a9daee7532eb62f3",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-03T18:53:03+00:00",
-      "summary": "A humanoid robot on display at the Smart City Expo World Congress China has proposed new rules to stop people falling in love with robots.",
-      "key_points": [
-        "Under the Information Ministry's (MIIT) plans to curb what they call \"excessive emotional companionship\", the humanoid robots will be required to remind users constantly they are not, in fact, human.",
-        "Users will also have to give consent before physical contact between themselves and the humanoid is initiated.",
-        "\"The industry has long lacked a unified, rigorous set of ethical standards,\" MIIT said."
-      ],
-      "summary_origin": "public article text"
-    },
-    {
       "id": "0e32e8af344a963c",
       "title": "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure",
       "description": "Dow Jones Industrial Average (DJIA) stock market today: Seven-day winning streak under pressure Beinsure",
@@ -413,46 +673,6 @@
       "published": "2026-12-03T18:35:11+00:00"
     },
     {
-      "id": "975e1ffbb9c0170a",
-      "title": "The dollar index hit a multi-month high",
-      "description": "The dollar index hit a multi-month high Baku.ws",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YWGNyOXI0NXBUMmwzZk9iUnRDX1VBS3pkZDZ2SUJLZEJCdC1JalpmRnVHc3Rha0FBUFZLekl6SHc3Sms0eFFpd2RDSExWYlZnRWZ5Vkxoc0gwcmR3MGVSVVZuUDFmNmFVWHlTWjFDSUhjQTQ0?oc=5",
-      "source": "Baku.ws",
-      "region": "Global",
-      "section": "economy",
-      "published": "2026-12-03T18:14:00+00:00"
-    },
-    {
-      "id": "e62c8c8bbdd4c52c",
-      "title": "Chime Financial, Inc. (CHYM) stock price, news, quote and history",
-      "description": "Chime Financial, Inc. (CHYM) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EMjBjUFNwdnpHRDJlcTU5SGFzTzdIaUdqSjZMSDZNenBualVSYkI1R2IxaXY3X1ZKSlQ0dl9MNzc3RW55TGljbks1NVZIczU5LWc?oc=5",
-      "source": "Yahoo Finance UK",
-      "region": "UK",
-      "section": "finance",
-      "published": "2026-12-03T18:03:12+00:00"
-    },
-    {
-      "id": "399f54e04b8a7f88",
-      "title": "What a Century of Economic Growth Tells Us About 2027",
-      "description": "What a Century of Economic Growth Tells Us About 2027 Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT1ZCWFJXQkgySWxEQnN4RXd3dHJ0N3V2VDZUMTV1ZzUzenRhVG10d2ZwVGdScXZqakI1UlZfdERyRUVPN1NhU0hZQTBrazFVcVB6N3VZUUdCMXlBMG56cHhzOG1FUTBHVmFWaS1Fb1hod3RqSl9VMHBabWNEUmZJYmN4enFEc1BOLWZRcUxBNm56V05O?oc=5",
-      "source": "Yahoo Finance",
-      "region": "Global",
-      "section": "economy",
-      "published": "2026-12-03T17:58:36+00:00"
-    },
-    {
-      "id": "2a1d53a3d3107a63",
-      "title": "IonQ (NYSE: IONQ) stock price forecast: Wall Street sees 59% upside",
-      "description": "IonQ (NYSE: IONQ) stock price forecast: Wall Street sees 59% upside Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3VjWW1ueU93eUhBcUlwYkZhWk5mY1Q0alRJeldIYUFvbTRMaXFBR3MzQmRlTUs0TGliLXh4TVNYamVrbmF1OHB2V01UTmJHZXE1MGFCLTJaSFZYLW1CUmh6aTdoa0t4RU9PQmV6eXh0OHFBSC1lRmxidWpnZTJSeWd3?oc=5",
-      "source": "Beinsure",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-03T17:55:10+00:00"
-    },
-    {
       "id": "c3487fc4928afb86",
       "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts",
       "description": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts Beinsure",
@@ -461,24 +681,6 @@
       "region": "Global",
       "section": "finance",
       "published": "2026-12-03T17:50:10+00:00"
-    },
-    {
-      "id": "46ca9e023ca81abf",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "description": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-03T17:49:22+00:00",
-      "direct_source": true,
-      "summary": "Fintan Slye said he believed now was the right moment to step down The government has backed a changed in leadership at the body running Britain's electricity network, after its chief executive stood down on Thursday.",
-      "key_points": [
-        "Fintan Slye resigned as chief executive of the National Energy System Operator (Neso), saying he believed it was \"the right moment to step down\".",
-        "Concerns have been raised about operational issues at Neso in recent months, and an independent investigation found engineers at the body had \"high levels of stress and concern\" about their ability to ensure…",
-        "It comes as it emerged Britain may have come closer to blackouts during the summer heatwaves than parliament was previously told."
-      ],
-      "summary_origin": "public article text"
     },
     {
       "id": "fe33f148c3422e49",
@@ -531,16 +733,6 @@
       "published": "2026-12-03T17:06:24+00:00"
     },
     {
-      "id": "255d753c264a2f39",
-      "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge",
-      "description": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
-      "source": "Beinsure",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-03T17:00:10+00:00"
-    },
-    {
       "id": "56cc6f2cd1c84c0f",
       "title": "Walmart AI in Grocery: Sparky, Agents and Retail Media",
       "description": "Walmart AI in Grocery: Sparky, Agents and Retail Media Food and Drink Digital",
@@ -549,26 +741,6 @@
       "region": "Global",
       "section": "supermarkets",
       "published": "2026-12-03T16:56:56+00:00"
-    },
-    {
-      "id": "d1acba7d0de291f0",
-      "title": "UK Benchmark Index Closes Flat; Private Sector Output Expands",
-      "description": "UK Benchmark Index Closes Flat; Private Sector Output Expands Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS2FBQ1VIYVBFVHJHN1JlSXY2NHRSZDExbE5ITkUxQWhXbmUxR1Z1eWdrUHNDWkYyVjZQY1pLeDFQWWpIVERVdG12eWJBa05NVmNPek11VGlWdGFKNFg5YjY3TVZ5V3B0NHlONW9IUG1OVkVoVlVkMGRYMVp4djg0VGVmNjBRdw?oc=5",
-      "source": "Yahoo Finance UK",
-      "region": "UK",
-      "section": "finance",
-      "published": "2026-12-03T16:48:34+00:00"
-    },
-    {
-      "id": "2e4276fb76ab3859",
-      "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
-      "description": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
-      "source": "Bloomberg.com",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-03T16:42:13+00:00"
     },
     {
       "id": "dfcbfcf54bace6b0",
@@ -595,6 +767,36 @@
       "summary_origin": "publisher preview"
     },
     {
+      "id": "d493cad7a76d25cd",
+      "title": "The £35 Morrisons Christmas dinner deal has a detail that could save hosts hours",
+      "description": "The £35 Morrisons Christmas dinner deal has a detail that could save hosts hours in-Cumbria",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFBXMTZ0aklnUEgzZWVSem5TX3lwZFhENE9vX3pXTVppbkdNVzVLdUgyN1lGZE9KTzZPZWNCekZFNy15cVNyeUxpQ2x6ZUVoVWd1bHRtNTI4TVB5YnpJa0Jnb3Q0SVFTSmhWb0lVVHZMbHpiMzNrelBGVjJ0bFRGMVhEb05HVV9zXzNKaFJNcmRmZUJ3c3JwWWU1eXlzSFU?oc=5",
+      "source": "in-Cumbria",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2026-12-03T15:39:45+00:00"
+    },
+    {
+      "id": "cec88ed038de5ee8",
+      "title": "Citizens Financial Group, Inc. (CFG) stock price, news, quote and history",
+      "description": "Citizens Financial Group, Inc. (CFG) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03NDNMTVNvVW1IWWxzVjFLU05sWFgzSTA3UmFUQmZvLXVTM1hlbzJRSW01cGd4SFFzc09fdlMxSm94c0M5eWtDU0xaYWhaU0RF?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-03T15:31:01+00:00"
+    },
+    {
+      "id": "a989cd1b1620a391",
+      "title": "FCA issues statement on agentic AI in financial services",
+      "description": "FCA issues statement on agentic AI in financial services Lewis Silkin",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXQzRzZud0RsdVNtUk04Mk43UGFLdVYxbnVOaWdIbk40WUtrckFpQ3BaUUFwanhUUUZvQkM3cVdKUEZKckhrVFJWUjFmcVFBbHRtbS1adVVYSVUwcGswa2prZ3JFOGJ2dXF1UkJtQkVFT25SMGc2RFJhdFJGY0VqdDNpY1h4ZjNHR01WMGZrTlIyN3hUOGJQcFBiU1ZuTzdWc1JvYUZDREl2S0J5V3FKZl9R?oc=5",
+      "source": "Lewis Silkin",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-03T15:18:29+00:00"
+    },
+    {
       "id": "0e369750dcbf38e5",
       "title": "UK shoppers are spending online while the high street stands still",
       "description": "UK shoppers are spending online while the high street stands still London Business News",
@@ -605,42 +807,14 @@
       "published": "2026-12-03T15:09:35+00:00"
     },
     {
-      "id": "c429ad0fae584993",
-      "title": "Britain’s Unexpected Resilience",
-      "description": "Britain’s Unexpected Resilience Haver Analytics",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVTGVMOUNCRmdIS2hoVS15a0U5eFNwZ0RISmJxZnRkc2ZtV1VSemo2NWVPREhZWGp5YUhWTEtzUVdmWTE5WngwT09DSWJqdzNyVDFhVUp4V3VhcnhSZ1ZSTzA1czhfZEo2eEVyU2c2SQ?oc=5",
-      "source": "Haver Analytics",
+      "id": "bc727632bf7d2496",
+      "title": "BGC Group, Inc. (BGC) stock price, news, quote and history",
+      "description": "BGC Group, Inc. (BGC) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13NjY0MlctUllfTmU4bHpUazhKQkFIdTYtMmJoMzhlRHJGeHQ5VE5yYm0xVU0xVGEyVXl3Z1VBcjF3ay03emkxaXVVQWdpWUpr?oc=5",
+      "source": "Yahoo Finance UK",
       "region": "UK",
-      "section": "retail",
-      "published": "2026-12-03T15:03:57+00:00"
-    },
-    {
-      "id": "a446e53fecbe69de",
-      "title": "Salmon Scotland censured by Scottish Parliament over lobbying",
-      "description": "Last night, MSPs agreed to censure Salmon Scotland under the Lobbying (Scotland) Act 2016. It is the first sanction under the act",
-      "url": "https://www.thegrocer.co.uk/news/salmon-scotland-censured-by-scottish-parliament-over-lobbying/726605.article",
-      "source": "The Grocer",
-      "region": "UK",
-      "section": "supermarkets",
-      "published": "2026-12-03T14:59:00+00:00",
-      "direct_source": true,
-      "summary": "Last night, MSPs agreed to censure Salmon Scotland under the Lobbying (Scotland) Act 2016.",
-      "key_points": [],
-      "summary_origin": "publisher preview"
-    },
-    {
-      "id": "be2adda9e477cfee",
-      "title": "English spirits distiller Witchmark looks to crowd amid rising sales",
-      "description": "Funds would be used to ‘grow sales with existing trade partners, win new listings across the UK and increase production of English single malt whisky’, Witchmark said",
-      "url": "https://www.thegrocer.co.uk/news/english-spirits-distiller-witchmark-looks-to-crowd-amid-rising-sales/726606.article",
-      "source": "The Grocer",
-      "region": "UK",
-      "section": "supermarkets",
-      "published": "2026-12-03T14:56:00+00:00",
-      "direct_source": true,
-      "summary": "Funds would be used to ‘grow sales with existing trade partners, win new listings across the UK and increase production of English single malt whisky’, Witchmark said",
-      "key_points": [],
-      "summary_origin": "publisher preview"
+      "section": "finance",
+      "published": "2026-12-03T15:03:47+00:00"
     },
     {
       "id": "dab434f7ac7eeb98",
@@ -653,6 +827,16 @@
       "published": "2026-12-03T14:06:00+00:00"
     },
     {
+      "id": "df88e0318253cbfa",
+      "title": "Europe's major lenders post double-digit aggregate profit growth in Q3 2026",
+      "description": "Europe's major lenders post double-digit aggregate profit growth in Q3 2026 S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWHlMSjFNeEVvd1Q1NF9NLXl4UDU4bzRuZzhWcXNfUXJNOXlmRi1pT2Y4MmhLVzlLWnNtbTlXaUwwTFFGbDNLMFZTc0pGem1DYVVOSDlscDFwdjU4M0RRcWdpZGU3NnNMaE1xaXh4UFU4YTRmV0pQTDRLU0xrSTVOVXVEN0tBMmN5OWVJcTg1OHl1QnBYVTVrSGI0Y29xNUh2SE5XWDRYWVZOYm5xZ1ZDRFVGZDk0NlRiTUxJd3FaT0R0WklKWHNrUnctamRKSHVwTU1sZmNaRmp0QXBXRHNuRERpQ3VMQ0RNemFudHFsdTVBUDRoMzdF?oc=5",
+      "source": "S&P Global",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-03T14:05:57+00:00"
+    },
+    {
       "id": "1d30762e625acecc",
       "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
       "description": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat NBC News",
@@ -663,104 +847,14 @@
       "published": "2026-12-03T13:56:00+00:00"
     },
     {
-      "id": "9e7ad0099d1530b4",
-      "title": "Tariffs, Turbulence and ‘Plan C’: North American Produce Leaders Navigate Uncertainty",
-      "description": "Tariffs, Turbulence and ‘Plan C’: North American Produce Leaders Navigate Uncertainty The Packer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDQ1UVRXQThEUTNMTmFKNndXajZ2cWo5ZWpKRkVNTG5lY3dDM09fRkRVZXJCUExyeE9Rc2t3QUVvcngtbFRyOWpJU29LNDc0UTFRLUlEZWMyRVE3ZHZyb0FDOHcwWjA1MkVIejg4ay1uOHRXdm5SZHMwWmhYTU9nb3p3c1lrbGpxa0lLTThwbGdidVhiZll3TURMTmd3M1l1alZfcDNkWXNmelcyamVWQXFn?oc=5",
-      "source": "The Packer",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-03T13:28:00+00:00"
-    },
-    {
-      "id": "41c15be35c5359c8",
-      "title": "Costco reports 11.9% increase in November net sales",
-      "description": "Costco reports 11.9% increase in November net sales FreshPlaza",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVpFd1JNUGZfcHYwNkRhMkRHd1UzSFJRVzJLLWNXV2ZPSGdsUEZGczdKY0JZdjJOZU1ON1pDR25pODlYQnFmRjdMQy03RjJ4NUtQR2ktVkl2a3NxY0RFMkxFVzFGajlLS3FqUXM2QkVKZFVpM1lHclNqZTVxVlRRNUJMdW1vSnpsVXhFOFBoN3N3OUNtdUVabFVoV0N2WnRqcDNpdm8yQ2lzNVFw?oc=5",
-      "source": "FreshPlaza",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-03T13:16:57+00:00"
-    },
-    {
-      "id": "bb5f4d7395bb5ca0",
-      "title": "Apple, Google and OpenAI Back Faster Shift to Post-Quantum Security",
-      "description": "Apple, Google and OpenAI Back Faster Shift to Post-Quantum Security Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3ZkY2k2d0RMTUYtR09sai1QZkc3ZF81Sy1zSDk3XzJ4SUdVZkNTcURlcUE1NXJCQUt2WHpDNENCRVI2eE1lVkNnMi1PdElIbXFUMDF1d1FMY0taaVo5bmxGSTBaa1FNcTNzWUNHbTd5V3FBR0pydVZoWnpsX1RsWlpKTWN3R3ZzcW9oSXBDbXVic3JuV3dNQ3lUb18?oc=5",
-      "source": "Dawan Africa",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-03T13:06:01+00:00"
-    },
-    {
-      "id": "a269ff62ef596e3e",
-      "title": "Anthropic's AI finds a weakness in next-gen encryption, NSA asks organisations to upgrade immediately; Ap",
-      "description": "Anthropic's AI finds a weakness in next-gen encryption, NSA asks organisations to upgrade immediately; Ap The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOQ1hRR0I4N3Rpajg1VTAxU3ZiSlRqbHk2LU92LVcyWkVQSDIyUmxzSXlXdFZtNjJpZTB6U2pURU04TnVscFlUOUZqT0dfbV9aSFZUQmkyV0tZYXRqWlhsT1ZwN3JYdVlpMjc3VHJfZFBNM1U0ZXRmcXlpX2l4dUN1MWUxc2lkaFZWWENkQ1pIVVlabk8xcGJIM0tLUVYxZlZJWDhDMzRnemFVWUh5ZloyRGRSQzJPQzZXNGZ2Tng1Tms5clR0eDFIdWNjTUloekQ5T00ydklnRFVtRV95LUhVLVoxVDBfRHNUS3RwdlJFX0MzSFZoYW1sdUxqakZUWEVYWGJfT2xfeE1hR3F3RUtEb25nc3pOLXhJNFB2WjhTNHlZQnFBcXMtMGREY1dxQ2diYmxUUkRSbVdqbTY2N1c5TEJqTGRJcW_SAcwCQVVfeXFMTWVJWkJ2Q2hwZUFMQlRmR3R2NGYydTVMSm5aVXg5T2xlQVVxWXl2a0RxZVhIX2VKWnNFM1F0M0R2ZGdXakIyZDlsdkVjYkszUlZQZHVaUDVPcVZfaExYbHk0RnFqSlpDb0xuQkFROXYtZEYzbXdRZWQ5UGNkb21MTzZFN3VUQzV5NlJGZmFZdXlCVDc2TXVhMUl5VkJ2NDBnM2JJRWk0QnQ1WXRGbkFfVUVJaW45b1RWckIxVlJlSlJxRVpGYkp6dnRKZTRXU2twV0gwQ29iWXdvcW1Sc19xZ1FCWl9sTkhycG1PYW94UnNBN3lsOVBCVzh4UDB5UURQbXU4a2JfeGRiMDNKVFF3bHVyc1JucnVpLXhxUG9QVlhtc0tVYVV1c3NNMjd0YlIzLWdTTkdWWE1FOUdEQ0R3bVpCTUlHX3J2RE5XZ1M?oc=5",
-      "source": "The Times of India",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-03T13:00:00+00:00"
-    },
-    {
-      "id": "fc648867b1a8dc45",
-      "title": "Yaspa & Mindway AI partner on safer gambling checks",
-      "description": "Yaspa & Mindway AI partner on safer gambling checks IT Brief UK",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajBPMEx3azF6TjhOMF9WVjFWSTFyQlhlRUc1SllQMV9XaUNlZndoclp2aG11T1RQRE55X3F0c2tzSHRxMWJFRFZsQ2lPeGg0MGtnX3N0dzgxTXMweklfTGFFd2QxYk04eG1XdmhwQjR1bXptZ2l1Qm8xNDQtMzRjaVRlVQ?oc=5",
-      "source": "IT Brief UK",
-      "region": "UK",
-      "section": "ai",
-      "published": "2026-12-03T12:41:00+00:00"
-    },
-    {
-      "id": "d198ffc52d3c5949",
-      "title": "Fintech4AI Report: 75% of Fintechs Prioritize AI but Strategic Bank Partnerships Lag Behind",
-      "description": "Fintech4AI Report: 75% of Fintechs Prioritize AI but Strategic Bank Partnerships Lag Behind FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGI1Y2h5Q2RYMkJmdktNWTJDUF9iY3l3TTZJZUVIcjFpQVR4a1Zodm4wRmdZQU91NFdIczkwZWJ3Tk1xbno2LXhhaHlTYWdQcVJBaGdDWHZiNzJxSjBmSFZEOFo2VnY4NUpRc2gyVkdaaV9iZkxBMlctTnVJUnpHdWs5MWxRbG5aXzIyLWZ0YXo3eFBDTTdWNGxoazdhZEs0S0FfbUZkLTd2TDhmTWJrYnBOOA?oc=5",
-      "source": "FF News",
-      "region": "UK",
-      "section": "ai",
-      "published": "2026-12-03T12:38:42+00:00"
-    },
-    {
-      "id": "23c55e5a9679eb86",
+      "id": "c1d4580d4231c908",
       "title": "U.S. Polo Assn. Targets $1 Billion in Retail Sales and 1,000 Mono-Brand Stores Across India in Coming Years",
-      "description": "U.S. Polo Assn. Targets $1 Billion in Retail Sales and 1,000 Mono-Brand Stores Across India in Coming Years Cincinnati Enquirer",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMm5Jc2h0aGFlYzdnTGMxVERBU2ZDZm03Rk5hWmxMMUhOVFdocElFRWhwVm9mR09RclZTOGhTQS1xNHdDbU1adHRtMGlFRXhPamlJWnNVLXdENmQ4ZWdUcWkzWlhTcnZMQ3M0VXV4NUVQZ1o2RTBLc3V5TnZUdVBCU21LOENOU2FVLTdobVFMQW1sRHJwaVZkRHk1a0dvOHJHMW0weVBQbHYxZUlFS0xtdHAwa1dhaE1Qd1RvZWEyUEZUaU5NTXI4WE1VdjdpVzlfVHZmSE5zSU03XzlsemZFalB3WHd3OUxqXzJIdHlxaw?oc=5",
-      "source": "Cincinnati Enquirer",
+      "description": "U.S. Polo Assn. Targets $1 Billion in Retail Sales and 1,000 Mono-Brand Stores Across India in Coming Years The Columbus Dispatch",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMERLd3BoT1owRGNETTVNYldNNWZjczl0OVA5Zk83SE9ZaXN6eTU0UURLT1hJM2g0Nk8wYS15MHYyd3hKNWN4TnVxNU4yRllmT3ZjTVJZU1pDT2pNQ3FwQU0wb2dzM3pKcDU4b2xFUWM2RlYwNWRtUDFpVDNCUDgwRXY3cWYyOUlDTVlfdS1CbnNZbC1mV1BZLXc0dE9xQzdFbEwxdVhibXRqc1VLZ3ZrLVBmcS1IYVEzQVI5elBNS0wtd3lHQ0lFOS1lSUJSZnZ0OERYNHBkWmFPbGc5bXBPVDM0VDV2TGVCdXdNcw?oc=5",
+      "source": "The Columbus Dispatch",
       "region": "Global",
       "section": "retail",
-      "published": "2026-12-03T12:34:33+00:00"
-    },
-    {
-      "id": "9e4d4c2a95a872b4",
-      "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs",
-      "description": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-      "source": "Bloomberg.com",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-03T12:05:17+00:00"
-    },
-    {
-      "id": "078aee02935aca3f",
-      "title": "Guinness adds mini keg format for social occasions",
-      "description": "The NPD utilises Guinness’ Nitrosurge technology, pioneered by its handheld Nitrosurge device",
-      "url": "https://www.thegrocer.co.uk/news/guinness-adds-mini-keg-format-for-social-occasions/726574.article",
-      "source": "The Grocer",
-      "region": "UK",
-      "section": "supermarkets",
-      "published": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "id": "2bc9555fbd836ed4",
-      "title": "Grocer Kroger misses comparable sales estimate as consumers trade down",
-      "description": "Grocer Kroger misses comparable sales estimate as consumers trade down The Lufkin Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWlFTdGZCVkxEQndwZ2p3eU1ldXhpbW4wTFhNMXM1M1JEUXd6anUtWl9UR2lUX3M3UHRkT0RDRUp1QzhaSkotZVRVcGhsbVlLYUIwZzM1SkRMb0FjLWJaMVV2d3ZYVC1oMUIzYV9nZ1VfOHpMU2NKS29XQ1RiLUhlbDNDYW84cUxpRXJQZ0ZadjVfVUxhQXVnUHQxa1FfQlprd3RCY3c3YzlhLTBVeUZHTmdKaERENEI1OHAtbzlnTnJxZlY2bnNEMnlKY1ZiNlByYnNZTG1Ud0lZNmJmLUNETVNHUURPUnNYN2EwS3dLdXpDOGVpamNIXzJHdlJaWUU?oc=5",
-      "source": "The Lufkin Daily News",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-03T11:58:40+00:00"
+      "published": "2026-12-03T12:48:43+00:00"
     },
     {
       "id": "baa8fc20b322cf7d",
@@ -773,14 +867,14 @@
       "published": "2026-12-03T11:57:21+00:00"
     },
     {
-      "id": "8d91fa32e9b4f086",
-      "title": "NIQ Launches Beauty Channel, Advancing The Full View™ of Beauty",
-      "description": "NIQ Launches Beauty Channel, Advancing The Full View™ of Beauty Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONjJmQkFpXzdJeklMU21LcHhoYWlrQmVvdnFiMVpfdF9PTS12TXBOWDhHR295dEFJMFI2dlVUaG94S01YNDJFSndiU3Z6NzlTMWxLcHhUX2hrNTBnWmt0MHoteXh3YUhhRm80OTBvY3JOdkNGclA0V1pTSXdhZVZpakRTTGVpY2hrRF9sbHN2NEdkd28xT082OFM1UXZCUzQzQ3o4ckFLVQ?oc=5",
-      "source": "Quantisnow",
-      "region": "Global",
-      "section": "retail",
-      "published": "2026-12-03T11:54:15+00:00"
+      "id": "b97160f3939d5610",
+      "title": "Grid bottlenecks push UK balancing costs to £740 million",
+      "description": "Grid bottlenecks push UK balancing costs to £740 million Enlit World",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLXNWdzlLSi1JT2lRd2RTUDRoemhYanVUN1Brc0hIdFNGdi1BdzJHdE1HMl93YXNQWVhjUFN6Vzc1NUJ2WGItNjN2Tng5bGcxMkJXMHd6ajhqNEJnTVlOeUh5UHJIcXZ2Y0RWUGJRR2lTUlVGYm9ERjBPOUg3NGd6TW8wZlozdzFxTUpWWFN1eVM?oc=5",
+      "source": "Enlit World",
+      "region": "UK",
+      "section": "energy",
+      "published": "2026-12-03T11:33:19+00:00"
     },
     {
       "id": "6eec5790e4175a4e",
@@ -793,36 +887,6 @@
       "published": "2026-12-03T11:24:12+00:00"
     },
     {
-      "id": "a96c14a458925e26",
-      "title": "Iceland Foods appoints new head of retail media",
-      "description": "She joins from retail media operator SMG, where she worked with Co-op and Asda’s retail media teams",
-      "url": "https://www.thegrocer.co.uk/news/iceland-foods-appoints-new-head-of-retail-media/726591.article",
-      "source": "The Grocer",
-      "region": "UK",
-      "section": "supermarkets",
-      "published": "2026-12-03T11:21:00+00:00"
-    },
-    {
-      "id": "ce43401e8bdbf25b",
-      "title": "The Biggest Barriers to Circular Returns",
-      "description": "The Biggest Barriers to Circular Returns Logistics Business",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmFHcGU3SHRpLTVmU1NVRVVSQnMtWDQ2OVlzNWZITDllX21pSjNReFNNTkVnUk52RWJlMjMySzBENUUtOEV2ZW9ZVzNtaUlZd21ld2Zva0E5NzJKblJjMHNHa09JZnNNRUhRQVp1SkJhZzBpUmVwQ0xqNHVoTW5kMk1YVEZOUjU5bVpjcHJPZngybm14TXE4VDQ5UUU0M0N6cU44bTVn?oc=5",
-      "source": "Logistics Business",
-      "region": "UK",
-      "section": "supply",
-      "published": "2026-12-03T11:13:29+00:00"
-    },
-    {
-      "id": "09370f89f7c795f8",
-      "title": "Pensions Ombudsman plans process changes to tackle rise of AI complaints",
-      "description": "Pensions Ombudsman plans process changes to tackle rise of AI complaints Pensions Expert",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODFVQ1N6bGJVMFdQSi10ck41ZDlwdnRmYzhneEN0S1dFWFZ3bkV4NEsxa1hieVI0eXBiR0otTFF3SFNrU0s5Y3VsUG4zdk1xUXJrN092bW1Cd3REWmtlUXZKdk50cHo4RC0zNnUzdThaVHQ3VUVYWWx6TEk4OEdVRW1QNmFwRkE4YURLSlVqaUtKVFo4Y1h1cWR5di10aHMxZkk2Q3RjdGFzTDhQOENpSl9YNF9tV1h1LTBoVDY0UGhfRXE3UGphQw?oc=5",
-      "source": "Pensions Expert",
-      "region": "UK",
-      "section": "ai",
-      "published": "2026-12-03T10:53:17+00:00"
-    },
-    {
       "id": "7ebcb90c6b03775e",
       "title": "OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not ignore this’",
       "description": "OpenAI, Anthropic, Google and Apple warn world to adopt advanced encryption as AI advances: ‘Do not ignore this’ New York Post",
@@ -831,26 +895,6 @@
       "region": "Global",
       "section": "ai",
       "published": "2026-12-03T10:34:00+00:00"
-    },
-    {
-      "id": "f55f0bffe70b1570",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "description": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption The Verge",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzRrc0pISTZyMm5NZVRPbmxPZnRkQk81NVNWcExtakdVazV4Y01qMERqZGtZQU51eElYNzJULXVNUms3RXEzb0pFcFcwSWtpMUpZUHBpQTMybWd0dzUwRHFfZVd4OGR3aDVJSmV4UVF1MGU0TU5CR3J0bzNocU1MTUhNMGg4YmVVU3NHYVJWWU0tOVVEOTlIRU9tR2ltWjdFdnc0aWx4Nko1WTR1cktfVjJTenk?oc=5",
-      "source": "The Verge",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-03T10:28:30+00:00"
-    },
-    {
-      "id": "d2eccc6eb9b950d2",
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-      "description": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSTVMejgwUU5QM0tKYllRVjdGTklMeXpvZTZWTG1TazVHMExESWdKTFJ0ektrcDVVT0xDZ25NMjM0WTREdHJXQXlCb0dMMi0zQzc0bHQzQmhJMmZDNHZ2OWluNE04NUcxUVVTcDZZSlMzTVlrMUZhTWpRd2ltWmszUnR0RTBQWFVkRk5yTWEzSzNBTjZOb0d6dHNNVVVTd2E5NkFaUHdGSENrRlQxWDVVdHVRTWJyNEVW?oc=5",
-      "source": "The Globe and Mail",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-03T10:10:59+00:00"
     },
     {
       "id": "980c1610e9a70537",
@@ -873,6 +917,26 @@
       "published": "2026-12-03T08:32:42+00:00"
     },
     {
+      "id": "5f74d118cedca7cb",
+      "title": "AI-Related Trade Will Likely Drive More Than Half of Global Trade Growth in 2026",
+      "description": "AI-Related Trade Will Likely Drive More Than Half of Global Trade Growth in 2026 SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUk41LWdTYXRPcXUzOTk3Ym53YWVrTmtvRzVTakgxazVtT3RtbnJxNElXaGUyTE04U1g2eWh3WHF2QXNsa21tT3dDYWJQWm5yQ0luWjU3Nm9xZTQ4SGd4aFFiYWV2SWdra1FvLTJsZEtsdWtlQVlaZlR2UkI1cVNJUUxRaTNUUkh5TFZmYVIxT09ZZFRPcFBraE1Wc3NUTnhhVWlQdURoSElhLV94OGJoeTBGUmM2V0NwS2stenBFTmZtc2xkVDZoZ1JYOFRXUGFpVXlWQ0RhMmY1N2pwbDBKZ2NIYUUxOUVFZk9kTllrZzBKcUFhaHJBR2JEZHhEbHhJU1E?oc=5",
+      "source": "SupplyChainBrain",
+      "region": "Global",
+      "section": "supply",
+      "published": "2026-12-03T08:25:34+00:00"
+    },
+    {
+      "id": "521bb4fb19509fd4",
+      "title": "Navigating Cross-border Disputes In The AI Industrial Revolution",
+      "description": "Navigating Cross-border Disputes In The AI Industrial Revolution Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX096RDFzbGdtMVk5ZzBaRnBSYnlMLTlsYmJIaUJ6ZWE1SlhiNGR2SlUwTEQxLThEeUtUa3ZqbFY5bWVNN2oxU3IyeG0zSTJZZGxwaE9DNERuTlQ2a3Jmb1NwNXV2a0U1M2tqUEJtQjZEZ2ZqZHd2WENMV1RNOGpJdk5PQXJqWDYwUWktOUVtdm1fWTF2dk5KbXNXM3NReV85OWFzeUhFV0hwSFAyM2YxOE9ZbmZkY0tleWIwaGx6SDhzZnNnWE1remtrd1JIN0ctRjhoLVFKNTExcXJqVnVSM1dpNDA?oc=5",
+      "source": "Legal 500",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-03T08:24:38+00:00"
+    },
+    {
       "id": "25a3acd259679435",
       "title": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption",
       "description": "Amazon, Apple, OpenAI, Anthropic, and other top AI, tech companies urge move to stronger encryption Fortune",
@@ -893,26 +957,6 @@
       "published": "2026-12-03T05:33:25+00:00"
     },
     {
-      "id": "21638dddc3416774",
-      "title": "Alpha Bank S.A. (ALPHA.AT) stock price, news, quote and history",
-      "description": "Alpha Bank S.A. (ALPHA.AT) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzd2pfeUc4VnBNVVhwcVZUQ283dUVibXh6MTE5eVJaM1YyT0VwVDhHVU96WmhzVzdVZGc5YUhFajZwNGxSckpLNmhvdHJvQ3J1b283UlhOcw?oc=5",
-      "source": "Yahoo Finance UK",
-      "region": "UK",
-      "section": "finance",
-      "published": "2026-12-03T04:33:21+00:00"
-    },
-    {
-      "id": "cec88ed038de5ee8",
-      "title": "Citizens Financial Group, Inc. (CFG) stock price, news, quote and history",
-      "description": "Citizens Financial Group, Inc. (CFG) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03NDNMTVNvVW1IWWxzVjFLU05sWFgzSTA3UmFUQmZvLXVTM1hlbzJRSW01cGd4SFFzc09fdlMxSm94c0M5eWtDU0xaYWhaU0RF?oc=5",
-      "source": "Yahoo Finance UK",
-      "region": "UK",
-      "section": "finance",
-      "published": "2026-12-03T03:54:38+00:00"
-    },
-    {
       "id": "42bc33bb14852b93",
       "title": "Hedian Agriculture Secures Angel Round Financing for Low-GI Wheat Business With 100% Pure Wheat Ingredients",
       "description": "Hedian Agriculture Secures Angel Round Financing for Low-GI Wheat Business With 100% Pure Wheat Ingredients 36氪",
@@ -923,40 +967,14 @@
       "published": "2026-12-03T03:13:35+00:00"
     },
     {
-      "id": "7a2ed309f7d9603e",
-      "title": "Could Holiday Sales Make Online Retailers ETF IBUY a Standout?",
-      "description": "Could Holiday Sales Make Online Retailers ETF IBUY a Standout? ETF Database",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0dOc2lWVlRmQjRfTGNNMC1PNXEydGdaaTFERW1fS1RWT1NBNVhlUTZLcTFMOUNTZ3Q1UUlENktMMlltWERfRDNkaWlseGplWktEdTkwbndEMzVoc1FQbE9oUGJ2bkphTlJJakhjNWpoWGR0TlUtN2IxTjZ5eUR1M3F4ZWdnOWNvX1E2bUVRVERELXgzbVZ1d3dCam5ubTlDbEozZlVvNTJ0dm1pQ0E?oc=5",
-      "source": "ETF Database",
-      "region": "Global",
-      "section": "retail",
-      "published": "2026-12-03T03:01:37+00:00"
-    },
-    {
-      "id": "fc0dd9fb7ebe4ebd",
-      "title": "Oil climbs above US$95 as renewed Middle East tensions threaten global supplies",
-      "description": "Oil climbs above US$95 as renewed Middle East tensions threaten global supplies Proactive financial news",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeDRCN1pwSV9fZ2xteEIwaTBET2xzc25VOTNUcVQzWVQ5YXE5MEVtM01RVjhYTlp2OTdja2VkSUtkWFJxTHhvRVBTM0FSbG5XYVkyc19GVDEyc0N4c3ZYTFRQbUItNElGUVVEc0QzZlJSZUJlT1lzbDVqSTFHd0t4dEdDNU1hUGdXUDVlSG1NZGlfV1RLaTdiUnNfc0EwLUxjWDlPOThvaGhkLWRCVGRsT2FsUXAtOWdsR29mWWxDUkpyMXBtUS1RcFdVZVZDRXNkeE5QVzA0RmlKZUJORFhuT0YtQ1k?oc=5",
-      "source": "Proactive financial news",
+      "id": "d59987f15aa6a39c",
+      "title": "Oil Prices Rise 3% as Iran War Stand-off Persists - Energy News, Top Headlines, Commentaries, Features & Events",
+      "description": "Oil Prices Rise 3% as Iran War Stand-off Persists - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT05ScjQwX2cxMmpKblVhR2g0enp2S2RWWVZ4aXUyMGZJNUR3bkNwX0tCN1hTcXYzSUdTMlA5djVsQ0F6eE4wOTBfbHlnSUc0b0x2bXZ5UXZEOGhrYWhyVnJPcGJVWHZzM2hPSDB4bW1rMFp1NktuTEdjdDNaZngzX2l0aGVsQQ?oc=5",
+      "source": "EnergyNow.com",
       "region": "Global",
       "section": "energy",
-      "published": "2026-12-03T00:20:00+00:00"
-    },
-    {
-      "id": "550e7502ccd63e50",
-      "title": "Before the Decision Is Made: Where FP&A Business Partnering Creates Real Value",
-      "description": "",
-      "url": "https://fpa-trends.com/article/decision-made-where-fpa-business-partnering-creates-real-value",
-      "source": "FP&A Trends",
-      "region": "Global",
-      "section": "commercial-finance",
-      "published": "2026-12-03T00:00:00+00:00",
-      "direct_source": true,
-      "summary": "FP&A business partnering creates more value before decisions are finalised.",
-      "key_points": [
-        "See how Finance can challenge assumptions, guide growth and shape outcomes."
-      ],
-      "summary_origin": "public article text"
+      "published": "2026-12-02T23:28:27+00:00"
     },
     {
       "id": "1b6af5f878f0e921",
@@ -1039,16 +1057,6 @@
       "published": "2026-12-02T12:02:57+00:00"
     },
     {
-      "id": "e039d17199bfbb27",
-      "title": "ICC Chief: New US Tariffs Unlikely to Spark Broader Trade War",
-      "description": "ICC Chief: New US Tariffs Unlikely to Spark Broader Trade War Global Trade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXhFcDJqSUhfem5TZUxTdkhCWmdLTVY4aHZUVGR2c3o4Sm1sc3Fna18yMGo3SXNFMHFLWU4wazNfSkpTN0FOTkRSQ2lIcFl5YXA0S1U2ZWpnOXhQRkVwTlNqZmVMLVVGSWNyVkdVZTZ4RjBYVkhzOHBHYkZQV0Z0eWdDY0FFcjV5Wk9la3hhNERWY2p4QlBR?oc=5",
-      "source": "Global Trade Magazine",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-02T10:35:24+00:00"
-    },
-    {
       "id": "f9ef9bd2937383f6",
       "title": "Zara owner reveals slower sales growth ahead of Christmas",
       "description": "Zara owner reveals slower sales growth ahead of Christmas Yahoo Finance UK",
@@ -1129,16 +1137,6 @@
       "published": "2026-12-02T08:00:00+00:00"
     },
     {
-      "id": "e09f68efa3bda940",
-      "title": "Oil prices rise amid Strait of Hormuz supply concerns",
-      "description": "Oil prices rise amid Strait of Hormuz supply concerns Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzVWTE5fb04wTW5zY09TNzhZcjlDWVhIaGRfbXJLcmc5RVJldV94SDRjOUxmYnY1SnFsdDZxazB0T1VubUUwT3NDY3QwMm5LLXJDVC0wLW02RjRjWVVlNEs1b3o5eEtVdUR1SFZuT1pkeXJUcUlBQ3RmdmtSd052WmM4dDhfV1NYeHVwdEpQVXp4QWFIUjhYNkRfUdIBowFBVV95cUxOM3h5S09ocmswR1czRU9CY2NzdTAyakF1cHJfaHZ5WVF2SGVHWkQ2ODg4LWdBVTZpSFcxUUVvME5XOXRrVTZhREpkVU13WjI0WDkwM0JsRzJYbjBiRXYtLS1QRGRrLTFZUFZ0bmtBZkdTN1Vtb0V0YzlpdlJMeWYwYUJuaENMMlA0ZTdjMlV5ODdWRHhTcGNJeG5TNWFTQTN2cmFB?oc=5",
-      "source": "Anadolu Ajansı",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-02T07:30:16+00:00"
-    },
-    {
       "id": "acd553de05852070",
       "title": "Job openings exceed forecasts, countering fear of ‘AI Jobspocalypse’",
       "description": "Employers seek “workers who can use AI to address bread and butter business problems,” according to Bill Adams, chief U.S. economist at Fifth Third Commercial Bank.",
@@ -1153,16 +1151,6 @@
       "summary_origin": "publisher preview"
     },
     {
-      "id": "e21990605d4e7fe9",
-      "title": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet",
-      "description": "Inflation Hasn’t Scared Consumers From Holiday Spending—Yet ADWEEK",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemVGc3NmcnRjdHMtN0xUcUlwc25YZllMdWY2N3FpbFVjVTgxZGktTEJRY0tMV3MwLVFfVGpfNFBDTENILUJvY2VJSkZpbU5GR2NXUTNJbnV4ZHZzbkNSMUMySVdjamtCMVVmWjFnLU1xTW9GNzdGM1Jncm9EVUJydDFJRkFLaWhHSE5zM1hFS2RMSjRH?oc=5",
-      "source": "ADWEEK",
-      "region": "Global",
-      "section": "retail",
-      "published": "2026-12-01T17:07:19+00:00"
-    },
-    {
       "id": "c3a812779fce0659",
       "title": "UK milk production loses momentum ahead of winter",
       "description": "UK milk production loses momentum ahead of winter DCA Market Intelligence",
@@ -1173,34 +1161,14 @@
       "published": "2026-12-01T15:00:00+00:00"
     },
     {
-      "id": "e78116060178ae85",
-      "title": "Why retail parks are proving their staying power",
-      "description": "Why retail parks are proving their staying power British Land",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSFVka1FabkdkOFF1Ry1iQW9mYWx1VlB5RThBQ210SzRBV0czY1ppUnd5WnFQekZ1MHk5dk1hV3BoUmExUlZhTUxVSHBZYklxS0Y3MnZwRkUtMHdrbUsweDNJYXhLZkJ6c203UjFNWC1PNFVHQ0ZGNkdBNzlQRWs0cXQyNkJzakNQVFE?oc=5",
-      "source": "British Land",
-      "region": "UK",
-      "section": "retail",
-      "published": "2026-12-01T14:40:46+00:00"
-    },
-    {
-      "id": "b6f940a6c7172c55",
-      "title": "COMMODITY TRACKER: 5 charts to watch this week",
-      "description": "COMMODITY TRACKER: 5 charts to watch this week S&P Global",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTU03R2VLZWFvdzE2ZWlGb2hPdTVIV0VtT1hQNUVQU09ZbDlmeGsxWHNaVzN0anU1bXh5cWw2dlZGak43bUNLR25VTWcycDFuUWpqdzMwSF9zTHlLWmNZT0dTajRfQVhsSUlRVHRHd1NrYnBnQ3BhX3BzcHRzYzVyVHZ3eHhkT2tENUZoUEVBd0NYdmtlV1hUalV2RlZyeHhQNEZhM2pic0J6cTFLQzR0ZW1UZURFcTJrRWZBT1dnaDY0ejFOdHRmQlYteVQ?oc=5",
-      "source": "S&P Global",
+      "id": "95328fcafa314de6",
+      "title": "Global-e Sees 33% YoY Uplift in Global E-Commerce Sales Throughout the Promotional Period Ending with Black Friday-Cyber Monday Weekend",
+      "description": "Global-e Sees 33% YoY Uplift in Global E-Commerce Sales Throughout the Promotional Period Ending with Black Friday-Cyber Monday Weekend WBOC TV",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSTRfZ3FkODJrM0UwMW1mZkh0ODFoYlloeEdwREYySXZKQmhnVHZVWE55Qlgta29QMmxmNkx2U3FwS3N6ZGt3VTRkcDNHcmJtY2ZKczA0WVkzOXkyWURjWUpaSkZ4eHpWdk1YMWFjbklVa0pDU21wTi1DcC12TlZybC1sRk5JcHU0ZEgydmJmc25vZEZ2bF9iOG1nQUtJaVNZS2FoNC1Kb1RJQTd6NkwtNUthREN2MmYyTGNVMTJMRGgtaVNRRGFYUEROQ1FoS0RhOWVzSWZrbUZPSUg4bVpGZUx4aUYwWDR3cThqT3RpVEdEeXQ4c0JLTk5DMDBGUFMwNm5MMTFjVWc3QURrVUR0TjZSc2ZPcTRGZ1E?oc=5",
+      "source": "WBOC TV",
       "region": "Global",
-      "section": "energy",
-      "published": "2026-12-01T13:25:25+00:00"
-    },
-    {
-      "id": "bb797600f98b743c",
-      "title": "Should you fix your energy bills? How to work out if you'll save money by switching",
-      "description": "Should you fix your energy bills? How to work out if you'll save money by switching This is Money",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM05WbHpVcVA4XzBwVVJoOGpjRGVwUDRVUnIycGlMNVFnamtPNE9uY0U3Skp1SlJ5Ny11Mi04UTRSbTBQcENlMFZHR1pxbTdhd3RKUUpUSW1GN2RSZkNDa25aYzhYM3luUFVXRk1ZTGZWYm00T0d0QjI3RVlrRUVIVDhNeERaeUsxcEpQVWVRLXJhZ2toeG5VSkt6Sm1PYWp3M3NnUUxhUGFqZGFNZEtUa1A4R1ZPcXB0SEdBZ1A0V0TSAcYBQVVfeXFMTU1POHI1RGFkd1JVSWJ3ZHE0aXg2cXJzVFBMcjZJQUhCV19zSWFyRl9Ja2dfVW1WX2ZRa1E0X21sbHBQTGpQanpxdFNBWHFIeWhkaFhQTU5IM2ZKUXJRQTdYMkY4cUF4RnlydDhhdTJBY0FYQ21ndUJyZlV6MTA3VnNLWHVWaDBpWEtyT2xoWjUwMEdTZkFBR18tbF9YcmVCUHphcEVkX1J4SF9jSWRDNk8wUkNMR1dpS0NjWXJZaUdIZE0tc3lB?oc=5",
-      "source": "This is Money",
-      "region": "UK",
-      "section": "energy",
-      "published": "2026-12-01T12:40:23+00:00"
+      "section": "retail",
+      "published": "2026-12-01T13:00:00+00:00"
     },
     {
       "id": "85baa2191a66170f",
@@ -1211,16 +1179,6 @@
       "region": "UK",
       "section": "food",
       "published": "2026-12-01T10:07:51+00:00"
-    },
-    {
-      "id": "1fc21e13be834d74",
-      "title": "Building the Financial Architecture — Part 4 of 6",
-      "description": "",
-      "url": "https://fpa-trends.com/article/building-financial-architecture-part-4-6",
-      "source": "FP&A Trends",
-      "region": "Global",
-      "section": "commercial-finance",
-      "published": "2026-12-01T00:00:00+00:00"
     },
     {
       "id": "6dc826f94d68e824",
@@ -1243,24 +1201,14 @@
       "published": "2026-11-30T12:51:00+00:00"
     },
     {
-      "id": "6a2c627e24652b4c",
-      "title": "Impact of heatwaves and drought on UK harvest prospects in 2026",
-      "description": "Impact of heatwaves and drought on UK harvest prospects in 2026 Energy & Climate Intelligence Unit | ECIU",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa283UnY0MzE2NlZwVEJsbjFBc2E5QThlRWw3WGczV2tweWxvc3h4RV9NNUVnWHllMXRzWlZoMnVWZ1VqLUdGajdPWlhYME9DZTNCTFllVzBEMXlUek16SXBYcmYwTWhPWWVWbldhd194U1B0MGlkVm1vcmlZRmtGekc5SVV6c0VsRVVQMnQzUFdhYmdJak9MdFRuQUk1QlZmLXpJSg?oc=5",
+      "id": "1d4e378f69ee5959",
+      "title": "El Niño: quarter of UK food imports – including rice, coffee and cocoa – from parts of world most exposed",
+      "description": "El Niño: quarter of UK food imports – including rice, coffee and cocoa – from parts of world most exposed Energy & Climate Intelligence Unit | ECIU",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVU5HWG1vVEZRRjZXbTJJbk43cVFubVlQMGJXUnZjRDNBLVNKcXR0dTU5YzJfVHZPbW9DdmQ3U3hEX21XOGNiRVBHdjlLU0VQSVpuTzdtbFhIY2k1amJoSjdHc1BLUDlzWTRQcFRQZWhwSzVoZWpsa2xPelhJZGMwN3VNckt4MnJ0SHNJZW5XTWthVkdseDVvYlF3Ukl0cmRWd0ExYTctamE4cE9pYVZkdi1neHBhOXhBblI0ak5VblJkT2M0ZXFRc1BoUXlFeWM2Y3Z5RDN4bWltQmFqTHB0QQ?oc=5",
       "source": "Energy & Climate Intelligence Unit | ECIU",
-      "region": "Global",
-      "section": "food",
-      "published": "2026-11-30T08:00:00+00:00"
-    },
-    {
-      "id": "e1db758107e625dc",
-      "title": "Gwyn Jones Farm Diary: Why Britain must stop taking its farmers and food supplies for granted",
-      "description": "Gwyn Jones Farm Diary: Why Britain must stop taking its farmers and food supplies for granted SussexWorld",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTBWM3pyVzZyRXVWVTNmRmRucHY0U2R5azJFbS14aXJ2Qk53dW9qX21PZTNuZUlSUEhieGNyNTc4TVNhZ29JcTN4X29rcm94Vk9qTjFTSm1NbFROTTFyXzZQaHVHTlJPVGJtb0cxZ0lidS1vMDU0cUxXeTVoTjkyV3pmWWRMakpZZUU3STM4QzdkdUNNRTV4elM5Y0QwTHZHaWJGc1dCdVkzbWJ2Y3kxRFhZNG1mQjdfUG1EVmJZMkFUR0ZSOHFWUXRNa0RXVHN6enctXzJpOFZveDQ?oc=5",
-      "source": "SussexWorld",
       "region": "UK",
       "section": "food",
-      "published": "2026-11-30T07:39:00+00:00"
+      "published": "2026-11-30T08:00:00+00:00"
     },
     {
       "id": "62b79bd6c1bb3916",
@@ -1271,26 +1219,6 @@
       "region": "Global",
       "section": "commodities",
       "published": "2026-11-27T17:03:40+00:00"
-    },
-    {
-      "id": "afe73628af512354",
-      "title": "Economic Impact of Drought: Crop Yields, Profit Margin, Inflation",
-      "description": "Economic Impact of Drought: Crop Yields, Profit Margin, Inflation Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNdEZqV0hXTFhyQTUyOWpPeDZ2eHIzQXlxdG1sOHN2cDMzdUxybGk1UWtlV3MyUGlILVIzMWwyUV9kazk2YWQ1VU1yZmZJSVItZFctdGV4ZktXVU02bmtKSFk4S3NWRTQ?oc=5",
-      "source": "Britannica",
-      "region": "Global",
-      "section": "commodities",
-      "published": "2026-11-26T08:00:00+00:00"
-    },
-    {
-      "id": "46728b8621fce6da",
-      "title": "From Finance Expertise to AI Fluency: The Skills Modern FP&A Teams Need",
-      "description": "",
-      "url": "https://fpa-trends.com/article/finance-expertise-ai-fluency-skills-modern-fpa-teams-need",
-      "source": "FP&A Trends",
-      "region": "Global",
-      "section": "commercial-finance",
-      "published": "2026-11-24T00:00:00+00:00"
     },
     {
       "id": "55fcecb7325bf179",
@@ -1415,5 +1343,5 @@
       "unit": "$/mt"
     }
   },
-  "feeds_succeeded": 27
+  "feeds_succeeded": 26
 }
