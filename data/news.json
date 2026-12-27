@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-27T15:20:01.807832+00:00",
-  "price_updated_at": "2026-12-27T15:20:01.807832+00:00",
+  "updated_at": "2026-12-27T20:39:31.651378+00:00",
+  "price_updated_at": "2026-12-27T20:39:31.651378+00:00",
   "articles": [
+    {
+      "id": "6fdcbc8d0c65472f",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-27T19:16:26+00:00",
+      "direct_source": true,
+      "summary": "Rail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.",
+      "key_points": [
+        "National Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.",
+        "The problems have been caused by a mixture of staffing shortages, engineering works and industrial action.",
+        "The date 27 December is already a traditionally busy day on the roads and railways with festive travellers on the move between their Christmas and New Year's Eve plans."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "b504ed19046674af",
+      "title": "IMF asks policymakers to exercise caution amid global challenges",
+      "description": "IMF asks policymakers to exercise caution amid global challenges Kuwait Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1RfMDZxVHFoeGxaWjZhVDNuNzF1OGt0cmV1VGxreFFDZ2dDVE1MVkQ2SHdDWGVRWDQtWGg0LUk3QlVUUkxkcy1BT3JoN21yOFBCa3ktU3loQzBNUnFaUzZvZWVJVkF0enFEdVVzV0F5STRLa1J5TEZZbnNUUEYzZzF4YlJhYTMzaEk2dnN5eUJLejlnZlM1aENIU3JGaG80MzRUcE9fa3czMTctalRtWExB0gG2AUFVX3lxTFBHcXhZU0FfbHMzc1RYUFRFZ1RPeE5WX1Y4bzNaOTN3ODgzYVBrdkVrSHZ4Q2xjN1Npd043U280UkViSzBUQk9IdVFRVWIxR0w3WV9rWklZbDNPSjV6bTRCUFhTNGIwNzVZQ1h5VEhUU3U1WWlxeURWTTRRSzJwclNYcnU1V1lFRmhNelhLSDYySlFNSFJmRS1Ddmx4eDY2d045Mk05cVhqTHRRRFV6TDVRY2NCcDlB?oc=5",
+      "source": "Kuwait Times",
+      "region": "Global",
+      "section": "economy",
+      "published": "2026-12-27T16:42:11+00:00"
+    },
+    {
+      "id": "36f8141bbe1437ac",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "description": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2026-12-27T16:09:39+00:00",
+      "summary": "BHV Marais, the flagship store of the BHV chain, has been operating in Paris since 1856 One of the most famous department stores in Paris, the BHV Marais, is closing its doors permanently on Sunday after 170 years in business.",
+      "key_points": [
+        "The flagship store - known for selling a vast range of goods, from luxury pens to practical kitchen utensils - will close at 19:00 local time (18:00 GMT), as will its suburban branch…",
+        "The company was placed under restructuring proceedings in November, and no takeover bids met the necessary conditions.",
+        "A former regular customer, Marie-Hélène Ferbours, told the AFP news agency that a part of France was disappearing as \"these department stores are going up in smoke\"."
+      ],
+      "summary_origin": "public article text"
+    },
     {
       "id": "65e9f224f8ebc1a6",
       "title": "Date Syrup Market in Argentina: Size, Trends and Forecast to 2035",
@@ -23,23 +68,6 @@
       "published": "2026-12-27T14:44:02+00:00"
     },
     {
-      "id": "6fdcbc8d0c65472f",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-27T14:00:47+00:00",
-      "summary": "Rail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.",
-      "key_points": [
-        "National Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.",
-        "The problems have been caused by a mixture of staffing shortages, engineering works and industrial action.",
-        "The date 27 December is already a traditionally busy day on the roads and railways with festive travellers on the move between their Christmas and New Year's Eve plans."
-      ],
-      "summary_origin": "public article text"
-    },
-    {
       "id": "a4d983f87d18b6f8",
       "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
       "description": "Boxing Day shopper numbers down almost 10% in UK compared with 2025 AOL.co.uk",
@@ -47,7 +75,17 @@
       "source": "AOL.co.uk",
       "region": "UK",
       "section": "retail",
-      "published": "2026-12-27T13:41:12+00:00"
+      "published": "2026-12-27T14:30:29+00:00"
+    },
+    {
+      "id": "45e83a60d32d7f15",
+      "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says",
+      "description": "Nvidia’s AI Model Bet Is on Specialists, Huang Says The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUZxQnVGaUg4aWxQZ2RnQnEzWDZ0dC13RFJkY1dpc3M5VmpjWEdHTl96bHN1alJFV3pEbENCRkE4ZlRLMDQyb1dPeGF2N0JPMUZXSThScW8yVFA2MEZCdm1QYmNXbUM5R1JlMzBHTG03aGNfNDFvQU5XMWZHQVZ0ZkdDOGxUejd4VnFuUA?oc=5",
+      "source": "The Defiant",
+      "region": "Global",
+      "section": "ai",
+      "published": "2026-12-27T13:01:11+00:00"
     },
     {
       "id": "c72aa5fded454ce5",
@@ -70,24 +108,14 @@
       "published": "2026-12-27T12:59:38+00:00"
     },
     {
-      "id": "54014b39962830c4",
-      "title": "Apple's Next Earnings Cycle Could Surprise Wall Street (AAPL)",
-      "description": "Apple's Next Earnings Cycle Could Surprise Wall Street (AAPL) Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc09GVF80Rm8xamVQUlZSaXJNS3RsUW5uVHpoWmthX2xpYjNLRWZZekVOU3VDRE5VU2FHNUZoZEtOb0std3JHeVE3MnJPRjU5QTI5cmViYUc0RVZlN1pyR2ktNFNVZGtUQmpraWViRi1iQVhEeEtpSEtMcGJmdVJ1M19lc1JxRmlUUE9HVFRabmVvSC1Rd01Qa0hR?oc=5",
+      "id": "eec90877b4dd8089",
+      "title": "Wall Street Week Ahead",
+      "description": "Wall Street Week Ahead Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nM3lQcnQtZS1xOFBHc25wMXI5OUFCY1lrUXI3eDlUMWo3UHZtekdGdGZJZVpkMzRYZ3VpRkRscWVxazU4TjBjdU90Y3pqMHBqVWFPZlRXSU1hY3BaZXZWYWJqejUwU2x6cXNCa0ZOOG0?oc=5",
       "source": "Seeking Alpha",
       "region": "Global",
       "section": "finance",
-      "published": "2026-12-27T12:59:12+00:00"
-    },
-    {
-      "id": "dec93c8dbb7cdc97",
-      "title": "Borderlands Mexico: US risks alienating key trade partners",
-      "description": "Borderlands Mexico: US risks alienating key trade partners FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb19wR0ZSclQtbnQ4eVJzZ1I4RVRLSlpSTm0yVnVXUFA4YlBLeUdNTGJJZDdCQ1hfSHBaVnJyZ2tjVHZpUnMxeXdjeDlTcFR5UWo4cXVYVUlDUTZ0Rng3cXI4U25oU0lTMF9zN3pnbnhHUk1wRlNPX09XWFgwb2VJUHF1SnNsMkZ1VnVZcE9RYmlJQ0J0UkE?oc=5",
-      "source": "FreightWaves",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-27T12:00:00+00:00"
+      "published": "2026-12-27T10:59:57+00:00"
     },
     {
       "id": "5c37b7ec2f99af2c",
@@ -120,14 +148,21 @@
       "published": "2026-12-27T08:32:31+00:00"
     },
     {
-      "id": "f9c4c125b350ee03",
-      "title": "After years of lousy returns, could 2027 be the year this one-of-a-kind UK growth stock takes off?",
-      "description": "After years of lousy returns, could 2027 be the year this one-of-a-kind UK growth stock takes off? Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVTh1WjNlTGJ6VURad09DdmRSSkVicWY4UmxSRWs2VVc4NDNmNGpCTmo4MXJqNlZyenVBaW5ZRmxLTUxqY0FhMER5akdpajFHNVZlSElCN250d2lsYUQxWC1lVWpodjNHTVBVWlJhMDZtWlI2ZGRWQ2NLUTUyWURBWG9TeDlBZw?oc=5",
-      "source": "Yahoo Finance UK",
+      "id": "ac7ad8a42d875987",
+      "title": "Record rush to court before no-fault evictions ended",
+      "description": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "region": "UK",
-      "section": "finance",
-      "published": "2026-12-27T08:26:00+00:00"
+      "section": "economy",
+      "published": "2026-12-27T08:03:38+00:00",
+      "summary": "London's total was the highest since 2015, when no-fault eviction claims were at their previous peak Landlords made a record number of court claims to evict tenants without giving a reason ahead of the final deadline for no-fault evictions, figures show.",
+      "key_points": [
+        "Ministry of Justice data shows there were 12,156 accelerated possession claims in England and Wales between July and September, up 68% on a year earlier.",
+        "London accounted for four in 10 claims with 4,833, up 80% on the same period last year.",
+        "A couple ordered to leave the Brent home they have rented from the Church of England for seven years told of how their lives had been left \"in limbo\"."
+      ],
+      "summary_origin": "public article text"
     },
     {
       "id": "883037aa44fd4b27",
@@ -140,14 +175,14 @@
       "published": "2026-12-27T07:21:36+00:00"
     },
     {
-      "id": "45e83a60d32d7f15",
-      "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says",
-      "description": "Nvidia’s AI Model Bet Is on Specialists, Huang Says The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUZxQnVGaUg4aWxQZ2RnQnEzWDZ0dC13RFJkY1dpc3M5VmpjWEdHTl96bHN1alJFV3pEbENCRkE4ZlRLMDQyb1dPeGF2N0JPMUZXSThScW8yVFA2MEZCdm1QYmNXbUM5R1JlMzBHTG03aGNfNDFvQU5XMWZHQVZ0ZkdDOGxUejd4VnFuUA?oc=5",
-      "source": "The Defiant",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-27T06:01:11+00:00"
+      "id": "d2a5d2ff7582ff31",
+      "title": "Private equity deal with corporate climate data group causes investor disquiet",
+      "description": "Private equity deal with corporate climate data group causes investor disquiet Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3ZaREtHR1JZcHJ5TktXZzdreml1bW1xUVRBRkRQZVhxalJaT2VLaWcxTVJEV2JWNWRxLXpDT29mQ05Wd2R3cFFBVUJ4SVhvazNRNkhpODZtOGtwRk9LekF2VlVnUnFnSjdiakhHZmFFWUR1UU9zM2twVjZ2S1Rva0dsT3c?oc=5",
+      "source": "Financial Times",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-27T05:01:06+00:00"
     },
     {
       "id": "98db9674e464fae6",
@@ -168,6 +203,16 @@
       "region": "Global",
       "section": "economy",
       "published": "2026-12-27T03:39:27+00:00"
+    },
+    {
+      "id": "47523bbaf5ca9d61",
+      "title": "China's Parcel Volume Doubles in Five Years, Reshaping Rural and Industrial Logistics",
+      "description": "China's Parcel Volume Doubles in Five Years, Reshaping Rural and Industrial Logistics 巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbmxqdTBPcWNqMWtnWWF5VkFLdlhsQXBZODZVcmE2SzZoOEp2dGVTeklHVVZpbjZDOFZFQURycVlMaW5CeXVNQjNzdllaem55LWs3UDl4dURDUEdwakdIU0VVdDFTQS14T0tUcUFVajFNSGtCV3dIQUF0QlJzbHQxMXlyOHNIbHZmc240VjhkOTFXZVhaYUpVSVFwZ0RSSXZlX2FGV0JHNVBzM29JbUh4dEl4ZHpmSWhkZ2JBSV9qbEpCOWlBbkZJV05MMktRTjZt?oc=5",
+      "source": "巴士的報",
+      "region": "UK",
+      "section": "supply",
+      "published": "2026-12-27T03:27:31+00:00"
     },
     {
       "id": "16424237fed06b11",
@@ -268,16 +313,6 @@
       "published": "2026-12-26T16:00:00+00:00"
     },
     {
-      "id": "e10d9041b3acb401",
-      "title": "UK sales start steady as spending expected to fall this year",
-      "description": "UK sales start steady as spending expected to fall this year Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGJFc1RWWGlDM2VPQlB4cTYyRFNndUdVYWF5S3dLTzEySVN1cXJrVmhjZkFqQjhEN1hsOG8ybXUtVEpBc0pyTklIdENUY3BIalBHeVU5dFhBblhUX0ExUzFXeXhfdmpfTmVzVE1ZYVVyTVJqcEw0UHVuUFB5R21ucEN1QXhPa3lRbWwtdVlsOWYzQQ?oc=5",
-      "source": "Yahoo Finance",
-      "region": "UK",
-      "section": "retail",
-      "published": "2026-12-26T15:03:25+00:00"
-    },
-    {
       "id": "855cadbba27fe0f0",
       "title": "3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions",
       "description": "3 Supply Chain Software Stocks Investors Are Watching After Trade Route Disruptions Yahoo Finance",
@@ -288,14 +323,14 @@
       "published": "2026-12-26T14:07:01+00:00"
     },
     {
-      "id": "96217e713d85121d",
-      "title": "Lumentum: The Market Is Mispricing 2027 Earnings (NASDAQ:LITE)",
-      "description": "Lumentum: The Market Is Mispricing 2027 Earnings (NASDAQ:LITE) Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVNQbWcyVXFJZURVSDBBQVlrS3ZnYmVEaVNOTFZWTUtTQmxEUTRRajM5OENrTkYxUklKdjZKbDdjTlpSdXJiQ2pwa0cxTFdTdlByUzRCRlhNZ1gyQmdCY01xSDhjc3ViWlE4UVgzU2Z3clRMeGlyN2V1Qi0wc2p6LVlIS0xxNGpt?oc=5",
-      "source": "Seeking Alpha",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-26T14:00:00+00:00"
+      "id": "b3175cb663feb9d4",
+      "title": "Boxing Day sales off to ‘steady start’ as spending expected to fall this year",
+      "description": "Boxing Day sales off to ‘steady start’ as spending expected to fall this year Press Association",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQ0d0TWt4RHNERDg5Y05wRUlCeV9wS3E3ZDNGa1NuSUl5VHllWXhWSXRBbVZXMEpuYm1kV0tGREhLUUhuamFSeFRZYTF5RFZxWFF4TjVYUkpfUk5hWV90WjJEYlpCVEtNM0xXSXVYX3RYelhUN09CZkVvc3VCUkhYcXRWd1puX05aNThsd2lzTWZKcTdHUHpUcVdsX2piNzhhczJLMjF1STVNWlpZR2VNSXliT0R5SkpHWUlRTnNERGFHMXl6QWhJeUdKYVVqV0xqNDZFZWpKZldscjVGdUltTHIwSUVZQVhPbERoUWF0U1p1Nm42VS1QYTV6NHlxU3J4bXp6N3NZSi1uTEx0b1lmWmdRUExtbkhHcWc?oc=5",
+      "source": "Press Association",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-26T14:04:11+00:00"
     },
     {
       "id": "cf867bae556f2343",
@@ -326,6 +361,16 @@
       "region": "Global",
       "section": "energy",
       "published": "2026-12-26T11:30:22+00:00"
+    },
+    {
+      "id": "dbaadd58300fd412",
+      "title": "2 ‘Strong Buy’ Shopping Stocks to Unwrap This Christmas",
+      "description": "2 ‘Strong Buy’ Shopping Stocks to Unwrap This Christmas The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMDd0cUx0Q0NfN3BDVU9RTE9DemM5dUhYelFRY3hHVHlETkEtVlpkNVhWbmdiaXpsU2FLOGtDN1JoN2ZkM18tZWN1SHF6N0VlY1RHSUVrYWxQYXFVRWNyeHRZNFdKemNzX0FRRGNqMndKZ3ZRVlpUc2RzaUs4dW5ITi1SNG9EcGlydGp2Ml9tRVIzMXJWbmt6TjhoZmpRRHRCblA1aEc1VDZnS1FYc1k4Q3NfV0NqSzJQVzM3ejNnRnJfMnJMTm5FbjJFalM4XzJDZEV1NQ?oc=5",
+      "source": "The Globe and Mail",
+      "region": "Global",
+      "section": "retail",
+      "published": "2026-12-26T11:14:01+00:00"
     },
     {
       "id": "faa025f419c25c20",
@@ -428,16 +473,6 @@
       "region": "UK",
       "section": "energy",
       "published": "2026-12-26T06:00:00+00:00"
-    },
-    {
-      "id": "b68faea33626e046",
-      "title": "New Newport shopping centre prepares to open – here's what's coming in 2027",
-      "description": "New Newport shopping centre prepares to open – here's what's coming in 2027 South Wales Argus",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkF4QVVLU0JFYjBlUUF6MDVHOWR1cVpmTThIbjdrSkxlSFlmMjY2NlBRSW0ybENnTWI1Y19ZekZLSTlWcEIya21MUUFJS2o3MnIwMjRsZE0xVHEtODB5UU54TjdzY0NRS0Fvc2tJZG16Z2dKbW50OGFFTWxFdVdGdDVoNE1kUldXMDItZjBGbXdlR0JuX1E?oc=5",
-      "source": "South Wales Argus",
-      "region": "UK",
-      "section": "supermarkets",
-      "published": "2026-12-26T05:00:00+00:00"
     },
     {
       "id": "428dfc9681a7f884",
@@ -558,26 +593,6 @@
       "published": "2026-12-25T12:37:00+00:00"
     },
     {
-      "id": "3d6b7609e7f7b0d4",
-      "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.",
-      "description": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. CBS News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44a3VQRS0zQ2E0TW5rQ2lIZWdQTm5haXNjX0I5cmdrc2FuT3RYQVhWeU1fRnExd3FJYVU1ak4tX0tTSTBjbUlUaXJoeVZUTERXVDEyeFdPaDBGTHY2anY3WF9WckR1SWxxbnNGM2JrUGc3STQy?oc=5",
-      "source": "CBS News",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-25T10:00:12+00:00"
-    },
-    {
-      "id": "7bf756b3c4351c74",
-      "title": "COMMENTARY: Crude Oil and LNG Supply are at Risk of the Worst-Possible Scenario: Russell",
-      "description": "COMMENTARY: Crude Oil and LNG Supply are at Risk of the Worst-Possible Scenario: Russell EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTZMTDJBdmk0LWZfaGdUV0NMUHl5YXEwb2xPaGMtNUthTmtfVnEtYW1zMFA2V1ZjUjR5UWk1VjVMREZIV25meHlXS2dEWkxFS1M2MzRZOHRfZVk1VUJyV0dLcjBLNExPTmc5Q0QtcjBnSlNySGFLUzRCQktFR1FSUC1FVTVXY2NnQ3FMQ0FNQm14ZlZCYTRsR2x6dUJFcGxmQW13TU5NUU1DUQ?oc=5",
-      "source": "EnergyNow.com",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-25T08:58:44+00:00"
-    },
-    {
       "id": "f605951e05426031",
       "title": "Full list of Boxing Day supermarket opening times — including Tesco, Asda, Aldi, Lidl and more",
       "description": "Full list of Boxing Day supermarket opening times — including Tesco, Asda, Aldi, Lidl and more The Mirror",
@@ -638,6 +653,16 @@
       "published": "2026-12-24T22:00:00+00:00"
     },
     {
+      "id": "738322bb3549a8ff",
+      "title": "What’s open on Christmas in Austin? Store hours for Christmas Eve and Day",
+      "description": "What’s open on Christmas in Austin? Store hours for Christmas Eve and Day Austin American-Statesman",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUzZsSkhHU1hmdi1FZy12QWVwLUV4M0RFZlYtUE1HR1RMTkJRZ2prNkszM1Z4VWJpWTRCcmx1OXJxM2ozRVgyU1hlQW5KcHpCOGhnb005bU5oUjYyRE1qYnIxNUs2cU9sT19xY3NaMTQ0aDlLaG40LWlOcVRqS18zZ2I0N2otRi1PNm4ybnMzZzJtQzA0SHpmTktieHk1UV9iVEtn?oc=5",
+      "source": "Austin American-Statesman",
+      "region": "Global",
+      "section": "supermarkets",
+      "published": "2026-12-24T20:39:47+00:00"
+    },
+    {
       "id": "56b29ec6063e1e8d",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -656,10 +681,10 @@
       "summary_origin": "public article text"
     },
     {
-      "id": "ebe040d1c2a65f77",
-      "title": "Sumitomo Mitsui Financial Group, Inc. (SMFG) stock price, news, quote and history",
-      "description": "Sumitomo Mitsui Financial Group, Inc. (SMFG) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uMGpueXh5RGhibUhfN3ZEY2xyVUlkTDBGZGkxY2dTN0tEeUVXX2FVdXZQd0xkdWFnbXBKNFJNZWxyYmVxZjJ1cDRKQk9fMmdXUWc?oc=5",
+      "id": "a556949d6af3df5f",
+      "title": "UBS Group AG (UBS) stock price, news, quote and history",
+      "description": "UBS Group AG (UBS) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VbmY4ZndSc2lVUFQ2UzVmNFBlMUxaUEQ0dC13YzVQV0xvcHloTDVvaGtlYVQtbnJrdVpCU1daaWxuUHRXZUlQSTgyQjItbG9F?oc=5",
       "source": "Yahoo Finance UK",
       "region": "UK",
       "section": "finance",
@@ -744,6 +769,16 @@
       "published": "2026-12-24T15:56:20+00:00"
     },
     {
+      "id": "2d10a667056038e5",
+      "title": "Here’s what stores are open, and which ones are closed, on Christmas Day",
+      "description": "Here’s what stores are open, and which ones are closed, on Christmas Day ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFFaaVZIekR6bUIxYUtobUZHeVl5VlJQNzBWbXhtaUNrelZjVmpKcXVQdFcxVno4VDd1MEFDN0RKYXZHZFpPeWRlNWpDV2IzYjA2V3Q0RXRUY0VBNW5reHN6WnEwSGVGbXRhcGhHSXQxT29BNWtiZzBRTlRJS29Gek45VjZGUUdhWmtvS2pjYnrSAZYBQVVfeXFMT0x4bm1sLVVibVNRREFDMnJnN2pZTXBEclZIRHlSQ3B1R0FqZGVDZUg1dzZERWVwS0R6V1d1R1hUaDRjMkRkaWQ1ZjFlcHZnaFp2UjgyYk8xTS1ERF8wQndKUWJsNmZtcHpZeE1zMnVob3c5ODdtcnd2STFCM0k3T3F1UGt0UHotdE01Mkg5TmFFWk9oX0dn?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "region": "Global",
+      "section": "supermarkets",
+      "published": "2026-12-24T15:45:47+00:00"
+    },
+    {
       "id": "504c36753d5009bf",
       "title": "U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions",
       "description": "U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions SupplyChainBrain",
@@ -752,42 +787,6 @@
       "region": "Global",
       "section": "supply",
       "published": "2026-12-24T15:38:59+00:00"
-    },
-    {
-      "id": "10ce6d437ea85bf4",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-24T15:28:06+00:00",
-      "direct_source": true,
-      "summary": "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
-      "key_points": [
-        "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
-        "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
-        "Imperial said a final decision would be made by 15 January allowing time for further talks."
-      ],
-      "summary_origin": "public article text"
-    },
-    {
-      "id": "f9e7cd19c151df8d",
-      "title": "US and China agree to extend trade truce by six months",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-24T14:25:11+00:00",
-      "direct_source": true,
-      "summary": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
-      "key_points": [
-        "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".",
-        "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised .",
-        "China's Commerce Ministry confirmed the agreement, saying the sides will work together to \"promote the stable development\" of their economic ties."
-      ],
-      "summary_origin": "public article text"
     },
     {
       "id": "768c65b59da69e43",
@@ -810,14 +809,14 @@
       "published": "2026-12-24T13:48:00+00:00"
     },
     {
-      "id": "c4bf4bb3f6896020",
-      "title": "Mexico’s Place in Latin America’s Economy: Per-Capita GDP and New Growth Signals",
-      "description": "Mexico’s Place in Latin America’s Economy: Per-Capita GDP and New Growth Signals International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1POHdXLWQ3T096TmpFTWIxMEhTWnFudlg0MzcxVFJHczRvZFVoMGxBVDZEVXBlMHBCd09VeGlMN2tVbVhCZHloanI0UHVkM2NNVGlfdlBHLUFodExsWk9vQmVHczhHYWtaU0o0NUNB?oc=5",
-      "source": "International Business Times",
+      "id": "23b3863bb090e188",
+      "title": "Is the stock market open on Christmas Eve? NYSE and Nasdaq trading hours",
+      "description": "Is the stock market open on Christmas Eve? NYSE and Nasdaq trading hours Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XRmh6Umoza2JPREszMUFkTnRud1d2XzAxekJSeUJ3NDlwMnh0Qk42OGtHRXRXWkxKLU1QaDV6dTE3NVlaaGpILU91WmNrWE5kaDQwOUp4SF95X3lHbTY2WTFCRy10eGNCbzJ4TTM2cEs2WVRIdGFV?oc=5",
+      "source": "Beinsure",
       "region": "Global",
-      "section": "economy",
-      "published": "2026-12-24T13:45:43+00:00"
+      "section": "finance",
+      "published": "2026-12-24T13:17:16+00:00"
     },
     {
       "id": "c6499fdd916d856e",
@@ -878,16 +877,6 @@
       "published": "2026-12-24T11:32:14+00:00"
     },
     {
-      "id": "d59987f15aa6a39c",
-      "title": "Oil Prices Rise 3% as Iran War Stand-off Persists - Energy News, Top Headlines, Commentaries, Features & Events",
-      "description": "Oil Prices Rise 3% as Iran War Stand-off Persists - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT05ScjQwX2cxMmpKblVhR2g0enp2S2RWWVZ4aXUyMGZJNUR3bkNwX0tCN1hTcXYzSUdTMlA5djVsQ0F6eE4wOTBfbHlnSUc0b0x2bXZ5UXZEOGhrYWhyVnJPcGJVWHZzM2hPSDB4bW1rMFp1NktuTEdjdDNaZngzX2l0aGVsQQ?oc=5",
-      "source": "EnergyNow.com",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-24T11:27:56+00:00"
-    },
-    {
       "id": "59e6419827a81be3",
       "title": "US-China Trade Truce Extended to Buy Time to Debate Chips Access",
       "description": "US-China Trade Truce Extended to Buy Time to Debate Chips Access Bloomberg.com",
@@ -896,16 +885,6 @@
       "region": "Global",
       "section": "supply",
       "published": "2026-12-24T10:45:01+00:00"
-    },
-    {
-      "id": "909f269ca9d5680b",
-      "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
-      "description": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027? The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0JVR2lDZWNZX1FSQkRodzk4ckxvUHVPY1JmMWhjSTQxNm5Hb2NSbFAzbHhaNGcyenFRcXUycEEyOFNJXzR6SDJhY1ZwNW95VURISVlZRXVCMmktS2xVaE5Jdk5SSS1SdVRNMFhhSnFLd3FwTlBrNFFQb0Frbkl3ekdiUmpPS1E1YkFyeF80MF9JeUpoaVJNUi1UX1lGTVVmUVFsN014QlUyUktkRU1ld0hyV3VTaUNPZ1hwU1VHUG9rc19RT0JsSmI2TXByRGxC?oc=5",
-      "source": "The Motley Fool",
-      "region": "Global",
-      "section": "retail",
-      "published": "2026-12-24T10:30:02+00:00"
     },
     {
       "id": "eba0633b8d7f1004",
@@ -940,6 +919,16 @@
       "summary": "Imperial Brands’ board has given unanimous approval to Altria and Japan Tobacco’s ‘best and final’ offer of £40 a share to its shareholders, after rebuffing four previous bids",
       "key_points": [],
       "summary_origin": "publisher preview"
+    },
+    {
+      "id": "dda8195b0cc8b39f",
+      "title": "Oil prices extend losses as Trump remarks ease supply concerns",
+      "description": "Oil prices extend losses as Trump remarks ease supply concerns Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWw1UWNseDh4M1lvR1N1S21ldkgwZHdMTlFLYThiTEdubmIzTjdybzNPTzJJZ2lOeUh6SE1XeklpVkw1UGNRenVrMjl4VGVNSGNpQlByeUl0YXktRk5rbmFVQm9VUHMzV2pTYUVaaGhvZDJZSFVDQUJtMVpYc1BFRjZWdWQ5ZlhadzZRdElReXRfSDVuSzZFSzBZVEFLZnVNYTNXNmJIZ9IBrwFBVV95cUxOTW5jX1VYaFFSTkZEQUtTd3dWdlNjNHRGcVl3cVN4aEV6MHpoVWJUT0g1YjZHbFlHLUtwa0g5QkFQNlJlWVd3MktYdTZjakI4bGZiMDREd2REbG1wcVFpQWpHUEk0ZV8zcDhmWFFuQ0JCbGROVk1lMGxVQnRhM3ZLMUF4UGV2SEEwbUtxTFlYaC1XUmlxTjlsblN3Mk5ENXJXdXY2OHByX1B0WUFHMkRV?oc=5",
+      "source": "Anadolu Ajansı",
+      "region": "Global",
+      "section": "energy",
+      "published": "2026-12-24T07:35:49+00:00"
     },
     {
       "id": "12ce16c5eedd0e64",
@@ -1000,16 +989,6 @@
       "region": "UK",
       "section": "supply",
       "published": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "id": "ec7b9ca6d75a4b7d",
-      "title": "David Wilson Piers Larbey David Wilson And Piers Larbey Discuss The Impact Of AI On M&A Valuations With European Business Magazine",
-      "description": "David Wilson Piers Larbey David Wilson And Piers Larbey Discuss The Impact Of AI On M&A Valuations With European Business Magazine Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWHVXd1RPc182d0NSaldjY1N6aXFZMk0xb01vQUNXbkg2TzZCM0cyTG9uaGFpdnJJUUo5NkhRbnpSeEtVS21rM2hFS1BEVVpLQXhqb3NZYUR4T1gyY295YlJ4eGdaZ2hUVjQ3LVJ4alAtRUM4eEZTUkF6Z3V3YXNjM1FQUWxXemgtcFRWZ1UwZXM1YWEzWFM4c1NtTE5Wa1VWeDg2d3p5c1A1WGZfbF8zODhXcTNzSG50Yzh1RG5VdHJEQlp4QjBmRTZVdWJJMGhOcEdZNEhjMHFDQTZxR0Y5UlliMjNmM3JZYndQZU9RNVZkUlhIMGdUYWR4c0ZaZ1dKb0VNb3g5Uzg5elEtWWNJMlUyeV83NmlDTzJCVGIydHk3WlM5dWtfTnBzXzdXVUx2UjZyT3MwYw?oc=5",
-      "source": "Legal 500",
-      "region": "UK",
-      "section": "ai",
-      "published": "2026-12-23T15:25:20+00:00"
     },
     {
       "id": "500e08c5ca9a23e6",
@@ -1138,6 +1117,16 @@
       "published": "2026-12-23T10:31:36+00:00"
     },
     {
+      "id": "f8b727864cc3efca",
+      "title": "BK Plus secures STG investment for AI expansion",
+      "description": "BK Plus secures STG investment for AI expansion Accountancy Today",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanpGUEFCWWhkcEQ0b3FlMGw0YURScWdicERYRk5hZm9aclh0MHV5S21qWllJbHFuaGVTZGhGX1hUdUQ4T1hFMzJuM3I5blJVM0pOaTZhbnc4aml2cXQ4bzd5cWpoSDNEM3ItazQ4N25iY0ttU0pSZVNCbXlYdjNKNDJaVGl6ZUk3V2ZSY2pNeFh1c1pwdmF2S1Vn?oc=5",
+      "source": "Accountancy Today",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-23T10:21:44+00:00"
+    },
+    {
       "id": "086dd149c44eadb6",
       "title": "El Niño Agriculture Impacts Worldwide — El Niño 2026 Tracker",
       "description": "El Niño Agriculture Impacts Worldwide — El Niño 2026 Tracker www.elninolive.com",
@@ -1156,6 +1145,16 @@
       "region": "UK",
       "section": "supply",
       "published": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "70f1224f5fd81a82",
+      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "description": "Woodside Ships First LNG From $12.5 Billion Scarborough Project Crude Oil Prices Today | OilPrice.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaE5SZUFIV0RjTF84bTVlRENBN1ZTZHQyeTA1eTFqWXc4MzRYaHJjdnBFVWFmTXVVakZwNGZWR01uY0MwbUo5WkhuTVpMQXY4SExkZnpERzBhV0dBYjhjSXh5cmNaN1l6ZS04YW9scDhxUHp3YkQ0WVNhTGlyQXg3dkZFa1k1S0h1V1BKOEpuZDNBYTVPWDJ1UkZ4ZzBNdjZLQ3R0VXE4bTFpN05qdnNrUzZZeDVZSncx0gG-AUFVX3lxTE1SRmRWVUF3aHdWOURjRGQ5V3dseDNKRzJUT21JRjZxckQtcERQQ1kybHNLMnd5cXMwU204LV95YWI5Ymd2ZmdOc0xieEhhX2dtMWhCOFM3aTE0ZkxfNTY2cE1JNUk3ak9ZNm1EZENrR0JPN19OZ0ZZQzlWSW5iazZleko0SlEwY25CNWJpdmNDMDMzNGo3dnNVQVU4VlpSTWZEd3k3UGk4TWtzTHJGTUJoOG5iLUdIU3QxeWFfVXc?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "region": "Global",
+      "section": "energy",
+      "published": "2026-12-23T07:35:00+00:00"
     },
     {
       "id": "17865ee733963f51",
@@ -1330,5 +1329,5 @@
       "unit": "$/mt"
     }
   },
-  "feeds_succeeded": 24
+  "feeds_succeeded": 25
 }
