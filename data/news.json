@@ -1,7 +1,74 @@
 {
-  "updated_at": "2027-01-02T06:08:59.614168+00:00",
-  "price_updated_at": "2027-01-02T06:08:59.614168+00:00",
+  "updated_at": "2027-01-02T15:19:03.773804+00:00",
+  "price_updated_at": "2027-01-02T15:19:03.773804+00:00",
   "articles": [
+    {
+      "id": "3d94e245d9954095",
+      "title": "Oil price seen surging towards $100 after US attacks on Iran",
+      "description": "Oil price seen surging towards $100 after US attacks on Iran Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "section": "energy",
+      "published": "2027-01-02T12:22:35+00:00"
+    },
+    {
+      "id": "df43945c2d701b7a",
+      "title": "Industry chiefs set out new year priorities",
+      "description": "Industry chiefs set out new year priorities Farmers Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzBwdnoxeE1GZ25uWmR1R0UzNDRKdTdzY0JJMTlpaUFjOHZnM3BkN0txbTVXS2FHOVBCQmRkOWZfRVZYcHZSLVdTRU1VekRnNFhJcTRhb1VKTklHTEJ5dHRSRHhfNGREcktWMzVOaklpMmhxdFFJVlpsdk90bnpLRA?oc=5",
+      "source": "Farmers Guardian",
+      "region": "UK",
+      "section": "food",
+      "published": "2027-01-02T12:03:32+00:00"
+    },
+    {
+      "id": "573e070f50ce2d9b",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "description": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2027-01-02T10:51:56+00:00",
+      "summary": "The latest escalation between the US, Israel, and Iran will add further pressure to the cost of living and risks tipping the global economy closer to a recession, an economist has said.",
+      "key_points": [
+        "Mohamed El-Erian, a professor at The Wharton School, University of Pennsylvania, and an adviser at insurance provider Allianz, outlined that this will be the third energy shock in six years and it comes…",
+        "Speaking to BBC Radio 4's Today programme, El-Erian said: \"What is absolutely going to happen is more pressures on the cost of living that comes from higher energy costs, it comes from higher…",
+        "Live updates: US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks Analysis: Trump reignites Iran war and readies for fight with Congress Overnight on Friday, the US and…"
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "7d2c0d8f59dc45ea",
+      "title": "U.S. and Israel Launch New Strikes on Iran – Trump Warns of Devastating Retaliation if Energy Infrastructure Is Attacked",
+      "description": "U.S. and Israel Launch New Strikes on Iran – Trump Warns of Devastating Retaliation if Energy Infrastructure Is Attacked EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSThiU2xma2FOdVZFM3BLMng3cVFEY256MUxid1M3RDBBNk1nT2xaOUZkWWRRWkxkOW1RRU92NGh5ZHlzZnBvVFVIek9TVDVsMmZFYkR0UHROaHRyVVdycFpJWUNYTnVkVFBuSUtidXZsTmZBLWVhdHFpQ0tQWnFHOE9rTWJxNC12WlpwYzZhVXNXSkljVlVldTQ2Q192b1ZFV095SmxMcGQtWXZtdGMycm45NkpOdXRnSUkyQWhWZlVWWC1ldnVmWWVZWGs5UXpvTVR5MWdFTDJQc251ZmpnSFZR?oc=5",
+      "source": "EnergyNow.com",
+      "region": "Global",
+      "section": "energy",
+      "published": "2027-01-02T07:33:24+00:00"
+    },
+    {
+      "id": "466f1ea3357b5cee",
+      "title": "3 Logistics Stocks for Auto Tariff Protection in North America",
+      "description": "3 Logistics Stocks for Auto Tariff Protection in North America Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOG9rMXZhYktteXZWajFkOGJaMTNDbVZWQmhzcDhGSkllaWhZWUVBbm43TjAzckc1OXNyNmJFVlNBNDN6ckdpc0cza0dFUWJiSGZLVk1EWUotRmROUkFtbzc4bzRHU2J6WXAtcU1nSzRSc25QWURfc2RfZHVSTndTQ2gzWU5BV0Jkb3Q4VEdYdW1MMFlldXI0dW03dw?oc=5",
+      "source": "Yahoo Finance",
+      "region": "Global",
+      "section": "supply",
+      "published": "2027-01-02T07:06:40+00:00"
+    },
+    {
+      "id": "ca7d841a6b014bc3",
+      "title": "The Booming Business of Beauty on TikTok Shop",
+      "description": "The Booming Business of Beauty on TikTok Shop WWD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
+      "source": "WWD",
+      "region": "Global",
+      "section": "retail",
+      "published": "2027-01-02T03:26:40+00:00"
+    },
     {
       "id": "c498b2439ef72d37",
       "title": "Britain's Energy Price Cap Jumps 26%, Pushing Average Household Bill to £2,166",
@@ -13,6 +80,23 @@
       "published": "2027-01-02T02:55:00+00:00"
     },
     {
+      "id": "a678f64433b3cdcd",
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "description": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+      "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "region": "UK",
+      "section": "economy",
+      "published": "2027-01-02T01:07:52+00:00",
+      "summary": "It is a common refrain for waiters and bartenders across the US, as many American soft drink fans have a strong preference when it comes to cola.",
+      "key_points": [
+        "While Pepsi's version has long trailed its iconic red rival in the US, its North American business has been doing particularly poorly of late.",
+        "In a major blow, it will no longer be on tap at KFC's 3,700 American outlets from January - having lost its spot to Coca-Cola.",
+        "Analysts say the 128-year-old brand is in trouble as it faces the loss of major contracts, a shift in consumer habits thanks to weight loss drugs and households struggling with greater cost of…"
+      ],
+      "summary_origin": "public article text"
+    },
+    {
       "id": "25789e0cea8cef71",
       "title": "Weetabix relaunches Have You Had Yours? campaign with cheese-rolling ad",
       "description": "The Have You Had Yours? campaign returns with a £10.7m budget covering TV, VOD, radio, digital audio, partnerships and social",
@@ -21,6 +105,7 @@
       "region": "UK",
       "section": "supermarkets",
       "published": "2027-01-02T00:01:00+00:00",
+      "direct_source": true,
       "summary": "The Have You Had Yours? campaign returns with a £10.7m budget covering TV, VOD, radio, digital audio, partnerships and social",
       "key_points": [],
       "summary_origin": "publisher preview"
@@ -36,14 +121,14 @@
       "published": "2027-01-01T23:20:38+00:00"
     },
     {
-      "id": "d0db515003e8bce2",
-      "title": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha",
-      "description": "New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOU1lILXNZX1c3R3ctRE80U0M0d0hXTHdBY3JzbVFmNGc0Umk4ZGpOWVV2VllyYjNCa3JKR0dVdzBnbk50SFF3RXRidXJWUW9uRGtmVUpnMkZPSVlibzBJU3JxM0dmZTFTT3dKckhGdWQzcl96T2ppZ3J3S1c5bjd2MklLMUhMNHdzQTJRSXRrZXplNV9VTW1fcDlZUGNCNmxwRmItcW5ZZG0tcEdwVFVsaW5OX1RudDhsd3NnRTVzZXd4R3VzejBueHRVSGVCalM0SjRXT2pCMWgydlFadWItaWxJMTlqYVJaR2UzR1lveVByYjdWZ2wySVdOV2xTbC04eW1IQldYcGhaNFgtbFVJdkpnYS1QMnFHa0JVZjR4c0JOY2RtLXM5YUpwa2xaNW1TWGItdE1IVlZwM0cxMUJ6c1FsblZ0aTI4MkZCV0hsUk0tQ3ZNeDlr0gHcAkFVX3lxTE9oS2F5NGgzTkNNUXpuaE02bFp1OFE4RzRBQVplNXl3Mmd6U1A5aGVpQkFxdVZBdk43cXBab1JMX2ROMEpBS1JHbFptUldLa0dZMEZ2OExiQ3RhMmVzNE9QM0IzdTluMHZpVHZ2b3lUWGU2Rmllc1EzalFUanJaMDlubG81VlVMc1dMVS14U0lNYl9BUUVOdFpOR3E1aVFBaW9CSFBDSG9lZVU3VU1JSURCQkxHZTdjX00wd3pXZk1OQ2ZVUVN5QURDdEtOMXFmT2VYaHNqWWhTbWRvSTYwVkh0bWR1NHRoeFd4SVUtcndKeWlKUjRxRkQ5TW15ZEtHYW9xS0J1c1FUaHBIc0ZEajJRTWVFb05HMEhOWXpzNlNlekk4TDh5TnZIZFRlb05jYjRqdjUtRnFkLUVoSnh6aFpPdVVNbHkxSlc0aVlFbEY5MFZ2S2FTZmlYWFlqYQ?oc=5",
-      "source": "The Times of India",
+      "id": "95cf20f2b4e6a227",
+      "title": "New Year's Day hours for Florida Walmart, Publix, Target, Costco, Aldi",
+      "description": "New Year's Day hours for Florida Walmart, Publix, Target, Costco, Aldi Treasure Coast News",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRW9rMnN0eWxocGNUQ3NnZ3FpaUxoNW94d1VmV3JQVFFqWndWS1hDZUhZUkZfTmNXUVlEZkV0Y09OaGZGN0xOS2VKQVJvN0NSbUV5aXk4SGp0Yk1mQkxvQllKTko5UWNNV2d2ZlMwLXY5T1VtME9nNExCNjJFSkZNd3VIWFdwSVVNYzNhMGZOYk1sSUVRRW41Y2RzYUYzbjdmazVSR01HbzctdEcyeTVCWHhjRHZvNmRid25uTVJZWk5pY3hhVmJYdlpWRmVCeTlYVEQzcERZeHdKNHA5ZE9PRDk0ZjdmcE1rblJhOFFQdDk1bGlmVUxmWV8xTGk?oc=5",
+      "source": "Treasure Coast News",
       "region": "Global",
-      "section": "ai",
-      "published": "2027-01-01T21:20:00+00:00"
+      "section": "supermarkets",
+      "published": "2027-01-01T22:00:00+00:00"
     },
     {
       "id": "da8be42d4732fc55",
@@ -56,14 +141,14 @@
       "published": "2027-01-01T20:51:38+00:00"
     },
     {
-      "id": "bb7fa7c37404b530",
+      "id": "0cfbd9cf29505343",
       "title": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen",
-      "description": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen Ocala StarBanner",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZzJ6QXNWVmp2dzZxWmpObW5UaklhOGxQem50VDFGMkxDdzV0RzNEWndjNFRvRXV6SmhES08wTHNVaHQ3V0wxQXhzWmp5bnlJdm9hSHg4QUFxTWVoUHBuLXFiV05tdGt3ZjhpR2pZTU90U01vTWpBaUgzLVNDRFFtTHhPUUZXWkRra2xFRHRFaFdWeUphTHJsSi1Hb2dVTHl5UW1faGtvQjM0MVYxcVhscVI0c0dyYkt6eE9WRnQ3aGt4cWY3YTB5TGJsc3M5WS0zLWNWYQ?oc=5",
-      "source": "Ocala StarBanner",
+      "description": "MG Ship Launches 'MGS Pulse' : Anticipate Global Supply Chain Disruptions Before They Happen Savannah Morning News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0VTV3lNd2JvS2pYRnQzUnBqZmJoOHdiUEtwMlI3QU5QTkVLU041SDBWVHlacU1LNmJRbnM0Nk1qZGpPZEVTQk1GcWVUV1BiX3N1dEdRdXN3SDZnaC1DckVVTGJjQVRIMmtSTkNKaGlnN0k2N2JZbXAyd19ucGh5NW5HWEsyV1lLZnVzekZoV194b2laNFJ1cU9ud1paR3daX0VZUmFuaTh2U05fNVJSSlh2eGRRNjlhLUdTNmpVdllRcXdHVlNuSFo0QzVsc3l0MWt6d2xSSmZYck5v?oc=5",
+      "source": "Savannah Morning News",
       "region": "Global",
       "section": "supply",
-      "published": "2027-01-01T16:48:03+00:00"
+      "published": "2027-01-01T16:49:03+00:00"
     },
     {
       "id": "adf6f95402af524a",
@@ -76,6 +161,16 @@
       "published": "2027-01-01T15:35:49+00:00"
     },
     {
+      "id": "35042e05a625f33e",
+      "title": "Iran War Brings US Close to Net Crude Exporter for First Time Since World War Two",
+      "description": "Iran War Brings US Close to Net Crude Exporter for First Time Since World War Two EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeW9oTV9lT0MtTjVpc1Z0TTBBam9sSDZ1eThMeVBkNkNjM0N1NUt6bjBocFJMRmwxWDVsTHBPUXh4WWkwWGpBN1BmV19PLTRaWXVSbU1pZVpWWThjUHFRalRkeVF6VHhCc01adzZFcjMxTDV6ODZsNGNmdmFhVElNUmdoa3IxSkRfNC1LYVJ0TE5XS05hd3pvRC1Nb1VWdXozU0d1M2F0ZEZHcnlvY0FkQUpB?oc=5",
+      "source": "EnergyNow.com",
+      "region": "Global",
+      "section": "energy",
+      "published": "2027-01-01T14:28:11+00:00"
+    },
+    {
       "id": "09a85588931dee64",
       "title": "US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile",
       "description": "US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile EnergyNow.com",
@@ -84,16 +179,6 @@
       "region": "Global",
       "section": "energy",
       "published": "2027-01-01T14:11:12+00:00"
-    },
-    {
-      "id": "3f2af6c744b84d50",
-      "title": "Iran War Erodes Exxon, Chevron Profits Even as Oil Prices Soar",
-      "description": "Iran War Erodes Exxon, Chevron Profits Even as Oil Prices Soar EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3o2NU5lU3hsSjJodkhCbW00V1hfNl8yczMwQ1JXMUZOWThDMDhJYlo1ckpfWk1ma3JoVGlzTlkxVVplbm1wcnVJek5rbEZiUEtCdkxfdE1yYnNKTDNEbWFKWjROc0dxckRlM09xck82TVdlNWZFVkFDakoxc1paZWdHVTBSS18xNGg0M3NyLV9DY2tlTVRj?oc=5",
-      "source": "EnergyNow.com",
-      "region": "Global",
-      "section": "energy",
-      "published": "2027-01-01T14:02:03+00:00"
     },
     {
       "id": "f0ddd294ae2cdc4c",
@@ -116,14 +201,14 @@
       "published": "2027-01-01T13:57:53+00:00"
     },
     {
-      "id": "d8f37171e971b968",
-      "title": "New York’s RAISE Act Takes Effect, Giving AI Labs 72 Hours to Report Safety Incidents",
-      "description": "New York’s RAISE Act Takes Effect, Giving AI Labs 72 Hours to Report Safety Incidents Arageek",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1Dek5GNmtnQUw1c2R1ak5fcTVJRW9aRVdLX1pkSlNGb09HeGpaWHFxSEZQbXc0NzFJZzMwb1VtLUljWHdXekNVMnpLRU9GeXlVYXJXc3U4VFR1c0I0ZkZvdFZObzFBWTJtMEg3eWpGT1NEa1hoWFRseFJGc2Y4RF9MMlZPV2JldGZiTy1aWWFDS2lhV3VmU3Z0RWxRNk5WbDE4RWtESGp0OVZ3SFlr?oc=5",
-      "source": "Arageek",
+      "id": "dda13f21c0114f47",
+      "title": "Trump says AI leaders signed a 'constitution' to police themselves",
+      "description": "Trump says AI leaders signed a 'constitution' to police themselves ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
       "region": "Global",
       "section": "ai",
-      "published": "2027-01-01T12:31:34+00:00"
+      "published": "2027-01-01T13:04:47+00:00"
     },
     {
       "id": "b2e38928b7d9bed7",
@@ -134,16 +219,6 @@
       "region": "UK",
       "section": "finance",
       "published": "2027-01-01T12:07:00+00:00"
-    },
-    {
-      "id": "6c8f4e28f3aaeacf",
-      "title": "Wise Group plc (WISE.L) stock price, news, quote and history",
-      "description": "Wise Group plc (WISE.L) stock price, news, quote and history Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sZmNPSHU0ZkcyNXBoNEIwRVJJLVBUX1FVZ1ZyR0haSTk5d3A3OUl4d1d2UWZBSDlpeDRjb1k1WmNnNUFTXzEwNFRlVFBjVDZxUWRrNA?oc=5",
-      "source": "Yahoo Finance UK",
-      "region": "UK",
-      "section": "finance",
-      "published": "2027-01-01T11:41:42+00:00"
     },
     {
       "id": "768123ac1bcff741",
@@ -184,6 +259,16 @@
       "summary_origin": "public article text"
     },
     {
+      "id": "b50d5d16e8a3a718",
+      "title": "Energy bills rise for millions as Ofgem's new price cap kicks in",
+      "description": "Energy bills rise for millions as Ofgem's new price cap kicks in BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Q2I3N2k5eWtlb2thYXM5M3dncnVCVHk2MGhQVDR2S25DT2hLN3RZNnJZejZFZU85dkhtWUJ2U05WYjBmNTVXNG1UZDZPMWJMSHRxNV9BelF0a0k?oc=5",
+      "source": "BBC",
+      "region": "UK",
+      "section": "energy",
+      "published": "2027-01-01T10:43:50+00:00"
+    },
+    {
       "id": "d4d4d72557cb84ee",
       "title": "9 Maritime Issues to Watch as Global Shipping Enters 2027",
       "description": "9 Maritime Issues to Watch as Global Shipping Enters 2027 Global Trade Magazine",
@@ -204,6 +289,16 @@
       "published": "2027-01-01T09:09:46+00:00"
     },
     {
+      "id": "ec71fe1b1b22d568",
+      "title": "Dirty Tanker Freight Volatility and Route Shifts Entering 2027",
+      "description": "Dirty Tanker Freight Volatility and Route Shifts Entering 2027 Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0RycFFYcG1qOUtXdzBLa0U3WUdEcDgyREViRjhuNW5yelpjR01kWXVtT0F6c2VtQTBVUHJwM0ZkZGVFb1Btd3dadVZuekRadVJjcTNzUHZBaEM5RGFva1FzQjJkTi1RT1hSWVRzYWRqNFg1ZE9NdHI3aDlVYS1pM2tDQmJJV1dJUDA2bEhnQ3RQRDMxRUVMcUt3?oc=5",
+      "source": "Global Trade Magazine",
+      "region": "Global",
+      "section": "supply",
+      "published": "2027-01-01T09:04:40+00:00"
+    },
+    {
       "id": "2d3312a6a068c924",
       "title": "Cheese Concentrate Market Size, Share & Forecast 2036",
       "description": "Cheese Concentrate Market Size, Share & Forecast 2036 FactMR",
@@ -214,6 +309,26 @@
       "published": "2027-01-01T08:15:00+00:00"
     },
     {
+      "id": "166fedfa8343d446",
+      "title": "The One-Trillion-Dollar Gap: How Far Has Iran Fallen Behind Its Economic Potential?",
+      "description": "The One-Trillion-Dollar Gap: How Far Has Iran Fallen Behind Its Economic Potential? آسیانیوز ایران",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkRYcGJ0R3pNcUh0TERBakpOeHlITVM1cXdNTFkzNGJ5NzVBcHc0Q2EtTmpTLWxUc2ZzMXhMR1QxVmwwS01SWm1BR0xJSmV1aktoOG5hRmZ4OTE4MXNWb1VoLU50Q0ZRMVNERzRHVnVDbkpqWHVnaDBDY0dMWWpjUm5JUVA5UQ?oc=5",
+      "source": "آسیانیوز ایران",
+      "region": "Global",
+      "section": "economy",
+      "published": "2027-01-01T07:08:14+00:00"
+    },
+    {
+      "id": "27d6191b7ea9e40f",
+      "title": "Supermarket opening hours for New Year's Day 2027, including Tesco and more",
+      "description": "Supermarket opening hours for New Year's Day 2027, including Tesco and more Metro.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWRQYmloU09PYkpqQnhxQlVNUXVBdDdXQWkzRy1ObEFBY0pFak1LWFd6Mm8ybmVDWUNTZXZRYWFkRUZCS1p5M3FJVzd6NTV1ZnRTVzJqMnY3ZDZ6XzJqWkxRMXU3T05sQWUzTE5leHdWS3JXTVJZOXpndDZvSE13LVA2aExMV3NqVUNXVTB0cmxpUkdHYTFQY3F0WnNZSGF1RUNV0gGoAUFVX3lxTE5uQkEwM1V2eWhod1N4bkRJSUtMY1JBcGxZTmlFMWZGanNYaHUxUjZ6TEdrc2FNYVJsOUJRdWF3Z0VIT05jYW5abUhWNVNLTXNad0lXRUZVWERjXzFaak9tS3FJWng5R193SUMyam1jWlhEdmMyeDhiYWYycUxDU0FQNHBKM2NDRWs2THZqR3ZQTmY0Ni1xbkdlVWpyUDg2dERjV3ZyWk0tTg?oc=5",
+      "source": "Metro.co.uk",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2027-01-01T06:00:00+00:00"
+    },
+    {
       "id": "b28519ce2b266d02",
       "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
       "description": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Guardian",
@@ -222,26 +337,6 @@
       "region": "UK",
       "section": "finance",
       "published": "2027-01-01T05:00:00+00:00"
-    },
-    {
-      "id": "a9b5336e1c013c7f",
-      "title": "Will Octopus Energy prices go up in January? Flexible rates rise, fixes are protected",
-      "description": "Will Octopus Energy prices go up in January? Flexible rates rise, fixes are protected Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGl5Sk1NOVZzWHRBRWNBUkY1Ym1HdTNwZmI0Z2FQQVM0WlZlZkZ6djJGaXI4aWVEOHJ6c1lSWUZVYUZTSlkyMGwwMFJNWkZsSE9LRjRJSG9NRDZxRHFtT0E0SV9IRlRxZGNadXlyYzJfbVpGMHBxT0Jmem00a3VaMjFqQ0JNaW9NaUN6akVPcDZNUUNVdVhHNEJjSUQxbXZHUUxWT1RaR012bzVGVXBFaWF5eEpVbmM?oc=5",
-      "source": "Nacionale",
-      "region": "UK",
-      "section": "energy",
-      "published": "2027-01-01T04:37:55+00:00"
-    },
-    {
-      "id": "ca8eba082c13c871",
-      "title": "US Stock Futures Fall As AMZN, INTC Earnings Trigger Tech Sell-Off: NVDA, RDDT, RIVN, SFM In Focus",
-      "description": "US Stock Futures Fall As AMZN, INTC Earnings Trigger Tech Sell-Off: NVDA, RDDT, RIVN, SFM In Focus Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN180aVVkY3RDYkNSQ05rZURzc004czdmUzViNndDbUxWaFhkOVpvSW1IRDhqRjAxNEdVcS1UNUE4aGhXd1FhM0RUa3B5MUVjVm44MFVFQWV1QkppcXZDS2ZYQWpCeFEyOERBNm9RcjlodEtCaXpSdkNQT0thbWVadkdsbHNaRUZxeThPWWo3VEYyMTg5bDVTUl9CZnBpSV9VaERZYzVndHZqc1ZfMVp0dkJ1dTYxZzhVbF9QYUUzZm5vaHkzU0kwUGJ5YzdTX0hKR3cxVkFwUEdCdlNUWWgxWlVWblpleWVuLUxGZFpR?oc=5",
-      "source": "Stocktwits",
-      "region": "Global",
-      "section": "finance",
-      "published": "2027-01-01T04:21:24+00:00"
     },
     {
       "id": "9b563e36c981c8f6",
@@ -282,14 +377,14 @@
       "published": "2027-01-01T02:49:17+00:00"
     },
     {
-      "id": "2af6b6adf2385ae3",
-      "title": "Baby Fruit And Vegetable Juice Market Forecast Points Higher by 2035 on Demand for Traceable, Clean-Label Ingredients - News and Statistics",
-      "description": "Baby Fruit And Vegetable Juice Market Forecast Points Higher by 2035 on Demand for Traceable, Clean-Label Ingredients - News and Statistics IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEppdHhaZzF4cmEyNU9pTXNqZDdDUTdueFJtTEJIdHhRSDZkYzFncHY3ZHR0elNsc19xbnJDaFAxV0ZOdTV6dkFUZ1MyX3I5ZnJLenNIWTFXTEc5cVdPcnQwLVdQWm5YNThfeS1XUk1YWVZfQy1VTnE2WDdYa3NRSmtuVUFfVWI1YUg5MjA1VWtmRnluaUlGS21ZTGZvVnd0SDZ5ZDRQcXR2bGx3SE5xaTBBUWl3a3dPTFhNOVJVcVBmY203Y1liWDVJblp3VWNxQnNoTmlzNlExODg?oc=5",
-      "source": "IndexBox",
+      "id": "c0b1f04069163f1c",
+      "title": "UK supermarket opening times on New Year’s Day 2027: Tesco, Aldi, Asda and Lidl rules",
+      "description": "UK supermarket opening times on New Year’s Day 2027: Tesco, Aldi, Asda and Lidl rules Daily Voice Of Asia",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82MEkwZW9QclpQWEFKT21TWlRBTGl5RHZIWG9VVGZoQTlySnhDS0h4bi1mMlc5T0lNTk5wX3A4alVtXzhUMFQ5Q0RxaEw3UldlS1JkNTFVQkNWaXhfMHRsRTVnSGFabG1uMWk2cmZTMkhBU0x3Zl9YQWVDT1FCUmM?oc=5",
+      "source": "Daily Voice Of Asia",
       "region": "UK",
-      "section": "food",
-      "published": "2027-01-01T02:36:19+00:00"
+      "section": "supermarkets",
+      "published": "2027-01-01T02:18:39+00:00"
     },
     {
       "id": "6d056b75cb332aa7",
@@ -332,14 +427,14 @@
       "published": "2026-12-31T23:41:17+00:00"
     },
     {
-      "id": "ca7d841a6b014bc3",
-      "title": "The Booming Business of Beauty on TikTok Shop",
-      "description": "The Booming Business of Beauty on TikTok Shop WWD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
-      "source": "WWD",
+      "id": "fdfc4709d8bb4ce0",
+      "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
+      "description": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing U.S. News - Money",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5",
+      "source": "U.S. News - Money",
       "region": "Global",
-      "section": "retail",
-      "published": "2026-12-31T23:08:05+00:00"
+      "section": "ai",
+      "published": "2026-12-31T19:56:00+00:00"
     },
     {
       "id": "4173046829a6cbbe",
@@ -350,16 +445,6 @@
       "region": "Global",
       "section": "supermarkets",
       "published": "2026-12-31T18:33:00+00:00"
-    },
-    {
-      "id": "6dad1861778f2b32",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "description": "The AI graveyard: a running list of projects and startups that didn’t make it TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5",
-      "source": "TechCrunch",
-      "region": "Global",
-      "section": "ai",
-      "published": "2026-12-31T18:30:00+00:00"
     },
     {
       "id": "5d9dd81d1a9a2e95",
@@ -392,16 +477,6 @@
       "published": "2026-12-31T17:21:45+00:00"
     },
     {
-      "id": "c666968541cb917e",
-      "title": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
-      "description": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVXZMSHZYUWZmOVNwZncydHZWbWotT2pIOXRBOWFRc0FKZUo4NUZYdjFRc3pwS0s2alVxaVNmR1AxTDAzY2JEeWpZRVgtOElybzYxeXk1LThEMzRVNDIwY2xQYjNLbXNoblVsdmpNSDhxQkhFd1AycVdjUHBPQ28yRFB6TDhWdzZmYjU3c0xQMldMVWVoU2NJc0Q4cTFobGQtbk95a2lKa3ZGTE0wWVE?oc=5",
-      "source": "24/7 Wall St.",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-31T16:33:00+00:00"
-    },
-    {
       "id": "d8443ea806ddd7cf",
       "title": "Kroger sends workers talking points amid media, government criticism",
       "description": "Kroger sends workers talking points amid media, government criticism The Detroit News",
@@ -410,6 +485,16 @@
       "region": "Global",
       "section": "supermarkets",
       "published": "2026-12-31T16:03:13+00:00"
+    },
+    {
+      "id": "0a589eaeb5a0304c",
+      "title": "Piraeus Bank S.A. (TPEIR.AT) stock price, news, quote and history",
+      "description": "Piraeus Bank S.A. (TPEIR.AT) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xNDEzdzZhaVNpX3VvMmxjcEFVRHpPX0tBQlJ3MmYwTUpDQXJ6UGUycjhlME8yb0RwSlJtN0FfT1ItUGFsR3pDOUk1U3dBazZKZ1lObUc2OA?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-31T15:17:01+00:00"
     },
     {
       "id": "0bec3d267fec0c3d",
@@ -430,6 +515,16 @@
       "summary_origin": "public article text"
     },
     {
+      "id": "e6b038bb242c57eb",
+      "title": "Where are six Morrisons Daily stores closing in West Midlands?",
+      "description": "Where are six Morrisons Daily stores closing in West Midlands? BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kR0pMa211cDhENlJmbllYUDRyWlhLYkVqLVlMV3VaaV81QWVpMmdnamtLWi1HUUFUeFlvcDMtbHRfSFQ3czFQc2lDWW1MbjNWMjdUSzdwamNTOUU?oc=5",
+      "source": "BBC",
+      "region": "UK",
+      "section": "supermarkets",
+      "published": "2026-12-31T15:10:31+00:00"
+    },
+    {
       "id": "0a880d871873ffee",
       "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
       "description": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills The Guardian",
@@ -440,16 +535,6 @@
       "published": "2026-12-31T15:06:00+00:00"
     },
     {
-      "id": "1a5469348e280026",
-      "title": "Bank of New York Mellon: AI In Focus During Bank Earnings Season, Shares Are Cheap (BNY)",
-      "description": "Bank of New York Mellon: AI In Focus During Bank Earnings Season, Shares Are Cheap (BNY) Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOEo4Tk5VenptVXNQZmdUOHJ3YXJwejVpUnNhWjdVYzhLTmhPdUJvNDJaMHBtVkZnd19JNmg0SEc2MXdkYzNZY2M3Smh4Q3RBOVdGY211bVNNUmJyNTNZRXNaQ251WUZEY2UwakFoWnhuSW1MSjhJSU1DYmtRdUlVYU05OWpXTmNLR3c5UldjY1c0dzBhS3pmTlFjS1JTeVBvVFBHenA5cWNZZEd3U25vZFJoUENEY1RxY202NUJn?oc=5",
-      "source": "Seeking Alpha",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-31T14:40:30+00:00"
-    },
-    {
       "id": "db87acbc58fc671c",
       "title": "Energy bills expected to fall just 1% in April",
       "description": "Energy bills expected to fall just 1% in April This is Money",
@@ -458,16 +543,6 @@
       "region": "UK",
       "section": "energy",
       "published": "2026-12-31T14:03:01+00:00"
-    },
-    {
-      "id": "35fe0a67ef989985",
-      "title": "Can USB's Expansion in Capital Markets Drive Fee Income Growth in 2027?",
-      "description": "Can USB's Expansion in Capital Markets Drive Fee Income Growth in 2027? Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUlfaWpxNmxVRmRUUmR3NVZXQTZ3UWpfcUpPdldjbjM0ajFjNjNpYmFDRmFNeW1lNUVyTVhWTWZZazhyNUw1RVdGV3NMOUxuXy1QT1cxY2JZcVdTZnNITk1zUzc2ZWpSZ1JDaklLWWZud19tYjNDMF9jZFlxRWhoejZlaV9uR0VjWm5MMmg5dDhvS04wdG8wcHNmb0pqblFvcTRj?oc=5",
-      "source": "Yahoo Finance",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-31T13:56:00+00:00"
     },
     {
       "id": "c9b2eb351b2ee5b6",
@@ -520,6 +595,16 @@
       "published": "2026-12-31T13:09:00+00:00"
     },
     {
+      "id": "65b3c14ebd7ed8d5",
+      "title": "Gas prices surge tomorrow – but there’s still time to fix",
+      "description": "Gas prices surge tomorrow – but there’s still time to fix The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDVtRGhINXJleVRxeV81SXZYTGZjcjQxR3RKSmJQX0h6a2g2b0Q0RElEVkRrRGJqSE9yb3JLWjRjYTFINXBiWmU2MDFFX3Jwc2c0VG1fNVZqTncxVWg1RHR2YXRkc3FteDF0X1h3RV9fWXlyM2tIeHhpVkRKc0c3emFqVU40QWpod3FtcFdzbWNJZjlCUnR3LUxodjNWLTJNcFZzZA?oc=5",
+      "source": "The Telegraph",
+      "region": "UK",
+      "section": "energy",
+      "published": "2026-12-31T13:08:00+00:00"
+    },
+    {
       "id": "87eb4e6d379d5c94",
       "title": "Cautious shoppers send consumer card spending up 0.9% year-on-year",
       "description": "Cautious shoppers send consumer card spending up 0.9% year-on-year London Evening Standard",
@@ -528,16 +613,6 @@
       "region": "UK",
       "section": "retail",
       "published": "2026-12-31T13:05:32+00:00"
-    },
-    {
-      "id": "27ee1b00a7408d6a",
-      "title": "U.S. small caps lose their edge by year-end. What to expect in 2027?",
-      "description": "U.S. small caps lose their edge by year-end. What to expect in 2027? Oninvest",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjB1Uk1rcXg5ak9PclhfOWExNnhUM0JGUmtkTGwtZnVQUjRWcUtkODF0TU8wTTIzSllqeGJaLUV6V0FTd0VzRjJieUN0dENmS29FdG84V1cxRUJ1aXQteUc5eF9vT1lrQlA4UEc4SFFRem1yd3cxdElRb0hSaUZoWWhBeXM4NXgyZEM2TkJPSzQ0bTNVRXpDTElJTk1IUQ?oc=5",
-      "source": "Oninvest",
-      "region": "Global",
-      "section": "finance",
-      "published": "2026-12-31T13:01:53+00:00"
     },
     {
       "id": "46eaef46cff443fc",
@@ -550,14 +625,14 @@
       "published": "2026-12-31T12:51:52+00:00"
     },
     {
-      "id": "c85c154cd6a9fc4c",
-      "title": "Wall Street Breakfast - Year In Review",
-      "description": "Wall Street Breakfast - Year In Review Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcFpjZlVENkM0UF9SX3Y5dV9xTXFyT2dNOThtdUl0djNNVjNxWUg2XzhyNjctLXZHUzJBdlpaRGZ2NFVCSEs1NnVSV2pUenUzOGpoc25VQjd0bl93OWlWX0h2Smo4LWd2ekRzeDdhTE9sX244ODF5cmotalQwaXM1SmVxUQ?oc=5",
-      "source": "Seeking Alpha",
-      "region": "Global",
+      "id": "b1e499962dd37fc4",
+      "title": "3i Group Plc (III.L) stock price, news, quote and history",
+      "description": "3i Group Plc (III.L) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFT1pnaTZiVnJUd1Z5cVNlWWRkMDNQWjRxLXNaM0djVnJHMDZ6UWJsVHFlQWtkVDZ0OVhYOGlaSVNBNVNiczhmbzVkbFVGcEZsX3dr?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
       "section": "finance",
-      "published": "2026-12-31T12:38:11+00:00"
+      "published": "2026-12-31T12:35:20+00:00"
     },
     {
       "id": "15356d953b2ee6e7",
@@ -598,16 +673,6 @@
       "published": "2026-12-31T11:13:00+00:00"
     },
     {
-      "id": "992fc6ec7418d4ea",
-      "title": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more",
-      "description": "Are stores open on New Year’s Day 2027? Store hours for Walmart, Target, Macy’s, Lowe’s, more NJ.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTZveHo5LTEtNFMycWhYS0pIRzh2cW1YRDdOR1NSTDJUVDVOQU5qeEYzV2hWMGNuc2hxMmFfZXgwV0JsRnNUUk5SVXhEMnN1VFN0ODFKZGlaVmNuUXZ4VUpIWFBXSmN6ZXViSDgwUWwwRThQeU10cnJuVVNfVlJsbEE3Q3pJZnZwT0F5YUdOaHZodDVhUzJXeGZHLTFSQXMySk5ydjBvNnBaLVZkTmY5QmtuM1IzbkRLazFPWjdPSdIB0wFBVV95cUxNRHk3RHM3SWdLRnRCWUxpRXg3cUQxQ1JmUHpwVHA5b0xIX1NPaGRXRlQ5UEEzQUFqdW5HYjVVY2M1RUxXT2Z1eG80dkpYd2JucWxjbWlLcDdQaEZ4SUstc1RmcmNxU0FRMlBFWmNPZlR4bzNrakhmRmpXZ2pxZWk5SUViaXFodVg5bkJESmVITkMzeU1DWV9RZXM0UmQtYUtROTNqUU1QLTlCTzFDOGlVakdXTVJxTXJqVTAzMWlXcm44OXRhVjAxMTZPV0s2SHZqVUdR?oc=5",
-      "source": "NJ.com",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-31T11:00:00+00:00"
-    },
-    {
       "id": "5444936cbacfb866",
       "title": "A year that began with shocks was survived cheaply",
       "description": "A year that began with shocks was survived cheaply Harici",
@@ -616,36 +681,6 @@
       "region": "Global",
       "section": "economy",
       "published": "2026-12-31T10:38:21+00:00"
-    },
-    {
-      "id": "3ea63b9930ece18e",
-      "title": "Top stock picks for 2027",
-      "description": "Top stock picks for 2027 UK Investor Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81U1lEZGVjdWtiNjFrQmNRWnpUMWRTbzVHZ2s2N0ZHNXZqSHhNR2RqLWRuZi1LOEVWZzQ5cG5iUU5CSUVTbGxJdjBnU0JIdlhzMG5rQ1RWMHdoMS1vVHphXy1XUEJDd2hKWXc?oc=5",
-      "source": "UK Investor Magazine",
-      "region": "UK",
-      "section": "finance",
-      "published": "2026-12-31T10:13:08+00:00"
-    },
-    {
-      "id": "25f0abd151e63931",
-      "title": "What Stores Are Open For New Year’s 2027? See Holiday Hours",
-      "description": "What Stores Are Open For New Year’s 2027? See Holiday Hours TODAY.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWM2Y2Z6T25MTkN3b3pvOFZrU3VJaVN5MmZhUTFkNzFnSlhuc1NVQ1VNYXNIVDMyV0hjaVVIN0NKVVZBczhabWhpUml4V3RZWDA1VllYMW5XRFlMTnJlMFA5TUg0Z0o5WVpWMkV3UnRseFgyQ0Jua05VRjIyVGxYNkwtTUQzSlFqZkxZcTZIWkRqLVBGeE9SNGhQRi1tamE2UXQ1WHEzdjc?oc=5",
-      "source": "TODAY.com",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-31T10:00:41+00:00"
-    },
-    {
-      "id": "3f1ac1513200193e",
-      "title": "What's open and closed for New Year's Eve 2026? Today's hours for restaurants, stores, banks and more.",
-      "description": "What's open and closed for New Year's Eve 2026? Today's hours for restaurants, stores, banks and more. CBS News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2RkRmbU13RVJZa1FKWG1SUE9fd0kwZDlnM2RhaHlGeFd0b1FLaTZxbkh5WUJXbzdlTmVPTkpvT0xBRGwwTTFLWTBQLU1nckhOMW1uUkE5VV9mQkNRSXdPSFpqRVByZTlodl9HOHpMUlcyYlpt?oc=5",
-      "source": "CBS News",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-31T10:00:05+00:00"
     },
     {
       "id": "cde00d689916b08e",
@@ -706,14 +741,14 @@
       "published": "2026-12-31T08:56:35+00:00"
     },
     {
-      "id": "cfff56c94e314cad",
-      "title": "Labour’s £2.4bn energy fiasco: Britain spends more switching off wind power than on winter fuel payments",
-      "description": "Labour’s £2.4bn energy fiasco: Britain spends more switching off wind power than on winter fuel payments Conservative Post",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOam5uSmZ0MXYzU3NpWlI3TVN0akgwQk5BZ1Z5czY5WmRSTHhjcDFPdzFFSkg0SVh4bUlsUFdGa2FqeW0tTnNjeUpGMDNocnJXa1Y1eTlxeTJwM2d3dEh0MDRWNkhQc1NSRlZpbFFZWl9kdmlWUjk4U1c2U1dCcHMyMVdMVUhCX3QzR040QjhFLURlVll4R2VCTkZjSm5MejdtNXVBSDV1YlNQVVF6eF9TdnpXU25TV1Bha09XQmJuVjhmXzJDeEl5WGllMzlmQQ?oc=5",
-      "source": "Conservative Post",
+      "id": "953e9e2f270aa132",
+      "title": "Sony Group Corporation (SONY) stock price, news, quote and history",
+      "description": "Sony Group Corporation (SONY) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSUFMTEVLNEdKeWlsZGNvQ05VRUwwTm5YZ2RYNldtNDZzOS14Z0p0V1M0U2pTcXI0MkJFMTRBWTZfZl9obXB2WUVqbWRwLVgzNFE?oc=5",
+      "source": "Yahoo Finance UK",
       "region": "UK",
-      "section": "energy",
-      "published": "2026-12-31T08:47:54+00:00"
+      "section": "finance",
+      "published": "2026-12-31T08:37:01+00:00"
     },
     {
       "id": "aa678b7874667eca",
@@ -742,16 +777,6 @@
         "Coates is estimated to have received more than £3bn in pay and dividends from Bet365 since 2011, according to an analysis of company accounts."
       ],
       "summary_origin": "public article text"
-    },
-    {
-      "id": "e92399926d868dc3",
-      "title": "What major grocery stores will be open New Year's Day 2027?",
-      "description": "What major grocery stores will be open New Year's Day 2027? Peoria Journal Star",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVS1vT1NNX2U2ckpwZTdsZGg1Sm5CQkJ6N1V1TzNfbjVnUDlIZURJRWEwZnZyY0dUNWF0MWNWbUo5VVJCWXJlbUZUSHgxVzYxWkxKLU1hck02alpqN0VwUlVMZy1MQmR0czZ4NVdGRWJ1NTdFTl9WdG96SW1PaVhiOU5zaFVZbTl3aUQ2aEpyaFFzSHpDNlhqdVlJRWJEenF1ZFNkakU2TFlGM2U2VGNHQzJtb1NfSzl1S1JF?oc=5",
-      "source": "Peoria Journal Star",
-      "region": "Global",
-      "section": "supermarkets",
-      "published": "2026-12-31T08:00:00+00:00"
     },
     {
       "id": "2feb22013dab9831",
@@ -802,24 +827,24 @@
       "published": "2026-12-31T06:40:26+00:00"
     },
     {
-      "id": "9fc9aff7a88b4513",
-      "title": "Economic Watch: U.S. strikes on Cuba put global energy shipping under fresh uncertainty",
-      "description": "Economic Watch: U.S. strikes on Cuba put global energy shipping under fresh uncertainty Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xbFVFREJ5OTBIMFJwb0VrZlhQOUxxWFlVeFNMVGh5bVFBR0JjZzlYWnZLZFYzbF9vXzR0SzlWanU4NnNScHZ2VmgycFlFVVRoSE43TGtzdG5BRUNZU0NoWGtVeU9RZVRVbExpMjJSaGxjbklVOFRDeHZHTU8?oc=5",
-      "source": "Xinhua",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-31T04:00:15+00:00"
+      "id": "6c8f4e28f3aaeacf",
+      "title": "Wise Group plc (WISE.L) stock price, news, quote and history",
+      "description": "Wise Group plc (WISE.L) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sZmNPSHU0ZkcyNXBoNEIwRVJJLVBUX1FVZ1ZyR0haSTk5d3A3OUl4d1d2UWZBSDlpeDRjb1k1WmNnNUFTXzEwNFRlVFBjVDZxUWRrNA?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-31T06:23:33+00:00"
     },
     {
-      "id": "160945a04d2fa563",
-      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "description": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXh1QjRnNDVGUUpsN1NJVVViUjFnOFdoRTNKQjdudHRTQ1Jwd0pDUm9QMHVUN1EtckV3TlplaTFOWkNPRHF6cVRRSjZEZDZVOUtDT0FYazZvZTJXNHdJLVVtY2JEeGFFamFLM2RZdkR3Zkdib3R2RlAwbDJFRXRQakQ4ckZEeFhXT2RzcVhfdHBfT2k1NjNNNU5ldlBUWm1RTTdwcThKaEhpcl9qcVRMbENuRUhCeGJUQUhZMzEySldCTEU?oc=5",
-      "source": "The Guardian",
+      "id": "84bf098ed540898f",
+      "title": "AI in 2027: What experts and investment banks predict",
+      "description": "AI in 2027: What experts and investment banks predict Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcHdmRS1hVHVXOEhFX196d081UE9oYkJkWFU4SFhzM3BTTUpDUi0zWnp1XzJEUERqb001ZkZieWtxS0NpV1ZNVmttQ0dhYnp3TXpnVUMyUHNMcUc5REV6bzIySFNwQnhJUnF3aEN4ajdMQW4zOEtPc2xEVFA2S0s4UXlVVFZNWWRXN25XQ2pZZkhhOFgycy1qU2130gGfAUFVX3lxTE1ha1hSNGdNSnNWaXJFZGtLNWM1VXUtMC1TMXNVQzZudlZOdGN0dUx3Y2pld3l0eWw1SFR4eXZ2cmJVM1JHbG5rQmJBVjB4Qzl2QnVaRmtYT2dVaHUzTVk5a2Zrc19vTzJMNlBleTBvdVFWeXNsTVViUXdOMDlWczljZlR4WE9Kdk56T2tTOXA4MDJtWU1uYjhFdGpjQ2xlQQ?oc=5",
+      "source": "Al Jazeera",
       "region": "UK",
       "section": "ai",
-      "published": "2026-12-31T02:30:00+00:00"
+      "published": "2026-12-31T05:55:01+00:00"
     },
     {
       "id": "9d1079c71d5118ec",
@@ -830,16 +855,6 @@
       "region": "UK",
       "section": "ai",
       "published": "2026-12-31T02:30:00+00:00"
-    },
-    {
-      "id": "6d062a5f184ec274",
-      "title": "2027 Outlook: Geopolitics Reshapes Global Shipping",
-      "description": "2027 Outlook: Geopolitics Reshapes Global Shipping WWD",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaEgyRXg4OVlsQVQ3OVlaSVJ2TGFUaVZpWWVZTjkybE1KdFJwSjUtcno0Q2g4M0dDTWtJMU5PenZ5dnNkVkJtUWMtNzlNM0ozcUZGdGtqdkdXTTBETzVnbkJDSm5SLUh5QnRibnhaTG9QVGdISHN6ZjdFalQ1OWlrY2hQZ2o1TjJNT2JPUUFtRFl0UHd0c2d4S0FOUnVSb0poUGpGNjVaSzVPZw?oc=5",
-      "source": "WWD",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-31T02:02:22+00:00"
     },
     {
       "id": "860ba2fe30cc6452",
@@ -918,14 +933,24 @@
       "published": "2026-12-31T00:01:00+00:00"
     },
     {
-      "id": "734a0a3983e39de5",
-      "title": "What problems is the world economy carrying into 2027?",
-      "description": "What problems is the world economy carrying into 2027? Aposto",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUF4ZDBtN3lYZ2c2Nk5ncmpzYUFVVUVxYjhEYUpKUG40MVh3b0Y5cnF2ZmN2ejF5cVRpOVBnWE83d3ZyYXpuNExOdmM0UUIzd2hqS0hjUnRXSWJjRWJGQVpxMmNyWjlFbWd0WjNzT1RnNkVLWUFmYi1wOWRmSGRtbWxiN2UxUmtPSW5UQUUza3Y?oc=5",
-      "source": "Aposto",
-      "region": "Global",
-      "section": "economy",
-      "published": "2026-12-30T21:44:12+00:00"
+      "id": "699aae27d896d249",
+      "title": "Spending with travel agents ‘flatlined’ in 2026, Barclays reveals",
+      "description": "Spending with travel agents ‘flatlined’ in 2026, Barclays reveals Travel Weekly - Home",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbHVzSjVKczFUVGJTRGwyeHQ0VVRRLVR5a1JyWlZzVkRGc0dLZEtqVkNMMjNwdFpGVXN2aXU0VzM0UEFFekR2cW5aNFdYWENINEJLZ0RQa3k4eEduU0ZuYVIyQnFVQXBpUzZ5R3hvQTZmNDVGMkU3dUc3ajZQMjI1LUZDT2ZRNWtRdWNFaHpPMnEya1RiRGJKNU1R?oc=5",
+      "source": "Travel Weekly - Home",
+      "region": "UK",
+      "section": "retail",
+      "published": "2026-12-31T00:01:00+00:00"
+    },
+    {
+      "id": "62215343b823986e",
+      "title": "Hope for Britain: what the UK government's ten year plan means for AI",
+      "description": "Hope for Britain: what the UK government's ten year plan means for AI Lewis Silkin",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1N1ZmJNTWpNb18yLWdxa0U5MVlNQTBpb2dtNTRwZEFiLUhTdF9wRDRkNXBhTU1CaHZJckZxQlBwY3hCdW1TZjZfeEozMklaMEd1QWhuYmMyektoXy1PaUZHWUppV18tTDhGTGx6dW90eFNSeXowSWdPRERTWWZ3Q1oxTVE2R1BmQmxhMnMxSW13cURIcjBKZWk4TWk4dGR1Q0pNYnZ0dXU5WGdfdDYzcTdzUjVzNXdIMHVSblVLYTc?oc=5",
+      "source": "Lewis Silkin",
+      "region": "UK",
+      "section": "ai",
+      "published": "2026-12-30T23:41:36+00:00"
     },
     {
       "id": "da1fac8bbcf893d4",
@@ -938,11 +963,11 @@
       "published": "2026-12-30T21:00:00+00:00"
     },
     {
-      "id": "85ee9d7b959c5854",
+      "id": "a819bf50d5613879",
       "title": "From chat to checkout: How Shopify agentic storefronts are changing online shopping",
-      "description": "From chat to checkout: How Shopify agentic storefronts are changing online shopping Star-Herald",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVU1WRG5SQWpwVmVYT1cta3Rxd2Q3SFBhd1gySldnblFLYVFhNXc4VVpBeU5wUmItMEZ1anJSQ2tldkJsV1dubUF6Y1JYejBBNFBoRTJ5ZkJ4SG15OEpxT2p1d3hpRXdnam1rbGJyb2FIVldaMnJGOXdnZWxVZ01MeTlSUldraHdoMzI2QTJCcWFncXpiWVQ1Z2k5NUloR2xTZkhheFJ4MA?oc=5",
-      "source": "Star-Herald",
+      "description": "From chat to checkout: How Shopify agentic storefronts are changing online shopping STLtoday.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlpKUzJYai1sa3V5WENLeUk3dm52ZkJQdXJfckVtVllUUXdEZ3BIS1ZVR2Z6V3VoTTY2d1EtYXNPeU5VcGFLcWVnb3UycDRZM1NNMmpPbzZZc2l2cEV1WWFwZW0yamdqQUtrV0E2aTc0Znc4REotcDktTTdfUUt2MXRXNmMtdV9lYjExd3JDY1VVQldPTWp2WXlFTnFOTkNzZTlhMC1LMk1wZw?oc=5",
+      "source": "STLtoday.com",
       "region": "Global",
       "section": "retail",
       "published": "2026-12-30T20:30:11+00:00"
@@ -968,16 +993,6 @@
       "published": "2026-12-30T19:38:00+00:00"
     },
     {
-      "id": "4334933fa7748a46",
-      "title": "IMF Lifts India’s Growth Forecast to 7%, US-Russia Diesel Deal Rattles Europe, and Japan Tops India’s FDI Charts",
-      "description": "IMF Lifts India’s Growth Forecast to 7%, US-Russia Diesel Deal Rattles Europe, and Japan Tops India’s FDI Charts DD News",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNaC0xNlo1Sk1nOEJtUW50eTFUNy0yeXVIYTRrSXRudFAyNjRfNnNaRVl2QloxczlhbXhreThfLTg3elRFdjNfeWZLYTJ6U2N6eUVGMlVnc3JGMzJkSHJNd3k5dUYwang4eUNNU3U2UFRNWjgyYlYyVUxMV2swOWRPMGc1Wi0ydVZDb3o4anVFUWZSZFZ4eFBUTDgtZC1JWXZobmpBMi1rVGd6VGJmbUJhOVRMWnZUR1dRQ0JiX1hUbUQwUHFfSVI1djVVLThiVE4wSnNKYkRfdDliR3ZfWmhoX01Yc3hJcGlTSWpCS0pCRTdoWGo2ZUUwbGl5VENLcGp5QXRoaVB5Z0xuMENfV2w1dzI4NVctWWFhNEZIY29Ob3FJdTVHVks4WU52MV9UOXlRNmNsMDBjMFBTNVJH?oc=5",
-      "source": "DD News",
-      "region": "Global",
-      "section": "economy",
-      "published": "2026-12-30T18:10:39+00:00"
-    },
-    {
       "id": "d2ac2f75b9452efa",
       "title": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill",
       "description": "China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill SupplyChainBrain",
@@ -986,24 +1001,6 @@
       "region": "Global",
       "section": "supply",
       "published": "2026-12-30T16:37:57+00:00"
-    },
-    {
-      "id": "85b1bd932cdfc837",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "region": "UK",
-      "section": "economy",
-      "published": "2026-12-30T16:27:31+00:00",
-      "direct_source": true,
-      "summary": "Watch: Gucci parent company boss says they milk customers 'like cows' The boss of Gucci's owner has apologised after he said its high-spending clients are \"crazy\" and can be milked \"like cows\".",
-      "key_points": [
-        "Footage shared on social media this week shows Luca de Meo, the boss of Kering which also owns fashion houses Balenciaga and YSL, making the comments at an internal Gucci meeting on 4…",
-        "In a statement on Wednesday, de Meo said he was \"truly sorry\" for some of his words, adding: \"we were having a tough conversation, at a tough time for Gucci, yet that day…",
-        "He said the firm had \"often taken our most loyal clients for granted and given too little back\"."
-      ],
-      "summary_origin": "public article text"
     },
     {
       "id": "600f414bf61b56ad",
@@ -1040,14 +1037,14 @@
       "published": "2026-12-30T11:53:39+00:00"
     },
     {
-      "id": "15f236fd97215773",
-      "title": "Trump’s Cuba oil shipping claims face skepticism from energy experts",
-      "description": "Trump’s Cuba oil shipping claims face skepticism from energy experts The Hill",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnBTeDR2dlF4ZFBjdU90WFpnVzZnZGxGR2ZpZGNxZkJvWHQ2TlNuRkdseEhNV1F0aWlsNWlzVkxuTkktWm9VWjEwSWpoOEd4aDZRNUg1VkoybUw3bzBSdGFCRmF6aTZ3OVRXdXluZzZpVmw1eXBwZDJXZXZIQXNoMWxHRGFLNFlIS2RJODI5T0xCNVJOX2F6T2FnSjBmck0?oc=5",
-      "source": "The Hill",
-      "region": "Global",
-      "section": "energy",
-      "published": "2026-12-30T11:00:00+00:00"
+      "id": "aa101c6166293dfa",
+      "title": "Place your bets - Dec 2026 | Investor",
+      "description": "Place your bets - Dec 2026 | Investor trustintelligence.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGZkSUkxakRlV1pHZUR6N3VuMmRIVnp6QVJVUnN5VVlSS3JQczRWaUp2ZEZKXzI4c1R3aFZlSkZiZy00MmpSTk5Gb2NTWG8zUW9RRHU3SHNkWkRhSlFacEJUMmtqR1UwRUNFY2hMQ0lkd1F3TUdaNkJhbEFMaGFHcWRfOFRVcV82ZmZRNkV1NVBJSndRaVh0QVNVc3RKUWtRQkg1SEl3?oc=5",
+      "source": "trustintelligence.co.uk",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-30T11:23:24+00:00"
     },
     {
       "id": "de0f0e4138824a3d",
@@ -1070,16 +1067,6 @@
       "published": "2026-12-30T09:41:00+00:00"
     },
     {
-      "id": "907b2467e420e28e",
-      "title": "Best of Supply Chain Digital Top 10s 2026 - Part 2",
-      "description": "Best of Supply Chain Digital Top 10s 2026 - Part 2 Supply Chain Digital",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBXSnplUmYwQ2lKVzRLSW5VYWFBZ1RadzFBWTFnWF9XeTYxVVFiVUxMOENmZndfbGhjSXRtaDFkMVZFenhfQktTSUJxM0Mwd0FlOVhhbTRsRG1PajhlZFZrM1BDd2laMzNlZXF6eGNNMHdsTzVfX3RWNGxxVi1xTmo3a25JRzRqY0YxM3ZB?oc=5",
-      "source": "Supply Chain Digital",
-      "region": "Global",
-      "section": "supply",
-      "published": "2026-12-30T08:30:00+00:00"
-    },
-    {
       "id": "ef947d8a25720cd7",
       "title": "Fashion industry - Retailing, Marketing, Merchandising",
       "description": "Fashion industry - Retailing, Marketing, Merchandising Britannica",
@@ -1100,24 +1087,34 @@
       "published": "2026-12-30T08:00:00+00:00"
     },
     {
-      "id": "92f27a9ac4ba9776",
-      "title": "Warby Parker Stock Drops 19.4% in a Month: Is a Rebound Possible?",
-      "description": "Warby Parker Stock Drops 19.4% in a Month: Is a Rebound Possible? TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1ZRODZPUko1TXozbGNYMXNQOXZmakVrVU9lNlpSYnlEakNkWUpMYXd4VHhEQ2hVc3dsU0Q4a2ZBa2c4SFZVd3M0TjU0ejlXdTh6UExNV2FoRlk4SnJ0d3dxLVpEY1lnaUhCT1M0ZHpZNE9Xd0Nva0VVVXR0alpQMzNONUhvZ3k2VHU0X1B1dm9Ba1IwOGhpS0RibHp1NHBRZml0empsb1g2eW5YR3hiSjBqalJpVFJXd3c?oc=5",
-      "source": "TradingView",
-      "region": "Global",
-      "section": "retail",
-      "published": "2026-12-29T17:29:00+00:00"
+      "id": "0f7db5e348eaf323",
+      "title": "Mizuho Financial Group, Inc. (8411.T) stock price, news, quote and history",
+      "description": "Mizuho Financial Group, Inc. (8411.T) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56YlZDTDlmNGl3RlhzMjJrQk80aGx0aUJTcGtmYWJET0ZjRjMxaGZucE56Z0pIRU4wWlZPclRFWWNsQXd2MjZyakFrYXJIelIxcHFiOQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-30T06:30:00+00:00"
     },
     {
-      "id": "4e3356188e08ce2a",
-      "title": "Hirshleifers - Family Owned Luxury Retail",
-      "description": "Hirshleifers - Family Owned Luxury Retail yespress.io",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBDSFBpaG1DVWxhR3hwYUR4VG9JRWNfYTZ5eHdEMDhnM3duV3psUWtObnJXNTdLblVQRnFQRGhFc2lTLUJ5S3Bn?oc=5",
-      "source": "yespress.io",
-      "region": "Global",
+      "id": "1bd46384e60f3496",
+      "title": "Which household brands went bust in 2026?",
+      "description": "Which household brands went bust in 2026? The Wiltshire Gazette and Herald",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMTBnRVZxNFRJRjBhdEFtMHFzc1VKM2s2RWxZM3J0NmNUOEt0LUlqZlphSVJBd2pDcC1WcV9KUTAtcm5UTjlQSUtycWVkTVRGbU5tdnlobjlwMEtZdDV3WW51UDk0SGo0UW8wZ2kyZVVISkZlRjAzM1pCTFpMSUdDdGJPeEVPcjFpNkJ3aG13UzhkbTlt?oc=5",
+      "source": "The Wiltshire Gazette and Herald",
+      "region": "UK",
       "section": "retail",
-      "published": "2026-12-29T16:59:37+00:00"
+      "published": "2026-12-30T02:51:18+00:00"
+    },
+    {
+      "id": "f819422b2292fec5",
+      "title": "France Loses Bird Flu-Free Status After New Farm Outbreak",
+      "description": "France Loses Bird Flu-Free Status After New Farm Outbreak Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOURaLURmcWFYRFdoTkJwemxENjdNVHQ5QlBQd21zOVZjU05GYWV3WXA0U2t0LVQtY0ZMOGZVWlZ3dzAzZ3lMUkJ2aGRVWG5NVEhHaFdfVUdCUkxHb05SWjVDWWdCQjR6TzBvUWNObTBvM3RaMDhfNFh6eWdndFBvQVBzZzF1LXJMbFU2VFQ4clFRSGVaT193?oc=5",
+      "source": "Global Banking & Finance Review",
+      "region": "Global",
+      "section": "commodities",
+      "published": "2026-12-29T18:01:43+00:00"
     },
     {
       "id": "5727dbdf717ac78b",
@@ -1130,16 +1127,6 @@
       "published": "2026-12-29T13:00:00+00:00"
     },
     {
-      "id": "2c152a982c1bfc4b",
-      "title": "El Niño’s Impact on the Global Potato Industry",
-      "description": "El Niño’s Impact on the Global Potato Industry PotatoPro",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXhSN2VOOUtUby03RFVLSGtMMjNpeHRCWW41ODFTVllOcUVHZ3ZwWEsya05OVnR5WS1tcWszLXlaT2tqTmt4dXdRR3BuNkdEdF80dDZVUHVwdTYzZU5ZOWFVZGZ0TWRseXk1Z2d6dEZfcXZaZVNPQTE4YktMaXFGR3pveEZmXy1WbEdjLQ?oc=5",
-      "source": "PotatoPro",
-      "region": "Global",
-      "section": "commodities",
-      "published": "2026-12-29T09:39:13+00:00"
-    },
-    {
       "id": "3d5ddbbd5518e3cc",
       "title": "El Nino 2027 Threatens Agricultural Production, House of Representatives Worried About Rising Food Prices",
       "description": "El Nino 2027 Threatens Agricultural Production, House of Representatives Worried About Rising Food Prices VOI.ID",
@@ -1150,14 +1137,41 @@
       "published": "2026-12-29T08:28:09+00:00"
     },
     {
-      "id": "7e8c517ffa27eb2d",
-      "title": "Italy Yeast Extract - Market Analysis, Forecast, Size, Trends and Insights",
-      "description": "Italy Yeast Extract - Market Analysis, Forecast, Size, Trends and Insights IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3l0QWlCNW9PRGdrVWhjbU1Ya09BUzZRckdlU1kxcGxQaUFqOFZRQmpnZ1o5aWpSR0J0bHZoZVVSZnY4eHh2b3pOdXVxY2k2ZURDUlhEMkhGVWgtbWNMbFE4VGhFMTNTMDVSU2U4NE9vVk1taWM5YnZMOElSWklSSzJEM2hFMW5aTXItbXAyem5Ndl92dVF6MFJRWFNfS09RVGc?oc=5",
-      "source": "IndexBox",
+      "id": "6bb8c97e24ee859d",
+      "title": "DAX Climbs Ahead of the Fed as Broadcom and Adobe Face a Critical AI Test",
+      "description": "DAX Climbs Ahead of the Fed as Broadcom and Adobe Face a Critical AI Test Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVVdQRXFIN0k4bGFKRDhTdk5rYXR4UzEzVXdocy1nX0U5MDBSVkVpUEowUF9Nd2pvTy1fTThoa0VldlRDaU1Mc1JXcWtvVGJsNlljUXEyR1lDbDZoQWRFQzgxS09kUW1pQUtIWWMzVUVvcDhzZmFXdVViRU16V2tHLUJ2WlJqYm1pQ1Nsd21fbkM0N3pXWUlCVmpmdE9HZkhtOVNpYVViZ1g5NUFxd194aTdCNzlBd0xJZFJWNA?oc=5",
+      "source": "Forex.com",
       "region": "UK",
-      "section": "food",
-      "published": "2026-12-29T02:26:06+00:00"
+      "section": "finance",
+      "published": "2026-12-29T04:32:58+00:00"
+    },
+    {
+      "id": "0abbc571c3c56756",
+      "title": "From Spreadsheet to Street: Unlock Location Intelligence to Empower FP&A Retail Investment Decisions",
+      "description": "",
+      "url": "https://fpa-trends.com/article/spreadsheet-street-unlock-location-intelligence-empower-fpa-retail-investment-decisions",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-29T00:00:00+00:00",
+      "summary": "Testing the Assumptions Behind a New OpeningOpening a new retail store is a difficult FP&A decision.",
+      "key_points": [
+        "The model may cover financial elements such as rent, capex, staffing, gross margin, EBITDA, NPV, IRR, and payback, but its most important input is usually the sales assumption provided by the operation or…",
+        "The question is whether the location can generate the transactions and basket assumed in the model.",
+        "I faced this issue while reviewing retail feasibility studies."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "23b87849933b4c47",
+      "title": "Deutsche Bank Aktiengesellschaft (DB) stock price, news, quote and history",
+      "description": "Deutsche Bank Aktiengesellschaft (DB) stock price, news, quote and history Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NMmQ5V1p6Y0dwNFptbkR1QVcxNGVVTGFFSDBKMDZjMEYtdm1yVTY4UGhtblZJaXV6UU1xTTdsal9PWE8xR0NrbW42RzZyVWs?oc=5",
+      "source": "Yahoo Finance UK",
+      "region": "UK",
+      "section": "finance",
+      "published": "2026-12-28T22:35:01+00:00"
     },
     {
       "id": "b6a668d618a91530",
@@ -1238,6 +1252,82 @@
       "region": "UK",
       "section": "commodities",
       "published": "2026-12-21T09:36:27+00:00"
+    },
+    {
+      "id": "a1b722a5375d4098",
+      "title": "Keep More Than One AI in the Room: Part 4 of 4",
+      "description": "",
+      "url": "https://fpa-trends.com/article/keep-more-one-ai-room-part-4-4",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "This is the fourth article in this series for smaller finance teams putting AI to work in their planning.",
+      "key_points": [
+        "In the first, I introduced the idea that the most dangerous AI is the one that agrees with you.",
+        "In the second, I argued that AI is no substitute for the people you should be planning with.",
+        "And then, in the third, I made the case for building friction back into the planning process on purpose."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "47927775ffeab781",
+      "title": "Understanding Before Optimisation: Part 6 of 6",
+      "description": "",
+      "url": "https://fpa-trends.com/article/understanding-optimisation-part-6-6",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": "Over the previous five parts, the argument has moved from a relatively simple question (what does AI really cost?) to something more complex.",
+      "key_points": [
+        "We have looked at why tokens are only one measure of consumption, how the unit of cost depends on the work being performed, how cost movements can be explained and forecast, and why…",
+        "We have also considered how much control to apply as use cases mature, and how cost has to be judged in terms of performance and value.",
+        "That leaves one final question: what are we trying to achieve with all of this information?"
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "47f666ba7b90fd4e",
+      "title": "From AI Experiments to Everyday Practice: The Year Ahead for FP&A",
+      "description": "",
+      "url": "https://fpa-trends.com/article/ai-experiments-everyday-practice-year-ahead-fpa",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "id": "0362a86d393ae9ac",
+      "title": "The Metric Contract FP&A Needs Before AI Can Scale",
+      "description": "",
+      "url": "https://fpa-trends.com/article/metric-contract-fpa-needs-ai-can-scale",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": "Twelve years ago, I was part of the implementation of an ERP planning tool.",
+      "key_points": [
+        "We were so focused on meeting the go-live target that we launched prematurely.",
+        "But the implementation wasn't successful because what we produced did not answer the questions the business needed answered."
+      ],
+      "summary_origin": "public article text"
+    },
+    {
+      "id": "b96859a3bcd366ed",
+      "title": "Governing AI Spend Without Killing the Experiment: Part 5 of 6",
+      "description": "",
+      "url": "https://fpa-trends.com/article/governing-ai-spend-without-killing-experiment-part-5-6",
+      "source": "FP&A Trends",
+      "region": "Global",
+      "section": "commercial-finance",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "Part 4 made the case for connecting AI activity more deliberately to the financial architecture.",
+      "key_points": [
+        "But there is an obvious danger in taking that argument too far, too soon.",
+        "Many AI initiatives are still experiments, and the point of experimentation is precisely that we do not yet know which applications, cost objects or measures will prove useful."
+      ],
+      "summary_origin": "public article text"
     }
   ],
   "prices": {
@@ -1352,5 +1442,5 @@
       "unit": "$/mt"
     }
   },
-  "feeds_succeeded": 25
+  "feeds_succeeded": 24
 }
